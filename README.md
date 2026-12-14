@@ -26,6 +26,8 @@ node local-server.mjs
 
 安装脚本管理器（Tampermonkey、ScriptCat 等），新建脚本并粘贴 [dist/orefarer-zh.user.js](dist/orefarer-zh.user.js) 全文后保存，访问 <https://play.orefarer.space/>。
 
+- **ScriptCat 脚本猫在线安装**：[脚本猫发布页](https://scriptcat.org/zh-CN/script-show-page/9643) ｜ [直接安装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js)
+- ScriptCat 条目 ID：`9643`，版本 `1.0.0`（2026-12-15 发布，直装文件与仓库内 `dist/orefarer-zh.user.js` 内容一致）。
 - 单文件自包含，无外部请求；`@match https://play.orefarer.space/*`，`@run-at document-start`。
 - 默认中文，覆盖界面、动态提示、通知、维基指南及知识库/新闻/活动叙事。
 - 语言入口遵循网游覆盖层例外：**脚本管理器菜单显示当前语言 + 快捷键 `Alt+L` 切换中英**；脚本不向游戏画面注入浮动按钮。
