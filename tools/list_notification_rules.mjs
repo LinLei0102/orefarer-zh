@@ -1,0 +1,1 @@
+import fs from 'node:fs';const r=JSON.parse(fs.readFileSync('src/rules-extra.json','utf8'));for(const x of r)if(/project|commend|survey|complete|confirm|notice|noticeButton/i.test(x.id+x.re+x.to))console.log(JSON.stringify(x));

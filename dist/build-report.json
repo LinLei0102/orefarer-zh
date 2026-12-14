@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "dictFiles": 14,
+  "dictEntries": 3058,
+  "rules": 577,
+  "placeholderRules": 14,
+  "placeholderMisses": 0,
+  "blockRules": 586,
+  "htmlBlocks": 592,
+  "wikiGuides": 13,
+  "dictConflicts": 0,
+  "blockConflicts": 3,
+  "loreTranslated": 2,
+  "newsTranslated": 22,
+  "eventTranslated": true
+}

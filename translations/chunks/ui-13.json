@@ -1,0 +1,1687 @@
+[
+  {
+    "source": "tight white",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "TILE",
+    "hints": [
+      "dict:client.main.tile"
+    ]
+  },
+  {
+    "source": "TILE INFORMATION",
+    "hints": [
+      "dict:client.coordinateInfo.tileInformation"
+    ]
+  },
+  {
+    "source": "Time (UTC)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Time left ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Time remaining",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Time trigger",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Time until full",
+    "hints": [
+      "dict:client.infoPanel.timeUntilFull"
+    ]
+  },
+  {
+    "source": "Time until you can send another message",
+    "hints": [
+      "dict:client.chat.timeUntilYouCanSendAnotherMessage"
+    ]
+  },
+  {
+    "source": "Timing unavailable",
+    "hints": [
+      "dict:client.stationJobStatus.timingUnavailable"
+    ]
+  },
+  {
+    "source": "Tin",
+    "hints": [
+      "dict:materials.tin"
+    ]
+  },
+  {
+    "source": "Tin Laser Head",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tin Miner",
+    "hints": [
+      "dict:shared.talents.tinMiner.name"
+    ]
+  },
+  {
+    "source": "Titanium",
+    "hints": [
+      "dict:materials.titanium"
+    ]
+  },
+  {
+    "source": "Titanium Brace",
+    "hints": [
+      "dict:shared.recipes.titaniumBrace"
+    ]
+  },
+  {
+    "source": "Titanium Laser Head",
+    "hints": [
+      "dict:shared.recipes.titaniumLaserHead"
+    ]
+  },
+  {
+    "source": "Titanium Miner",
+    "hints": [
+      "dict:shared.talents.titaniumMiner.name"
+    ]
+  },
+  {
+    "source": "Titanium Steel",
+    "hints": [
+      "dict:materials.titanium_steel"
+    ]
+  },
+  {
+    "source": "Titanium Steel Frame",
+    "hints": [
+      "dict:shared.recipes.titaniumSteelFrame"
+    ]
+  },
+  {
+    "source": "Title",
+    "hints": [
+      "dict:banners.editorTabs.title"
+    ]
+  },
+  {
+    "source": "Title Unlocked",
+    "hints": [
+      "dict:banners.titleUnlocked"
+    ]
+  },
+  {
+    "source": "To set up a job, you can select a material, and then choose an amount and review the cost before queueing.",
+    "hints": [
+      "dict:client.pageGuide.refining.1.text"
+    ]
+  },
+  {
+    "source": "To station",
+    "hints": [
+      "dict:client.shipOperations.toStation"
+    ]
+  },
+  {
+    "source": "To transport and deploy this module, pilot a Pioneer I (Captain level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Today",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Today so far and the previous six days, in UTC.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Toggle header menu",
+    "hints": [
+      "dict:client.main.toggleHeaderMenu"
+    ]
+  },
+  {
+    "source": "Toggle map legend",
+    "hints": [
+      "dict:client.mapView.toggleMapLegend"
+    ]
+  },
+  {
+    "source": "Toggle station menu",
+    "hints": [
+      "dict:client.dialog.toggleStationMenu"
+    ]
+  },
+  {
+    "source": "Tokens",
+    "hints": [
+      "dict:pro.tokens"
+    ]
+  },
+  {
+    "source": "tongue in a",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Too far",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Too many concurrent requests.",
+    "hints": [
+      "dict:server.requestSecurity.tooManyConcurrentRequests"
+    ]
+  },
+  {
+    "source": "Too many connections.",
+    "hints": [
+      "dict:server.index.tooManyConnections"
+    ]
+  },
+  {
+    "source": "Too many requests.",
+    "hints": [
+      "dict:server.requestSecurity.tooManyRequests"
+    ]
+  },
+  {
+    "source": "TOP 3 CONTRIBUTORS",
+    "hints": [
+      "dict:client.communalProjects.topContributors"
+    ]
+  },
+  {
+    "source": "Topic",
+    "hints": [
+      "dict:pro.supportTopic"
+    ]
+  },
+  {
+    "source": "topmeta header-group",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Total",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "TOTAL",
+    "hints": [
+      "dict:client.stationMarket.total"
+    ]
+  },
+  {
+    "source": "Total distance",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Total earned",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Total level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "TOTAL RESOURCES",
+    "hints": [
+      "dict:client.stationJobs.totalResources"
+    ]
+  },
+  {
+    "source": "TOTAL STATION FEE",
+    "hints": [
+      "dict:client.stationJobs.totalStationFee"
+    ]
+  },
+  {
+    "source": "TOTAL XP",
+    "hints": [
+      "dict:client.playerStats.totalXp"
+    ]
+  },
+  {
+    "source": "TRACK",
+    "hints": [
+      "dict:client.requestTracking.track"
+    ]
+  },
+  {
+    "source": "Track the laser recipe",
+    "hints": [
+      "dict:shared.tutorial.trackCopperLaser"
+    ]
+  },
+  {
+    "source": "TRACKED CONTRACT",
+    "hints": [
+      "dict:client.requestTracking.trackedContract"
+    ]
+  },
+  {
+    "source": "TRACKED PROJECT",
+    "hints": [
+      "dict:client.requestTracking.trackedProject"
+    ]
+  },
+  {
+    "source": "Tracked project contribution progress",
+    "hints": [
+      "dict:client.requestTracking.trackedProjectContributionProgress"
+    ]
+  },
+  {
+    "source": "TRACKED RECIPE",
+    "hints": [
+      "dict:client.requestTracking.trackedRecipe"
+    ]
+  },
+  {
+    "source": "tracked-requirement tracked-recipe-requirement",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tracking began on ",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Tracking keeps the laser’s required components visible in the sidebar.\n\nClick TRACK on this recipe.",
+    "hints": [
+      "dict:shared.tutorial.trackCopperLaserText"
+    ]
+  },
+  {
+    "source": "Trade",
+    "hints": [
+      "dict:client.stationMarket.trade"
+    ]
+  },
+  {
+    "source": "Trade goods. Future game content will tie into this skill.",
+    "hints": [
+      "dict:client.playerStats.skillDescriptions.trader"
+    ]
+  },
+  {
+    "source": "Trade on the station market.",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "Trader",
+    "hints": [
+      "dict:shared.experience.trader"
+    ]
+  },
+  {
+    "source": "Trades",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Trajectory",
+    "hints": [
+      "dict:server.slingshotNames.names.17"
+    ]
+  },
+  {
+    "source": "Transaction history",
+    "hints": [
+      "dict:settings.keyActions.credits"
+    ]
+  },
+  {
+    "source": "TRANSACTION HISTORY",
+    "hints": [
+      "dict:client.creditHistory.transactionHistory"
+    ]
+  },
+  {
+    "source": "Transfer",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "TRANSFER",
+    "hints": [
+      "dict:inventory.actions.transfer"
+    ]
+  },
+  {
+    "source": "TRANSFER PART OF STACK",
+    "hints": [
+      "dict:inventory.actions.transferPartOfStack"
+    ]
+  },
+  {
+    "source": "Transforms this Storage Outpost into a Refining Outpost.",
+    "hints": [
+      "dict:client.communalProjects.addsGenericRefiningAtNormalStationSpeed"
+    ]
+  },
+  {
+    "source": "Transit",
+    "hints": [
+      "dict:server.slingshotNames.names.18"
+    ]
+  },
+  {
+    "source": "Transition",
+    "hints": [
+      "bundle:93,93,93"
+    ]
+  },
+  {
+    "source": "Transition was aborted because of invalid state",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "TransitionCancel",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "TransitionEnd",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "TransitionEvent",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "TransitionRun",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "TransitionStart",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "translate(-50%, -50%)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "translate(-50%, -50%) rotate(",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Travel",
+    "hints": [
+      "dict:navigation.travel"
+    ]
+  },
+  {
+    "source": "TRAVEL HERE",
+    "hints": [
+      "dict:client.travelControls.travelHere"
+    ]
+  },
+  {
+    "source": "Travel here and stop to deploy your radar.",
+    "hints": [
+      "dict:client.radarControls.travelHereAndStopToDeployYour"
+    ]
+  },
+  {
+    "source": "Travel here and stop to dock.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Travel here to mine this ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Travel here to use your anchor.",
+    "hints": [
+      "dict:client.claimControls.travelHereToUseYourAnchor"
+    ]
+  },
+  {
+    "source": "Travel long distances. Adds five wallet coin slots every 10 levels.",
+    "hints": [
+      "dict:client.playerStats.skillDescriptions.long_distance_traveler"
+    ]
+  },
+  {
+    "source": "Travel there and select the alloy in **Asteroid Details** to mine it. The laser’s description lists the fixed ratio consumed from the two deposits. Alloy quality is lower when either deposit’s yield differs from its expected percentage. Mining stops when either deposit runs out or cargo fills.",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "TRAVEL TIME",
+    "hints": [
+      "dict:client.travelControls.travelTime"
+    ]
+  },
+  {
+    "source": "Travel to ",
+    "hints": [
+      "dict:client.communalProjects.travelTo"
+    ]
+  },
+  {
+    "source": "Travel to an asteroid with Iron so you can start mining.\n\nIron found at ({x}, {y}).\nSelect the coordinate.\nClick TRAVEL HERE.",
+    "hints": [
+      "dict:shared.tutorial.theDirectorateHasRevealedAnIronDeposit"
+    ]
+  },
+  {
+    "source": "Travel to an asteroid with Iron so you can start mining.\n\nSearching near {stationName} for an Iron deposit. Your destination will appear here.",
+    "hints": [
+      "dict:shared.tutorial.theDirectorateIsSurveyingTheAreaAround"
+    ]
+  },
+  {
+    "source": "Travel to selected coordinate",
+    "hints": [
+      "dict:client.main.travelToSelectedCoordinate"
+    ]
+  },
+  {
+    "source": "Travel to this ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Travel to this project before delivering.",
+    "hints": [
+      "dict:server.communalProjects.travelToThisProjectBeforeDelivering"
+    ]
+  },
+  {
+    "source": "travel:",
+    "hints": [
+      "bundle:147,147,147"
+    ]
+  },
+  {
+    "source": "Traverse",
+    "hints": [
+      "dict:server.slingshotNames.names.19",
+      "dict:server.stationNames.traverse"
+    ]
+  },
+  {
+    "source": "tub girl",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Tutorial",
+    "hints": [
+      "dict:shared.tutorial.directorateInduction"
+    ]
+  },
+  {
+    "source": "Tutorial complete",
+    "hints": [
+      "dict:shared.tutorial.inductionCompleteReplicant"
+    ]
+  },
+  {
+    "source": "tutorial-tooltip page-guide-card",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "tutorial-tooltip slingshot-flight-status",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "tutorial-tooltip talent-reminder",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Twinfin",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "two girls one cup",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "UI scale",
+    "hints": [
+      "dict:settings.uiScale"
+    ]
+  },
+  {
+    "source": "Ultraviolet",
+    "hints": [
+      "dict:server.stationNames.ultraviolet"
+    ]
+  },
+  {
+    "source": "Unable to preload CSS for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unassigned",
+    "hints": [
+      "dict:settings.unassigned"
+    ]
+  },
+  {
+    "source": "unavailable",
+    "hints": [
+      "dict:common.unavailable"
+    ]
+  },
+  {
+    "source": "Unavailable",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unban",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unban ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unblock",
+    "hints": [
+      "dict:settings.unblock"
+    ]
+  },
+  {
+    "source": "Unblock ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Uncharted space",
+    "hints": [
+      "dict:client.mapHover.unchartedSpace"
+    ]
+  },
+  {
+    "source": "Uncharted space. Travel to survey.",
+    "hints": [
+      "dict:client.coordinateInfo.unchartedSpaceTravelToSurvey"
+    ]
+  },
+  {
+    "source": "Under construction",
+    "hints": [
+      "dict:client.fleetDirectory.underConstruction",
+      "dict:client.constructionSites.underConstruction"
+    ]
+  },
+  {
+    "source": "Under construction by ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Undo one planned rank of ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unexpected checkout item.",
+    "hints": [
+      "dict:pro.invalidItem"
+    ]
+  },
+  {
+    "source": "Unexpected checkout mapping.",
+    "hints": [
+      "dict:pro.invalidCheckout"
+    ]
+  },
+  {
+    "source": "Unexpected Stripe event environment.",
+    "hints": [
+      "dict:pro.invalidEvent"
+    ]
+  },
+  {
+    "source": "Unexpected subscription mapping.",
+    "hints": [
+      "dict:pro.invalidSubscription"
+    ]
+  },
+  {
+    "source": "Unfilled credits returned.",
+    "hints": [
+      "dict:client.stationMarket.unfilledCreditsReturned"
+    ]
+  },
+  {
+    "source": "Unfilled goods returned to station inventory.",
+    "hints": [
+      "dict:client.stationMarket.unfilledGoodsReturnedToInventory"
+    ]
+  },
+  {
+    "source": "Unfueled",
+    "hints": [
+      "dict:client.stationJobs.unfueledLasers"
+    ]
+  },
+  {
+    "source": "Unidentified",
+    "hints": [
+      "bundle:93,93,93"
+    ]
+  },
+  {
+    "source": "Unique contributors",
+    "hints": [
+      "dict:client.communalProjects.uniqueContributors"
+    ]
+  },
+  {
+    "source": "Unit price (credits)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unknown page guide or status.",
+    "hints": [
+      "dict:client.pageGuide.invalid"
+    ]
+  },
+  {
+    "source": "Unlimited",
+    "hints": [
+      "dict:client.asteroidDetails.unlimited",
+      "dict:client.marketOrderBook.unlimited"
+    ]
+  },
+  {
+    "source": "Unlimited acceptance",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "Unlimited deliveries · closes ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Unload",
+    "hints": [
+      "dict:deliveryDrones.unload"
+    ]
+  },
+  {
+    "source": "UNLOAD AT",
+    "hints": [
+      "dict:client.shipOperations.unloadAt"
+    ]
+  },
+  {
+    "source": "Unload excess cargo before removing the Cargo Expansion.",
+    "hints": [
+      "dict:shared.cargo.unloadExcessCargoBeforeRemovingTheCargo"
+    ]
+  },
+  {
+    "source": "Unload excess fuel cartridges before removing the Auxiliary Fuel Tank.",
+    "hints": [
+      "dict:shared.equipment.unloadExcessFuel"
+    ]
+  },
+  {
+    "source": "Unload Fuel",
+    "hints": [
+      "dict:deliveryDrones.unloadFuel"
+    ]
+  },
+  {
+    "source": "Unload Liquid Hydrogen Cartridges",
+    "hints": [
+      "dict:porter.unloadFuel"
+    ]
+  },
+  {
+    "source": "Unload Nuclear Fuel Cartridges",
+    "hints": [
+      "dict:boomerang.unloadFuel"
+    ]
+  },
+  {
+    "source": "UNLOAD SHIP CARGO",
+    "hints": [
+      "dict:client.stationInventory.unloadShipCargo"
+    ]
+  },
+  {
+    "source": "Unload the existing cartridges before changing fuel type.",
+    "hints": [
+      "dict:shared.poweredMining.matching"
+    ]
+  },
+  {
+    "source": "Unload the packaged ship into this station's storage first.",
+    "hints": [
+      "dict:server.storePackedShips.unloadPackagedWayfarer"
+    ]
+  },
+  {
+    "source": "Unload to ship",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unload to station",
+    "hints": [
+      "dict:client.shipOperations.unloadToStation"
+    ]
+  },
+  {
+    "source": "Unload your cargo",
+    "hints": [
+      "dict:shared.tutorial.unloadYourCargo"
+    ]
+  },
+  {
+    "source": "Unlock ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unlock cosmetic",
+    "hints": [
+      "dict:banners.purchaseTitle"
+    ]
+  },
+  {
+    "source": "Unlock the next laser",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "Unlock: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unlocked by earning ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unlocked by reaching ",
+    "hints": [
+      "bundle:2,2,2"
+    ]
+  },
+  {
+    "source": "Unlocked by reaching total level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Unpack drone",
+    "hints": [
+      "dict:deliveryDrones.unpack"
+    ]
+  },
+  {
+    "source": "Unpack ship",
+    "hints": [
+      "dict:client.shipOperations.unpackShip"
+    ]
+  },
+  {
+    "source": "Unpack this ship at a station instead of dumping it.",
+    "hints": [
+      "dict:shared.ships.unpackInsteadOfDumping"
+    ]
+  },
+  {
+    "source": "Unpaid fuel usage",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unread",
+    "hints": [
+      "dict:news.unreadLabel"
+    ]
+  },
+  {
+    "source": "Unscheduled",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Unsupported ship mount configuration",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Untiered",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "UNTRACK",
+    "hints": [
+      "dict:client.requestTracking.untrack"
+    ]
+  },
+  {
+    "source": "Unused refueling project funds",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Up to 30 messages, newest first.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "UPDATE AVAILABLE",
+    "hints": [
+      "dict:client.mapView.updateAvailable"
+    ]
+  },
+  {
+    "source": "Updating…",
+    "hints": [
+      "dict:client.notifications.updatingClient"
+    ]
+  },
+  {
+    "source": "Upgrade ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Upgrade outpost to a full station",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostToAFullStation"
+    ]
+  },
+  {
+    "source": "Upgrade outpost with a market",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostWithAMarket"
+    ]
+  },
+  {
+    "source": "Upgrade outpost with a shipyard",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostWithAShipyard"
+    ]
+  },
+  {
+    "source": "Upgrade outpost with fabrication",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostWithFabrication"
+    ]
+  },
+  {
+    "source": "Upgrade outpost with printing",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostWithPrinting"
+    ]
+  },
+  {
+    "source": "Upgrade outpost with refining",
+    "hints": [
+      "dict:shared.notificationCopy.upgradeOutpostWithRefining"
+    ]
+  },
+  {
+    "source": "Upgrades this outpost to a full station.",
+    "hints": [
+      "dict:client.communalProjects.upgradesThisOutpostToAFullStation"
+    ]
+  },
+  {
+    "source": "Uranium",
+    "hints": [
+      "dict:materials.uranium"
+    ]
+  },
+  {
+    "source": "Uranium accepted: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Uranium Cartridges",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Uranium Laser Head",
+    "hints": [
+      "dict:shared.recipes.uraniumLaserHead"
+    ]
+  },
+  {
+    "source": "Uranium Miner",
+    "hints": [
+      "dict:shared.talents.uraniumMiner.name"
+    ]
+  },
+  {
+    "source": "urethra play",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Usage toward next bill",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Usage trigger",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Use a shipyard to cancel a ship project.",
+    "hints": [
+      "dict:server.storeShips.useAShipyardToCancelAShip"
+    ]
+  },
+  {
+    "source": "Use a station or outpost with a shipyard to build ships.",
+    "hints": [
+      "dict:server.storeShips.useAStationOrOutpostWithA"
+    ]
+  },
+  {
+    "source": "Use a unique name of 2–20 characters: A–Z, a–z, 0–9, _ or -. Each rename costs",
+    "hints": [
+      "dict:client.playerRename.useAUniqueNameOf220"
+    ]
+  },
+  {
+    "source": "Use a Veyran laser",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Use free respec",
+    "hints": [
+      "dict:client.talents.useRespec"
+    ]
+  },
+  {
+    "source": "Use the market",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Use the submit key in production dialogs",
+    "hints": [
+      "dict:settings.useProductionShortcut"
+    ]
+  },
+  {
+    "source": "USED / CAPACITY",
+    "hints": [
+      "dict:client.worldPages.usedCapacity"
+    ]
+  },
+  {
+    "source": "Used / permitted",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "User not found.",
+    "hints": [
+      "dict:common.errors.guestNotFound"
+    ]
+  },
+  {
+    "source": "Username",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "uses 1% cartridge charge",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Using addListener() without 'await' is deprecated.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Utility Modules",
+    "hints": [
+      "dict:client.stationJobs.utilityModules"
+    ]
+  },
+  {
+    "source": "Utility Slot",
+    "hints": [
+      "dict:inventory.labels.utilitySlot"
+    ]
+  },
+  {
+    "source": "Vector",
+    "hints": [
+      "dict:server.slingshotNames.names.20",
+      "dict:server.stationNames.vector"
+    ]
+  },
+  {
+    "source": "Veinseeker",
+    "hints": [
+      "dict:shared.ships.veinseeker"
+    ]
+  },
+  {
+    "source": "Velocity",
+    "hints": [
+      "dict:server.slingshotNames.names.21"
+    ]
+  },
+  {
+    "source": "venus mound",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Verification code (case-sensitive)",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Verified email: ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Verify code",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Verify your email before entering the world. Future sign-in uses email codes.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Verify your email in Profile first.",
+    "hints": [
+      "dict:pro.verify"
+    ]
+  },
+  {
+    "source": "Verify your email in Profile to buy or redeem tokens.",
+    "hints": [
+      "dict:pro.emailHelp"
+    ]
+  },
+  {
+    "source": "Verify your email in Profile to contact support.",
+    "hints": [
+      "dict:pro.supportVerify"
+    ]
+  },
+  {
+    "source": "Verifying your email permanently disables your access key and signs out browsers using it. Your progress stays with this account.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veteran",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra",
+    "hints": [
+      "bundle:2,2,2"
+    ]
+  },
+  {
+    "source": "Veyra ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Access",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra alloy lanes",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Veyra Communication",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Communicator",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Communicator Leader",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Data Courier",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Discovery",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Discovery Leader",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Discovery Participant",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra expedition delivery",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra NPC",
+    "hints": [
+      "dict:client.marketOrderBook.veyraNpc"
+    ]
+  },
+  {
+    "source": "Veyra Observation",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra Observation Construction",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra observation posts",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Veyra Observation Specialist",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra orbital resupply",
+    "hints": [
+      "bundle:94,94,95"
+    ]
+  },
+  {
+    "source": "Veyra orbital resupply closed",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra orbital resupply complete",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyra's blue oceans and rugged green continents, with Storm Ian spiralling over the northern ocean.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Veyra’s North Star",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyran",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Veyran ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Veyran Alloy Miner",
+    "hints": [
+      "dict:shared.talents.veyranAlloyMiner.name"
+    ]
+  },
+  {
+    "source": "Veyran Citizen",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "View daily tasks",
+    "hints": [
+      "dict:welcome.openTasks"
+    ]
+  },
+  {
+    "source": "View transition was skipped because document visibility state is hidden.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "ViewTransition",
+    "hints": [
+      "bundle:86,91"
+    ]
+  },
+  {
+    "source": "Violet Veil",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "violet wand",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Visit a full station to deliver contracts.",
+    "hints": [
+      "dict:server.store.visitAFullStationToDeliverContracts"
+    ]
+  },
+  {
+    "source": "Visit a station or outpost with a market.",
+    "hints": [
+      "dict:server.playerStations.visitAStationOrOutpostWithA"
+    ]
+  },
+  {
+    "source": "Visit the station at (0,0) to use its machines.",
+    "hints": [
+      "dict:server.store.visitTheStationAt00To"
+    ]
+  },
+  {
+    "source": "Visit your deployed anchor to use it.",
+    "hints": [
+      "dict:server.storeClaims.visitYourDeployedAnchorToUseIt"
+    ]
+  },
+  {
+    "source": "Visit your deployed radar to destroy it.",
+    "hints": [
+      "dict:server.storeRadar.visitYourDeployedRadarToDestroyIt"
+    ]
+  },
+  {
+    "source": "Visit your deployed radar to refuel it.",
+    "hints": [
+      "dict:server.storeRadar.visitYourDeployedRadarToRefuelIt"
+    ]
+  },
+  {
+    "source": "vite:preloadError",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Void",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.12",
+      "dict:server.stationNames.void"
+    ]
+  },
+  {
+    "source": "Voyager",
+    "hints": [
+      "dict:server.slingshotNames.names.22"
+    ]
+  },
+  {
+    "source": "Wait ",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "Wait for refining",
+    "hints": [
+      "dict:shared.tutorial.awaitRefiningOrMineMore"
+    ]
+  },
+  {
+    "source": "Wait for ship construction to finish.",
+    "hints": [
+      "dict:server.storeShips.waitForShipConstructionToFinish"
+    ]
+  },
+  {
+    "source": "Wait ten seconds between comments.",
+    "hints": [
+      "dict:news.commentCooldown"
+    ]
+  },
+  {
+    "source": "WAITING · STARTS IN ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Waiting for a full load of selected ore",
+    "hints": [
+      "dict:client.shipOperations.waitingForAFullLoadOfSelected"
+    ]
+  },
+  {
+    "source": "Waiting for cargo space · ",
+    "hints": [
+      "dict:mining.fragments.waitingForCargoSpace"
+    ]
+  },
+  {
+    "source": "Waiting for cargo space.",
+    "hints": [
+      "dict:client.infoPanel.waitingForCargoSpace"
+    ]
+  },
+  {
+    "source": "Waiting for deadline",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Waiting for Fuel · needs ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Waiting for station storage",
+    "hints": [
+      "dict:client.shipOperations.waitingForStationStorage"
+    ]
+  },
+  {
+    "source": "Wallet",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "WALLET",
+    "hints": [
+      "dict:client.talents.tabs.wallet"
+    ]
+  },
+  {
+    "source": "Wallet · ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Wallet → Inventory",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Wallet Capacity",
+    "hints": [
+      "dict:shared.talents.walletCapacity.name"
+    ]
+  },
+  {
+    "source": "wallet:0",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Water",
+    "hints": [
+      "dict:materials.water"
+    ]
+  },
+  {
+    "source": "Wayfarer",
+    "hints": [
+      "dict:shared.ships.wayfarer"
+    ]
+  },
+  {
+    "source": "Wayfarer has no cargo hold.",
+    "hints": [
+      "dict:shared.ships.noCargoHold"
+    ]
+  },
+  {
+    "source": "Wayfarer has no Drone Bay or module slots.",
+    "hints": [
+      "dict:shared.ships.noDroneBayOrModules"
+    ]
+  },
+  {
+    "source": "Wayfarer has no module slots.",
+    "hints": [
+      "dict:shared.ships.noModuleSlots"
+    ]
+  },
+  {
+    "source": "We can’t connect to the server. Your internet connection may be interrupted, or the server may be updating or experiencing issues. Please wait while we reconnect automatically.",
+    "hints": [
+      "dict:client.connectionStatus.interruptedMessage"
+    ]
+  },
+  {
+    "source": "We received your request and emailed you a confirmation.",
+    "hints": [
+      "dict:pro.supportReceived"
+    ]
+  },
+  {
+    "source": "We received your request, but could not send your confirmation email. You don’t need to send the request again.",
+    "hints": [
+      "dict:pro.supportConfirmationFailed"
+    ]
+  },
+  {
+    "source": "We’ll send a verification code to your email.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Webkit",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "Welcome",
+    "hints": [
+      "dict:settings.keyActions.welcome"
+    ]
+  },
+  {
+    "source": "Welcome to Orefarer, and thanks for being part of the open beta! We encourage everyone to share feedback, suggestions and bug reports on Discord. Player ideas frequently make it into the game, so your input can help shape what comes next. Orefarer is still in active development, and new features and balance changes may change how you play. Thanks for exploring with us!",
+    "hints": [
+      "dict:welcome.message"
+    ]
+  },
+  {
+    "source": "Welcome to the Shipyard",
+    "hints": [
+      "dict:client.pageGuide.shipyard.0.title"
+    ]
+  },
+  {
+    "source": "Welcome, replicant",
+    "hints": [
+      "dict:shared.tutorial.welcomeReplicant"
+    ]
+  },
+  {
+    "source": "West",
+    "hints": [
+      "bundle:94"
+    ]
+  }
+]

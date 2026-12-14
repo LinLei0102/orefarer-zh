@@ -1,0 +1,1 @@
+import fs from 'node:fs';const s=fs.readFileSync('recon/index-CimZglF5.js','utf8');let i=s.indexOf('commendsLeadingContributors');console.log(s.slice(i-4200,i+1700));

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Veyra observation post: dish, braced instrument housing and segmented wings</title>
+<g fill="#e7bd65">
+<path d="M18 17Q50 44 82 17L75 32Q50 53 25 32Z"/>
+<path d="M46 5H54V31H46ZM46 38H54V50H46Z"/>
+<path fill-rule="evenodd" d="M38 47H62L70 55V77L61 86H39L30 77V55ZM40 53H60L64 57V74L58 80H42L36 74V57Z"/>
+<path d="M43 58H57V71H43ZM40 74H60V77H40ZM45 86H55V94H45ZM38 94H62V98H38Z"/>
+<path d="M22 57L34 62V67L22 62ZM22 74L34 68V73L22 79ZM66 62L78 57V62L66 67ZM66 68L78 74V79L66 73Z"/>
+</g>
+<g fill="none" stroke="#e7bd65" stroke-width="4" stroke-linejoin="miter">
+<path d="M5 55L23 51V81L5 86ZM77 51L95 55V86L77 81Z"/>
+<path stroke-width="3" d="M14 53V83M5 65L23 61M5 76L23 72M86 53V83M77 61L95 65M77 72L95 76"/>
+</g></svg>

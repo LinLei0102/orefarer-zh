@@ -1,0 +1,554 @@
+[
+  {
+    "source": "wet dream",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "When assembly finishes, open **Ships** at the station and switch to your new hull. Its engine mount starts empty. Specialized Delvers and Narwhals already have a permanent mining laser.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "While docked, select an engine in your inventory, then select the ship’s **Engine** slot. You can also drag it onto the slot. If the hull has an empty laser mount, fit a laser for the ore you want to mine the same way.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "While fueled, reserves new asteroid mining for you and invited players and pauses asteroid expiry. Fuel tank ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "While powered and enabled, this station scans for asteroids within ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "white power",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Wiki",
+    "hints": [
+      "dict:settings.keyActions.wiki"
+    ]
+  },
+  {
+    "source": "Wiki pages",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Windows",
+    "hints": [
+      "dict:settings.metaKeyNames.windows"
+    ]
+  },
+  {
+    "source": "Wiring Bundle",
+    "hints": [
+      "dict:shared.recipes.wiringBundle"
+    ]
+  },
+  {
+    "source": "Withdraw",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Withdraw ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Withdraw blueprint",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Withdraw home equipment",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Withdraw Silver Coins",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Withdraw subscription tokens",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "WORKING…",
+    "hints": [
+      "dict:client.stationMarket.working"
+    ]
+  },
+  {
+    "source": "World state is catching up. Try again shortly.",
+    "hints": [
+      "dict:server.routeWork.worldStateIsCatchingUpTryAgain"
+    ]
+  },
+  {
+    "source": "World update failed.",
+    "hints": [
+      "dict:server.index.worldUpdateFailed"
+    ]
+  },
+  {
+    "source": "Wrapped Lump of Coal",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "wrapping men",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Wrapping Paper",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "Wreaths",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Wreathweaver",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "wrinkled starfish",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ws:",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "wss:",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "x acceleration",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "XL (16px)",
+    "hints": [
+      "dict:client.chat.fontSizes.3"
+    ]
+  },
+  {
+    "source": "xlink:actuate",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xlink:arcrole",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xlink:href",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "xlink:role",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xlink:show",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xlink:title",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xlink:type",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xml:base",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xml:lang",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xml:space",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "xmlns:xlink",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "XP earned",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Yellow",
+    "hints": [
+      "dict:pro.colors.yellow"
+    ]
+  },
+  {
+    "source": "yellow showers",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Yesterday",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "You already have a Bee assigned to this material on this asteroid.",
+    "hints": [
+      "dict:mining.errors.beeAlreadyAssigned"
+    ]
+  },
+  {
+    "source": "You can build one ship or shuttle at a time at this shipyard.",
+    "hints": [
+      "dict:client.shipOperations.oneActiveShipProjectPerPlayerAt"
+    ]
+  },
+  {
+    "source": "You can rename again on",
+    "hints": [
+      "dict:client.playerRename.youCanRenameAgainOn"
+    ]
+  },
+  {
+    "source": "You don't have ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "You have been chosen to serve the Directorate. Your vessel and continued existence have been provisioned for one purpose: extract resources and sustain our expansion. This sector is already at work. Take your place in it. Acknowledge these orders to begin.",
+    "hints": [
+      "dict:shared.tutorial.youHaveBeenChosenToServeThe"
+    ]
+  },
+  {
+    "source": "You have new Talent Points to spend. Open your Player page and choose Talents.",
+    "hints": [
+      "dict:client.talents.reminderText"
+    ]
+  },
+  {
+    "source": "You have no completed ships docked at this station.",
+    "hints": [
+      "dict:client.shipOperations.noDockedShips"
+    ]
+  },
+  {
+    "source": "You have no shuttles at this station. You can assign up to four of your Porters, Boomerangs, or Tenders here in any combination.",
+    "hints": [
+      "dict:deliveryDrones.noStationShuttles"
+    ]
+  },
+  {
+    "source": "You haven’t blocked anyone.",
+    "hints": [
+      "dict:settings.noBlockedUsers"
+    ]
+  },
+  {
+    "source": "You must be docked at a station to perform this action.",
+    "hints": [
+      "dict:stations.errors.mustBeDocked"
+    ]
+  },
+  {
+    "source": "You must be docked at this station to perform this action.",
+    "hints": [
+      "dict:stations.errors.mustBeDockedHere"
+    ]
+  },
+  {
+    "source": "You must stop traveling to perform this action.",
+    "hints": [
+      "dict:common.errors.mustStopTraveling"
+    ]
+  },
+  {
+    "source": "You need ",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "You're ready to fulfill contracts, contribute to projects and build your next mining laser.\n\nNeed materials you can’t mine yet? Check the Market for ore or refined goods.\n\nChoose your own priorities from here. Good luck, and enjoy the journey!",
+    "hints": [
+      "dict:shared.tutorial.exploreExtractRefinePrintFabricateTradeFulfill"
+    ]
+  },
+  {
+    "source": "You’ve reached this station’s open order limit (",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "Your ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your anchor is at (",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your anchor is here. Travel here to inspect it.",
+    "hints": [
+      "dict:client.claimControls.yourAnchorIsHereTravelHereTo"
+    ]
+  },
+  {
+    "source": "Your Claim Anchor: (",
+    "hints": [
+      "dict:client.worldPages.yourClaimAnchor"
+    ]
+  },
+  {
+    "source": "Your contribution brings this project closer to completion.",
+    "hints": [
+      "dict:client.communalProjects.yourContributionBringsThisProjectCloserTo"
+    ]
+  },
+  {
+    "source": "Your daily tasks are ready for the journey ahead.",
+    "hints": [
+      "dict:welcome.tasksMessage"
+    ]
+  },
+  {
+    "source": "Your free activations have been used. Review the rental price to continue.",
+    "hints": [
+      "dict:pro.noFreeLanes"
+    ]
+  },
+  {
+    "source": "YOUR INVENTORY",
+    "hints": [
+      "dict:client.communalProjects.yourInventory"
+    ]
+  },
+  {
+    "source": "YOUR JOBS",
+    "hints": [
+      "dict:client.stationPages.yourJobs"
+    ]
+  },
+  {
+    "source": "Your laser mines ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your next contribution has been selected by ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your open orders",
+    "hints": [
+      "dict:client.stationMarket.yourOpenOrders"
+    ]
+  },
+  {
+    "source": "Your order",
+    "hints": [
+      "dict:client.stationMarket.yourOrder"
+    ]
+  },
+  {
+    "source": "Your order history",
+    "hints": [
+      "dict:client.stationMarket.yourOrderHistory"
+    ]
+  },
+  {
+    "source": "Your original is released intact. You receive no blueprint.",
+    "hints": [
+      "dict:client.shipOperations.copySourceReleased"
+    ]
+  },
+  {
+    "source": "Your progress is safe. No work has been lost.",
+    "hints": [
+      "dict:client.connectionStatus.progressSafe"
+    ]
+  },
+  {
+    "source": "YOUR QUEUE",
+    "hints": [
+      "dict:client.stationJobs.yourQueue"
+    ]
+  },
+  {
+    "source": "Your radar",
+    "hints": [
+      "dict:client.mapHover.yourRadar"
+    ]
+  },
+  {
+    "source": "Your radar is at (",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your Radar: (",
+    "hints": [
+      "dict:client.worldPages.yourRadar"
+    ]
+  },
+  {
+    "source": "Your refining job is processing the ore.\n\nWait for the notification that your Iron is ready.\nYou can mine more Iron while you wait.",
+    "hints": [
+      "dict:shared.tutorial.yourIronRefiningOrderIsRegisteredWait"
+    ]
+  },
+  {
+    "source": "Your renewal changed. Your token was returned. Try again after checking billing.",
+    "hints": [
+      "dict:pro.changedRenewal"
+    ]
+  },
+  {
+    "source": "Your report was sent to support.",
+    "hints": [
+      "dict:pro.reportReceived"
+    ]
+  },
+  {
+    "source": "Your request could not be sent. Please try again.",
+    "hints": [
+      "dict:pro.supportFailed"
+    ]
+  },
+  {
+    "source": "Your ship in transit",
+    "hints": [
+      "dict:client.mapView.yourShipInTransit"
+    ]
+  },
+  {
+    "source": "Your ship is here",
+    "hints": [
+      "dict:client.mapHover.yourShipIsHere"
+    ]
+  },
+  {
+    "source": "Your shuttle slots: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Your station job capacity is full. Collect outputs or cancel waiting jobs.",
+    "hints": [
+      "dict:client.stationJobs.batchExceedsJobLimit"
+    ]
+  },
+  {
+    "source": "Your storage",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Your uranium contribution: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Zenith",
+    "hints": [
+      "dict:server.stationNames.zenith"
+    ]
+  },
+  {
+    "source": "Zoom in",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Zoom out",
+    "hints": [
+      "bundle:95"
+    ]
+  }
+]

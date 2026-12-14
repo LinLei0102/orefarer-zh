@@ -1,0 +1,3136 @@
+{
+  "pro": {
+    "report": "Report",
+    "reportPlayer": {
+      "$fn": "e=>`Report ${e}`"
+    },
+    "reportHistory": "Support will receive both usernames, your description, and both players’ recent chat messages.",
+    "reportDescription": "Description",
+    "reportSend": "Send report",
+    "reportReceived": "Your report was sent to support.",
+    "reportInvalid": "Enter a description of up to 1,000 characters.",
+    "supportTitle": "Contact support",
+    "supportVerify": "Verify your email in Profile to contact support.",
+    "supportTopic": "Topic",
+    "supportChoose": "Choose a topic",
+    "supportMessage": "Message",
+    "supportSend": "Send message",
+    "supportSending": "Sending…",
+    "supportInvalid": "Choose a topic and enter a message of up to 1,000 characters.",
+    "supportFailed": "Your request could not be sent. Please try again.",
+    "supportReceived": "We received your request and emailed you a confirmation.",
+    "supportConfirmationFailed": "We received your request, but could not send your confirmation email. You don’t need to send the request again.",
+    "confirmSale": "Confirm sale",
+    "loadingOrders": "Checking buy orders…",
+    "noMarketFees": "No market fees on subscription tokens.",
+    "saleQuestion": {
+      "$fn": "(e,t)=>`Are you sure you want to sell ${e} subscription token${e===1?\"\":\"s\"} for ${t} credits?`"
+    },
+    "instantSale": {
+      "$fn": "(e,t)=>e===t?\"This sale is instant because there is a matching buy order.\":`${e} of ${t} tokens will sell instantly against matching buy orders. The remaining ${t-e} will be listed.`"
+    },
+    "openStripe": "Open Stripe in a new tab",
+    "title": "Orefarer Pro",
+    "token": "Orefarer Subscription",
+    "inventoryTokenHelp": "Add this subscription token to your wallet, then redeem it in the Pro tab for 30 days of Pro.",
+    "category": "Subscription",
+    "monthlyTitle": "Monthly subscription",
+    "monthlyDetail": "Pro activates automatically and renews each month.",
+    "tokenTitle": "One-off tokens",
+    "tokenDetail": "Activate a token for 30 days of Pro, keep it for later, or trade it on the market.",
+    "perks": "Pro perks",
+    "customizeAt": "Choose your colors, chat name style and border in Player → Edit profile.",
+    "monthlySupport": "Support Orefarer. Help fund the game and its ongoing development. Orefarer will never become Pay2win or Pay2play and the subscription is 100% optional.",
+    "perkCards": [
+      {
+        "title": "Banner borders",
+        "description": "Access to aditional banner borders.",
+        "icon": "pro-token"
+      },
+      {
+        "title": "Chat appearance",
+        "description": "Choose a color and style for your name in game chat.",
+        "icon": "chat-bubble"
+      },
+      {
+        "title": "Ship glow",
+        "description": "Ability to add a glow effect to your ship.",
+        "icon": "orefarer-ship"
+      },
+      {
+        "title": "Ship trail",
+        "description": "Leave a colored trail during flight.",
+        "icon": "rocket-thruster"
+      },
+      {
+        "title": "Extra wallet slot",
+        "description": "Carry a second stack of Silver Coins with the same capacity as your first.",
+        "icon": "coins"
+      },
+      {
+        "title": "10 free lane activations",
+        "description": "This allows you to rent the extra production lane 10 times per month, for 24 hours each time, without paying credits.",
+        "icon": "factory-arm"
+      }
+    ],
+    "freeLane": {
+      "$fn": "e=>`Activate this lane for 24 hours with Pro. ${e} free activations remaining.`"
+    },
+    "noFreeLanes": "Your free activations have been used. Review the rental price to continue.",
+    "laneBalance": {
+      "$fn": "e=>`${e} of 10 free lane activations remaining this period.`"
+    },
+    "activeRequired": "Active Pro membership required.",
+    "proUnlock": "Pro required",
+    "chatAppearance": "Chat appearance",
+    "chatNameStyle": "Chat name style",
+    "styles": {
+      "normal": "Normal",
+      "bold": "Bold",
+      "italic": "Italic",
+      "glowing": "Glowing"
+    },
+    "invalidStyle": "Choose an available chat name style.",
+    "colorLabels": {
+      "chatColor": "Chat name color",
+      "shipHue": "Ship glow",
+      "shipTrail": "Ship trail"
+    },
+    "colors": {
+      "default": "Default",
+      "grey": "Grey",
+      "yellow": "Yellow",
+      "green": "Green",
+      "red": "Red",
+      "blue": "Blue"
+    },
+    "invalidColor": "Choose an available color.",
+    "walletBalance": {
+      "$fn": "(e,t)=>`Wallet · ${e} / ${t} items`"
+    },
+    "subscribed": "Monthly subscription linked",
+    "tokens": "Tokens",
+    "icon": "Pro",
+    "verify": "Verify your email in Profile first.",
+    "unavailable": "Billing is currently unavailable.",
+    "subscription": "Subscribe · €3.99/month",
+    "manage": "Manage billing",
+    "buyTokens": "Buy tokens",
+    "buy": "Buy tokens · €3.99 each",
+    "redeem": "Redeem 1 token · 30 days",
+    "emailHelp": "Verify your email in Profile to buy or redeem tokens.",
+    "resume": "Continue checkout",
+    "cancel": "Cancel checkout",
+    "pendingMonthly": "Pending monthly subscription",
+    "expired": "The request expired.",
+    "confirming": "Confirming payment…",
+    "updated": "Subscription updated.",
+    "walletLimit": "Check your available subscription tokens and free wallet space (50 maximum).",
+    "invalidPrice": "The configured Stripe price does not match this purchase.",
+    "invalidRequest": "Choose a valid purchase request.",
+    "differentRequest": "Choose a new request for a different purchase.",
+    "pendingAction": "Finish the pending subscription action first.",
+    "alreadySubscribed": "Manage your existing subscription in the billing portal.",
+    "pendingRenewal": "Resolve the pending renewal before redeeming a token.",
+    "changedEnvironment": "The billing environment has changed.",
+    "invalidEnvironment": "The Stripe environment does not match.",
+    "invalidSubscription": "Unexpected subscription mapping.",
+    "changedRenewal": "Your renewal changed. Your token was returned. Try again after checking billing.",
+    "invalidCheckout": "Unexpected checkout mapping.",
+    "invalidItem": "Unexpected checkout item.",
+    "invalidPending": "Choose your pending checkout.",
+    "invalidAction": "Choose a billing action.",
+    "invalidQuantity": "Choose 1 to 50 tokens.",
+    "noAccount": "No billing account yet.",
+    "invalidEvent": "Unexpected Stripe event environment.",
+    "through": {
+      "$fn": "e=>`Pro through ${e}.`"
+    },
+    "slot": {
+      "$fn": "e=>`Subscription tokens: ${e} of 50`"
+    },
+    "pendingTokens": {
+      "$fn": "e=>`Pending token purchase (×${e})`"
+    }
+  },
+  "lore": {
+    "title": "Lore",
+    "pagesLabel": "Lore pages",
+    "loading": "Loading lore…",
+    "empty": "No lore pages are available yet.",
+    "showLeaderboard": "Show leaderboard",
+    "leaderboardTitle": {
+      "$fn": "e=>`${e} · Leaderboard`"
+    },
+    "leaderboardLoading": "Loading leaderboard…",
+    "leaderboardEmpty": "No scored contributions were recorded.",
+    "leaderboardLabel": "Final event leaderboard · Points"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "control": "Control",
+    "keybindings": "Key bindings",
+    "useProductionShortcut": "Use the submit key in production dialogs",
+    "unassigned": "Unassigned",
+    "metaKeyNames": {
+      "apple": "Command (⌘)",
+      "windows": "Windows",
+      "linux": "Super",
+      "chromeOS": "Launcher"
+    },
+    "resetKeybindings": "Restore default keys",
+    "keyActions": {
+      "inventory": "Ship inventory",
+      "notifications": "Notifications",
+      "projects": "Projects",
+      "station": "Current station",
+      "daily-tasks": "Daily tasks",
+      "market": "Market",
+      "credits": "Transaction history",
+      "welcome": "Welcome",
+      "stations": "Stations",
+      "ships": "Ships",
+      "stock": "Inventory directory",
+      "standing": "Standing",
+      "player": "Player",
+      "lore": "Lore",
+      "event": "Current event",
+      "chat": "Global chat",
+      "wiki": "Wiki",
+      "news": "News",
+      "settings": "Settings",
+      "admin": "Admin",
+      "ship": "Ship details",
+      "drones": "Drone Bay",
+      "coordinate": "Selected coordinate information",
+      "panUp": "Pan map up",
+      "panDown": "Pan map down",
+      "panLeft": "Pan map left",
+      "panRight": "Pan map right",
+      "submitProduction": "Submit production dialog",
+      "splitStack": "Split stack while moving",
+      "resizeStep": "Larger keyboard resize step"
+    },
+    "autoSelectCraftingInput": "Auto select crafting input",
+    "returnForProduction": "Return for submit on production dialogs",
+    "chat": "Chat",
+    "notifications": "Notifications",
+    "hideGrid": "Hide grid",
+    "hideStars": "Hide stars",
+    "showOtherShipGlow": "Show other players’ ship glow",
+    "showOtherShipTrails": "Show other players’ ship trails",
+    "blockedUsers": "Blocked users",
+    "adminBlockProtected": "Admins cannot be blocked.",
+    "blockUser": "Block user",
+    "unblock": "Unblock",
+    "unblockPlayer": {
+      "$fn": "e=>`Unblock ${e}`"
+    },
+    "noBlockedUsers": "You haven’t blocked anyone.",
+    "loadingBlockedUsers": "Loading blocked users…",
+    "uiScale": "UI scale",
+    "shuttleDestinationSort": "Sort shuttle destinations by",
+    "distanceFromShuttle": "Distance from shuttle",
+    "distanceFromShip": "Distance from your ship",
+    "openOnSingleClick": "Open Asteroid/Station on single click"
+  },
+  "shipAppearance": {
+    "color": "Ship color",
+    "droneColor": "Public Drone and Shuttle Color",
+    "classes": {
+      "light": "Light icon",
+      "medium": "Medium icon",
+      "heavy": "Heavy icon"
+    },
+    "invalid": "Choose available colors and an icon for each ship category."
+  },
+  "banners": {
+    "editProfile": "Edit profile",
+    "profileCustomization": "Profile customization",
+    "genericTitles": "Generic Titles",
+    "eventTitles": "Event Titles",
+    "skillTitles": "Skill Titles",
+    "editorTabs": {
+      "banner": "Banner",
+      "borders": "Borders",
+      "title": "Title",
+      "ship": "Ship"
+    },
+    "invalidTitle": "Choose an available profile title.",
+    "lockedTitle": "This title has not been unlocked.",
+    "relicBannerRequirement": "Awarded for contributing to the Strange Relic investigation",
+    "veyraBannerLabels": {
+      "slingshot_contribution": {
+        "requirement": "Contribute to the Veyra Slingshot; awarded at completion",
+        "reason": "Awarded for contributing to the Veyra Slingshot"
+      },
+      "observation_contribution": {
+        "requirement": "Contribute observation-post equipment; awarded at stage end",
+        "reason": "Awarded for contributing Veyra observation-post equipment"
+      },
+      "capsule_retrieval": {
+        "requirement": "Retrieve a Data Capsule in person; awarded at stage end",
+        "reason": "Awarded for retrieving a Veyra Data Capsule in person"
+      },
+      "communication_contribution": {
+        "requirement": "Contribute communication equipment; awarded at stage end",
+        "reason": "Awarded for contributing Veyra communication equipment"
+      },
+      "completion_artwork": {
+        "requirement": "Finish in the top 30 Veyra contributors; awarded at event end",
+        "reason": "Awarded for finishing in the top 30 Veyra contributors"
+      }
+    },
+    "preview": "Profile preview",
+    "saveProfile": "Save",
+    "invalidBorder": "Choose an available banner border.",
+    "lockedBorder": "This border has not been unlocked.",
+    "empty": "No banner images are available yet.",
+    "loading": "Loading profile customization…",
+    "saving": "Saving…",
+    "retry": "Retry",
+    "locked": "This banner has not been unlocked.",
+    "invalid": "Choose an available banner background.",
+    "lockedOption": {
+      "$fn": "e=>`${e} (Locked)`"
+    },
+    "invalidPurchase": "Choose a cosmetic available for purchase.",
+    "purchaseRequirement": {
+      "$fn": "e=>`Unlock: ${e} credits`"
+    },
+    "purchaseReason": {
+      "$fn": "e=>`Purchased for ${e} credits`"
+    },
+    "proMembership": "Pro membership",
+    "instantReason": "Available from the start",
+    "skillRequirement": {
+      "$fn": "(e,t)=>`${e} level ${t}`"
+    },
+    "totalLevelRequirement": {
+      "$fn": "e=>`Total level ${e}`"
+    },
+    "xpRequirement": {
+      "$fn": "e=>`${e} total XP`"
+    },
+    "combinedStandingRequirement": {
+      "$fn": "e=>`${e} combined faction standing`"
+    },
+    "combinedStandingReason": {
+      "$fn": "e=>`Unlocked by reaching ${e} combined faction standing`"
+    },
+    "standingRequirement": {
+      "$fn": "e=>`${e} standing`"
+    },
+    "skillReason": {
+      "$fn": "(e,t)=>`Unlocked by reaching ${e} level ${t}`"
+    },
+    "totalLevelReason": {
+      "$fn": "e=>`Unlocked by reaching total level ${e}`"
+    },
+    "xpReason": {
+      "$fn": "e=>`Unlocked by earning ${e} total XP`"
+    },
+    "standingReason": {
+      "$fn": "e=>`Unlocked by reaching ${e} standing`"
+    },
+    "unlockSkills": {
+      "captain": "Captain",
+      "explorer": "Explorer",
+      "drone_operator": "Drone Operator",
+      "ship_constructor": "Ship Constructor",
+      "long_distance_traveler": "Long Distance Traveler"
+    },
+    "purchaseTitle": "Unlock cosmetic",
+    "purchasePrompt": {
+      "$fn": "(e,t)=>`Unlock ${e} permanently for ${t} credits?`"
+    },
+    "purchase": "Purchase",
+    "bannerPurchase": "Banner purchase",
+    "borderPurchase": "Border purchase",
+    "backgroundUnlocked": "Background Unlocked",
+    "borderUnlocked": "Border Unlocked",
+    "titleUnlocked": "Title Unlocked",
+    "unlockMessage": {
+      "$fn": "e=>`${e} is now available in Edit profile.`"
+    }
+  },
+  "skillNames": {
+    "shipConstructor": "Ship Constructor",
+    "droneOperator": "Drone Operator",
+    "longDistanceTraveler": "Long Distance Traveler",
+    "refiner": "Refiner",
+    "fabricator": "Fabricator",
+    "printer": "Printer"
+  },
+  "common": {
+    "survey": "survey",
+    "unavailable": "unavailable",
+    "empty": "empty",
+    "actions": {
+      "cancel": "Cancel",
+      "refresh": "Refresh",
+      "showOnMap": "SHOW ON MAP",
+      "deliver": "DELIVER",
+      "collect": "COLLECT"
+    },
+    "labels": {
+      "amount": "Amount",
+      "informationSymbol": "i",
+      "live": "Live",
+      "notifications": "Notifications",
+      "action": "Action",
+      "shiftKey": "Shift",
+      "readyToCollect": "Ready to collect",
+      "available": "Available",
+      "playerName": "Player name",
+      "empty": "Empty"
+    },
+    "errors": {
+      "requestFailed": "Request failed.",
+      "mustStopMining": "Stop mining to perform this action",
+      "mustStopTraveling": "You must stop traveling to perform this action.",
+      "sessionExpired": "Session expired.",
+      "accountBanned": "This account is banned.",
+      "insufficientCredits": "Not enough available credits.",
+      "guestNotFound": "User not found.",
+      "positiveAmountTwoDecimals": "Enter a positive amount with up to two decimal places."
+    },
+    "fragments": {
+      "and": " and ",
+      "no": "No ",
+      "of": " of",
+      "refreshesIn": "Refreshes in "
+    }
+  },
+  "materials": {
+    "derelict_scrap": "Derelict Scrap",
+    "water": "Water",
+    "iron": "Iron",
+    "copper": "Copper",
+    "silicon": "Silicon",
+    "carbon": "Carbon",
+    "titanium": "Titanium",
+    "tin": "Tin",
+    "nickel": "Nickel",
+    "silver": "Silver",
+    "gold": "Gold",
+    "uranium": "Uranium",
+    "fuel": "Liquid Hydrogen",
+    "methane": "Methane",
+    "steel": "Steel",
+    "titanium_steel": "Titanium Steel",
+    "ice": "Ice",
+    "ore": {
+      "$fn": "e=>`${e} ore`"
+    }
+  },
+  "units": {
+    "item": "item",
+    "items": "items",
+    "volume": "m³",
+    "s": "s",
+    "volumeSuffix": " m³",
+    "volumeSeparator": " m³ ·",
+    "volumePerSecondSuffix": " m³/s",
+    "secondsPerDistance": "s / distance",
+    "volumeParenthetical": " (m³)"
+  },
+  "navigation": {
+    "discoveries": "Asteroid Discoveries",
+    "status": "Status",
+    "inventory": "Inventory",
+    "drones": "Drones",
+    "deployables": "Deployables",
+    "overview": "Overview",
+    "refining": "Refining",
+    "printing": "Printing",
+    "fabricating": "Fabricating",
+    "contracts": "Contracts",
+    "market": "Market",
+    "ships": "Ships",
+    "shipyard": "Shipyard",
+    "travel": "Travel",
+    "ship": "Ship"
+  },
+  "marketSides": {
+    "buy": "Buy",
+    "sell": "Sell"
+  },
+  "states": {
+    "open": "OPEN",
+    "filled": "FILLED",
+    "cancelled": "CANCELLED",
+    "expired": "EXPIRED",
+    "completed": "Completed",
+    "active": "Active"
+  },
+  "stationPhases": {
+    "construction": "construction",
+    "active": "active"
+  },
+  "inventory": {
+    "labels": {
+      "cargo": "Cargo",
+      "refined": "Refined",
+      "productionProgress": {
+        "$fn": "e=>`${e} production progress`"
+      },
+      "shipCargoHeading": "SHIP CARGO",
+      "confirmDumpStack": "DUMP STACK?",
+      "shipInterfaces": "Ship interfaces",
+      "ores": "Ores",
+      "designPackages": "Design Packages",
+      "laserHeads": "Laser heads",
+      "packaged100m3": "Packaged · 100 m³",
+      "product": "Product",
+      "utilitySlot": "Utility Slot",
+      "droneBay": "Drone Bay",
+      "shipEquipment": "Ship Equipment",
+      "stationStorage": "Station storage",
+      "amountItems": "AMOUNT (items)",
+      "quality": "Quality",
+      "equipment": "Equipment"
+    },
+    "actions": {
+      "sort": "Sort",
+      "stackActions": "Stack actions",
+      "equip": "Equip",
+      "splitStack": "Split Stack",
+      "moveAll": "Move all",
+      "moveToShip": "Move to Ship Inventory",
+      "moveToStation": "Move to Station Inventory",
+      "transferPartOfStack": "TRANSFER PART OF STACK",
+      "dumpStack": "Dump Stack",
+      "transfer": "TRANSFER"
+    },
+    "fragments": {
+      "dump": "Dump ",
+      "dragWith": "Drag with ",
+      "toSplitStacks": " to split stacks"
+    },
+    "errors": {
+      "notEnoughSpace": "Not enough inventory space",
+      "unreservedStationSlot": "Choose an empty station inventory slot.",
+      "unreservedCargoSlot": "Choose an empty cargo slot.",
+      "occupiedSourceSlot": "Choose an occupied source slot.",
+      "amountSmallerThanSource": "Choose an amount smaller than the source stack.",
+      "partialTransferTarget": "Partial transfers need an empty or matching item slot.",
+      "emptyShipCargo": "Ship cargo is empty.",
+      "invalidStationSlot": "Choose a valid station inventory slot."
+    }
+  },
+  "stations": {
+    "underConstructionBy": {
+      "$fn": "e=>`Under construction by ${e}`"
+    },
+    "actions": {
+      "open": "OPEN STATION"
+    },
+    "labels": {
+      "spaceStation": "Space Station",
+      "pages": "Station pages",
+      "station": "Station",
+      "directoratePrefix": "Directorate ·",
+      "faction": "Faction:",
+      "storageOutpost": "Storage outpost",
+      "refiningOutpost": "Refining outpost",
+      "fullStation": "Full station",
+      "directorateHq": "Directorate HQ",
+      "directorate": "Directorate",
+      "homeStation": "Home station",
+      "stations": "Stations"
+    },
+    "outpost": {
+      "$fn": "e=>`${e} outpost`"
+    },
+    "errors": {
+      "invalidAction": "Choose a valid station action.",
+      "emptyEquipmentHold": "Empty your home station’s equipment inventory before changing home.",
+      "emptyBlueprintHold": "Empty your home station’s blueprint inventory before changing home.",
+      "mustBeDockedHere": "You must be docked at this station to perform this action.",
+      "mustBeDocked": "You must be docked at a station to perform this action."
+    }
+  },
+  "mining": {
+    "errors": {
+      "beeAlreadyAssigned": "You already have a Bee assigned to this material on this asteroid."
+    },
+    "labels": {
+      "remainingMass": "REMAINING MASS",
+      "mining": "Mining",
+      "materials": "Materials"
+    },
+    "fragments": {
+      "waitingForCargoSpace": "Waiting for cargo space · ",
+      "mining": "Mining "
+    },
+    "actions": {
+      "stop": "Stop mining",
+      "mine": "Mine"
+    },
+    "laserNumber": {
+      "$fn": "e=>`Laser ${e}`"
+    }
+  },
+  "map": {
+    "labels": {
+      "noAsteroid": "No asteroid",
+      "observedByDrone": "Observed by your drone.",
+      "asteroid": "Asteroid"
+    }
+  },
+  "projects": {
+    "labels": {
+      "open": "Open projects",
+      "heading": "PROJECTS",
+      "factionHeading": {
+        "$fn": "e=>`${e===\"Veyra\"?\"VEYRA\":\"DIRECTORATE\"} PROJECTS`"
+      },
+      "standingHeading": "FACTION STANDING",
+      "requirements": "Project requirements",
+      "requirementsPerPlayer": "Project requirements per player",
+      "project": "Project"
+    }
+  },
+  "droneVariants": {
+    "capacity": "Capacity",
+    "speed": "Speed"
+  },
+  "porter": {
+    "name": "Porter",
+    "summary": {
+      "$fn": "(e,t=150)=>`A reusable shuttle that carries up to ${t} m³ of cargo between stations. Remotely operated, not flyable. Holds 5 Liquid Hydrogen Cartridges and uses 1% cartridge charge per distance. Travel time: ${e}s per distance.`"
+    },
+    "docked": "Docked",
+    "loadFuel": "Load Liquid Hydrogen Cartridges",
+    "unloadFuel": "Unload Liquid Hydrogen Cartridges",
+    "fuelLabel": "Liquid Hydrogen Cartridges",
+    "availableFuel": {
+      "$fn": "(e,t)=>`In inventory: ${e} Liquid Hydrogen Cartridges · Can load: ${t}`"
+    },
+    "retained": "Cargo that cannot unload stays aboard. Use Unload after making room.",
+    "remoteOnly": "Porter is a shuttle operated remotely from the Ships page and cannot be piloted.",
+    "stationOnly": "Porter can travel only between active station or outpost inventories.",
+    "insufficientFuel": "Load enough Liquid Hydrogen Cartridge charge for this trip.",
+    "insufficientReturnFuel": "Not enough fuel for a round trip. Refueling will be required before the return trip.",
+    "invalidFuel": "Choose a whole number of available Liquid Hydrogen Cartridges, up to five installed cells.",
+    "noCancel": "Porter is reusable and cannot be repacked as a disposable drone.",
+    "arrived": "Porter Docked",
+    "arrival": {
+      "$fn": "(e,t,i,r,l=\"Porter\",c=`(${t}, ${i})`,u=\"\")=>Oe`${l} docked at ${e} ${c}${u?` and unloaded ${u}`:\"\"}.${r?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
+    },
+    "marker": {
+      "$fn": "(e,t,i=\"Porter\")=>`${e}${t?` - ${t}`:\"\"} · ${i}`"
+    }
+  },
+  "boomerang": {
+    "name": "Boomerang",
+    "emptyCargo": "Cannot send Boomerang empty",
+    "summary": {
+      "$fn": "(e,t=200)=>`A reusable courier shuttle that delivers up to ${t} m³ of refined materials to a project, then returns to its launch station. Remotely operated, not flyable. Holds 5 Nuclear Fuel Cartridges and uses 1% cartridge charge per distance. Travel time: ${e}s per distance.`"
+    },
+    "docked": "Docked",
+    "loadFuel": "Load Nuclear Fuel Cartridges",
+    "unloadFuel": "Unload Nuclear Fuel Cartridges",
+    "fuelLabel": "Nuclear Fuel Cartridges",
+    "availableFuel": {
+      "$fn": "(e,t)=>`In inventory: ${e} Nuclear Fuel Cartridges · Can load: ${t}`"
+    },
+    "retained": "Project deliveries return automatically and unload at the departure station when space permits. Returns with excess cargo. Station relocation requires empty cargo.",
+    "differentLocation": "Choose a station or project at a different location from the Boomerang.",
+    "remoteOnly": "Boomerang is a shuttle operated remotely from the Ships page and cannot be piloted.",
+    "stationOnly": "Boomerang delivers only to projects. Empty cargo is required to relocate to a station or outpost.",
+    "insufficientFuel": "Load enough Nuclear Fuel Cartridge charge for both delivery and return, or a one-way relocation (250 distance delivery radius; 500 distance relocation range).",
+    "invalidFuel": "Choose a whole number of available Nuclear Fuel Cartridges, up to five installed cartridges.",
+    "noCancel": "Boomerang is reusable and cannot be repacked as a disposable drone.",
+    "arrived": "Boomerang Docked",
+    "arrival": {
+      "$fn": "(e,t,i,r,l=\"Boomerang\",c=`(${t}, ${i})`)=>Oe`${l} docked at ${e} ${c}.${r?\" Cargo remains aboard; use Unload.\":\"\"}`"
+    },
+    "returning": "Boomerang Returning",
+    "delivered": {
+      "$fn": "(e,t,i,r,l,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Oe`${m} delivered ${r} m³ ${l} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
+    },
+    "deliveredItems": {
+      "$fn": "(e,t,i,r,l,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Oe`${m} delivered ${r} × ${l} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
+    },
+    "marker": {
+      "$fn": "(e,t,i=\"Boomerang\")=>`${e}${t?` - ${t}`:\"\"} · ${i}`"
+    },
+    "roundTripFuel": "round-trip cell charge",
+    "oneWayFuel": "cell charge",
+    "departureStation": "Departure station"
+  },
+  "deliveryDrones": {
+    "droneColumn": "Craft",
+    "configure": "Configure",
+    "arriving": {
+      "$fn": "e=>`Arriving in ${e}`"
+    },
+    "departing": {
+      "$fn": "(e,t)=>`Departing to ${e} · ${t}`"
+    },
+    "name": "Disposable Delivery Drone",
+    "title": "Shuttles and delivery drones",
+    "description": "Single-use delivery drone · One 50 m³ cargo slot · 60 seconds per distance · 5 m³ Liquid Hydrogen or Methane tank · Uses 0.05 m³ per distance. 100 m³ packed · Unpack and deploy from the Ships page. Visible to every player in flight.",
+    "unpack": "Unpack drone",
+    "load": "Load",
+    "unload": "Unload",
+    "loadFuel": "Load Fuel · Fill to 5 m³",
+    "loadTripFuel": {
+      "$fn": "e=>`Load Fuel · Add ${e} m³`"
+    },
+    "unloadFuel": "Unload Fuel",
+    "deploy": "Deploy",
+    "station": "Station inventory",
+    "target": "Target",
+    "source": "Select Cargo",
+    "selectCargo": "Select cargo",
+    "selectTarget": "Select destination",
+    "loadTitle": "Load delivery drone",
+    "loadShuttleTitle": "Load shuttle",
+    "preparing": "Preparing",
+    "inFlight": "In flight",
+    "noStationShuttles": "You have no shuttles at this station. You can assign up to four of your Porters, Boomerangs, or Tenders here in any combination.",
+    "stationShuttleSlots": {
+      "$fn": "e=>`Your shuttle slots: ${e} of 4 used`"
+    },
+    "stationShuttleSlotHint": "Docked, incoming, and returning shuttles count.",
+    "noDrones": "No shuttles or delivery drones. Fabricate a Disposable Delivery Drone, then unpack it here.",
+    "flight": {
+      "$fn": "(e,t)=>`En route to ${e} · ${t}`"
+    },
+    "summary": "50 m³ cargo · 5 m³ Liquid Hydrogen or Methane · 60s per distance · 0.05 m³ per distance",
+    "lossWarning": "Single use: the drone is deleted on arrival. Cargo that cannot be stored or is no longer needed by the project is trashed. Unused fuel is lost.",
+    "invalidAmount": "Choose a positive amount in hundredths, or whole printed items.",
+    "oneStack": "This craft holds one cargo stack. Unload it before changing goods. Raw ore qualities are averaged when loaded.",
+    "exceedsCapacity": "That amount exceeds the available goods or its cargo capacity.",
+    "insufficientFuel": "Load enough Liquid Hydrogen or Methane for the trip. The full tank supports up to 100 distance.",
+    "chooseDrone": "Choose one of your docked shuttles or delivery drones.",
+    "chooseHull": "Choose a disposable delivery drone in station storage.",
+    "chooseTarget": "Choose an active station or open project.",
+    "chooseAction": "Choose a valid delivery action.",
+    "needCargo": "Load cargo before departure.",
+    "needFuel": "Station storage needs enough Fuel for this top-up.",
+    "arrived": "Delivery Drone Arrived",
+    "arrivedAt": {
+      "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Oe`Delivery drone arrived at ${e} ${r}.`"
+    },
+    "delivered": {
+      "$fn": "(e,t,i)=>` Unloaded ${e}${t} ${i} into your storage.`"
+    },
+    "contributed": {
+      "$fn": "(e,t,i,r)=>` Contributed ${e} m³ ${t}; earned ${i} credits and ${r} standing.`"
+    },
+    "contributedItems": {
+      "$fn": "(e,t,i,r)=>` Contributed ${e} × ${t}; earned ${i} credits and ${r} standing.`"
+    },
+    "trashed": {
+      "$fn": "(e,t,i)=>` Trashed ${e}${t} ${i}: storage could not accept it or the project no longer needed it.`"
+    },
+    "marker": {
+      "$fn": "e=>`${e} · Disposable Delivery Drone`"
+    }
+  },
+  "welcome": {
+    "open": "Open welcome screen",
+    "greeting": {
+      "$fn": "e=>`Good to see you, ${e}.`"
+    },
+    "message": "Welcome to Orefarer, and thanks for being part of the open beta! We encourage everyone to share feedback, suggestions and bug reports on Discord. Player ideas frequently make it into the game, so your input can help shape what comes next. Orefarer is still in active development, and new features and balance changes may change how you play. Thanks for exploring with us!",
+    "tasksMessage": "Your daily tasks are ready for the journey ahead.",
+    "taskProgress": {
+      "$fn": "e=>`${e}/10 tasks completed`"
+    },
+    "openTasks": "View daily tasks",
+    "customizeAt": "Choose your colors and border in Player → Edit profile.",
+    "subscribeToPro": "Subscribe to pro",
+    "community": "Join the community",
+    "communityLabel": "Join the Discord community (opens in a new tab)"
+  },
+  "dailyTasks": {
+    "title": "Daily tasks",
+    "open": {
+      "$fn": "e=>`Daily tasks (${e} unfinished)`"
+    },
+    "help": "About daily tasks",
+    "streak": "7-day streak",
+    "streakBonus": {
+      "$fn": "(e,t)=>`Complete all 10 tasks for ${e} days in a row to earn ${t} bonus Silver Coins.`"
+    },
+    "streakDay": {
+      "$fn": "(e,t,i)=>`Day ${e}, ${t?\"completed\":\"pending\"}${i?`, ${i} bonus Silver Coins`:\"\"}`"
+    },
+    "completedTitle": "Daily task complete",
+    "completedMessage": {
+      "$fn": "e=>`${e} · +5 standing`"
+    },
+    "bonus": "Complete all 10 tasks",
+    "bonusEarned": "All 10 tasks complete",
+    "boardReward": "100 bonus standing + 2 Silver Coins",
+    "reroll": "Reroll this task",
+    "noRerolls": "No rerolls left",
+    "reset": "Complete daily tasks to earn rewards. You get 2 free task rerolls per day. Resets at 00:00 UTC.",
+    "empty": "Mine ore to unlock your daily tasks.",
+    "retry": "Retry loading tasks",
+    "descriptions": {
+      "slingshot": {
+        "$fn": "()=>\"Complete 1 Slingshot trip\""
+      },
+      "alloy": {
+        "$fn": "(e,t)=>`Produce and collect ${e} m³ of ${t}`"
+      },
+      "liquid_fuel": {
+        "$fn": "(e,t)=>`Produce and collect ${e} m³ of ${t}`"
+      },
+      "asteroid_ages": {
+        "$fn": "e=>`Scan the ages of ${e} asteroids you have not age-scanned before`"
+      },
+      "project": {
+        "$fn": "e=>`Contribute ${e} m³ of any materials to communal projects in person at the project site`"
+      },
+      "buy_order": {
+        "$fn": "e=>`Post buy orders for ${e} m³ of refined materials`"
+      },
+      "buy_ore": {
+        "$fn": "e=>`Post buy orders for ${e} m³ of ore`"
+      },
+      "sell_ore": {
+        "$fn": "(e,t)=>`Post sell orders for ${e} m³ of ${t}`"
+      },
+      "sell_printed": {
+        "$fn": "()=>\"Post a sell order for 1 printed component\""
+      },
+      "asteroids": {
+        "$fn": "e=>`Discover ${e} different asteroids`"
+      },
+      "coordinates": {
+        "$fn": "e=>`Survey ${e} new or outdated coordinates`"
+      },
+      "print": {
+        "$fn": "e=>`Print and collect ${e} components`"
+      },
+      "refine": {
+        "$fn": "(e,t)=>`Refine ${e} m³ of ${t} and collect the output.`"
+      },
+      "chat": {
+        "$fn": "()=>\"Send a chat message\""
+      },
+      "mine": {
+        "$fn": "(e,t)=>`Mine ${e} m³ of ${t}`"
+      },
+      "contract": {
+        "$fn": "e=>`Complete ${e} Directorate contract${e===1?\"\":\"s\"}`"
+      },
+      "stations": {
+        "$fn": "e=>`Dock at ${e} different stations`"
+      },
+      "drone": {
+        "$fn": "e=>`Deliver ${e} m³ of ore to station storage using drones`"
+      },
+      "porter": {
+        "$fn": "e=>`Ship ${e} m³ of goods with a Porter or Boomerang`"
+      },
+      "boomerang": {
+        "$fn": "e=>`Deliver ${e} m³ of goods to a project using a Boomerang`"
+      }
+    }
+  },
+  "news": {
+    "title": "News",
+    "table": "Table",
+    "open": "Open news",
+    "unread": {
+      "$fn": "e=>`Open news (${e} unread)`"
+    },
+    "loading": "Loading news…",
+    "empty": "No news yet.",
+    "back": "All articles",
+    "readArticle": "Read article and comments",
+    "comments": "Comments",
+    "comment": "Comment",
+    "post": "Post comment",
+    "remove": "Delete",
+    "older": "Load older comments",
+    "noComments": "No comments yet.",
+    "invalidArticle": "Choose a published news article.",
+    "invalidComment": "Choose one of your comments.",
+    "commentCooldown": "Wait ten seconds between comments.",
+    "retryRead": "Retry marking as read",
+    "unreadLabel": "Unread",
+    "readError": "Could not save read status: "
+  },
+  "client": {
+    "fleetDirectory": {
+      "filters": "Fleet filters",
+      "category": "Category",
+      "allCategories": "All categories",
+      "details": "Details",
+      "tenders": "Tenders",
+      "station": "Station",
+      "allStations": "All stations",
+      "showDeparting": "Show departing",
+      "showIncoming": "Show incoming",
+      "showTraveling": "Show traveling",
+      "noResults": "No ships matching filters",
+      "tier": "Tier",
+      "allTiers": "All tiers",
+      "porters": "Porters",
+      "boomerangs": "Boomerangs",
+      "shipType": "Ship type",
+      "customName": "Custom name",
+      "typeAndName": "Ship type / custom name",
+      "open": "Open",
+      "space": "Space",
+      "docked": "Docked",
+      "inUseByShipyard": "In use by shipyard",
+      "underConstruction": "Under construction"
+    },
+    "lineChart": {
+      "series": "Chart series",
+      "loading": "Loading chart…",
+      "unavailable": "The chart could not be loaded.",
+      "reload": "Reload game"
+    },
+    "pageGuide": {
+      "help": "Open page guide",
+      "label": "Quick guide",
+      "back": "Back",
+      "next": "Next",
+      "done": "Done",
+      "skip": "Skip guide",
+      "close": "Close guide",
+      "waiting": "Select a product with both buy and sell orders to continue. Skip ends this guide.",
+      "invalid": "Unknown page guide or status.",
+      "refining": [
+        {
+          "title": "Choose a material",
+          "text": "Refining turns ore into usable materials. Hover over a material tile to see its requirements, output and fee. Inputs come from this station’s storage."
+        },
+        {
+          "title": "Set up a job",
+          "text": "To set up a job, you can select a material, and then choose an amount and review the cost before queueing."
+        },
+        {
+          "title": "Follow the queue",
+          "text": "Jobs wait for a shared lane, then process automatically. Collect finished output into station storage while docked. Waiting jobs can be canceled for a refund."
+        }
+      ],
+      "printing": [
+        {
+          "title": "Inspect a component",
+          "text": "Printing turns refined materials into components. Hover over a tile to see the ingredients, time and fee, including what you’re missing."
+        },
+        {
+          "title": "Choose how many",
+          "text": "Select a component and type a count between the minus and plus buttons. Inputs and fees are reserved for one batch job; all copies finish together."
+        },
+        {
+          "title": "Follow the queue",
+          "text": "Jobs wait for a shared printing lane and process automatically. Collect finished components into station storage for fabrication. Waiting jobs can be canceled for a refund."
+        }
+      ],
+      "fabricating": [
+        {
+          "title": "Inspect equipment",
+          "text": "Hover over an equipment tile to see its recipe, time and fee. Fabrication uses printed components from this station’s storage."
+        },
+        {
+          "title": "Missing parts?",
+          "text": "If you're missing parts, you can print them in the printing menu in every station that supports printing. Once they're printed, collect them into this station’s storage, then return to Fabricating."
+        },
+        {
+          "title": "Build and collect",
+          "text": "Select equipment and choose a quantity for one batch job. Inputs and fees are reserved upfront; all copies finish together. Collect finished equipment while docked."
+        }
+      ],
+      "shipyard": [
+        {
+          "title": "Welcome to the Shipyard",
+          "text": "Build new ships here. Check Build details, then choose Build to start a project. Deliver its materials to begin assembly."
+        },
+        {
+          "title": "Choose the ship that fits your purpose",
+          "text": "Compare cargo space, speed, equipment slots and fuel capacity. Hover over equipment headers for their names. Choose the ship that best fits your purpose."
+        },
+        {
+          "title": "No refunds",
+          "text": "Delivered materials are never refunded. One active project is allowed at each shipyard."
+        }
+      ],
+      "market": [
+        {
+          "title": "Choose a product",
+          "text": "In Trade, open the product selector, choose Ores, then select Iron ore."
+        },
+        {
+          "title": "Match an order’s price",
+          "text": "Buy beside a sell offer automatically fills in that offer’s price. Sell beside a buy offer does the same for selling. These buttons only prepare the order form; no trade happens yet."
+        },
+        {
+          "title": "Review the order",
+          "text": "Choose Buy or Sell, then check quantity, ore quality and price. Create order submits it: matching offers trade, and any remainder stays open. Selling uses station storage and requires docking."
+        }
+      ]
+    },
+    "talents": {
+      "playerTabs": "Player pages",
+      "tabs": {
+        "information": "INFORMATION",
+        "wallet": "WALLET",
+        "skills": "SKILLS",
+        "talents": "TALENTS"
+      },
+      "available": "Available Talent Points",
+      "freeRespec": {
+        "$fn": "e=>`Free respec: ${e}`"
+      },
+      "resetRanks": "Reset all talent ranks",
+      "confirmRespec": "Reset all talent ranks?",
+      "respecRefund": {
+        "$fn": "e=>`Spend 1 free respec to recover ${e} TP.`"
+      },
+      "useRespec": "Use free respec",
+      "pointTotals": {
+        "$fn": "(e,t)=>`${e} earned · ${t} spent`"
+      },
+      "explanation": "Plan ranks with + or −. Apply spends the points. Earn 1 TP per level.",
+      "apply": {
+        "$fn": "e=>`Apply ${e} TP`"
+      },
+      "applying": "Applying…",
+      "plannedCost": {
+        "$fn": "e=>` · Planned: ${e} TP`"
+      },
+      "rowPlannedCost": {
+        "$fn": "(e,t)=>`Planned +${e} ${e===\"1\"?\"rank\":\"ranks\"} · ${t} TP total`"
+      },
+      "undoLabel": {
+        "$fn": "e=>`Undo one planned rank of ${e}`"
+      },
+      "rank": {
+        "$fn": "e=>`Rank ${e}`"
+      },
+      "upgrade": {
+        "$fn": "e=>`(${e} TP)`"
+      },
+      "upgradeLabel": {
+        "$fn": "(e,t)=>`Upgrade ${e} for ${t} Talent ${t===1?\"Point\":\"Points\"}`"
+      },
+      "unseen": "Player · New Talent Points available",
+      "reminderTitle": "NEW TALENT POINTS",
+      "reminderText": "You have new Talent Points to spend. Open your Player page and choose Talents.",
+      "dismissReminder": "Dismiss Talent Points reminder"
+    },
+    "actionError": {
+      "dismissError": "Dismiss error"
+    },
+    "asteroidDetails": {
+      "stopsWhenInventoryIsFull": "Stops when inventory is full.",
+      "spawned": "Spawned",
+      "spawnedJustNow": "Less than a minute ago",
+      "spawnedMinutesAgo": {
+        "$fn": "e=>`${e}m ago`"
+      },
+      "spawnedHoursAgo": {
+        "$fn": "(e,t)=>`${e}h ${t}m ago`"
+      },
+      "unlimited": "Unlimited",
+      "travelToMine": {
+        "$fn": "e=>`Travel to this ${e} to mine.`"
+      },
+      "getPermissionFromTheClaimOwnerTo": "Get permission from the claim owner to mine this asteroid.",
+      "equipAMiningLaserThatSupports": {
+        "$fn": "e=>`Equip a mining laser that supports ${e}.`"
+      },
+      "thisDepositIsDepleted": "This deposit is depleted.",
+      "travelHereToMine": {
+        "$fn": "e=>`Travel here to mine this ${e}.`"
+      },
+      "onlyTheClaimOwnerAndInvitedPlayers": "Only the claim owner and invited players can start mining. Existing mining runs continue.",
+      "yourLaserMines": {
+        "$fn": "e=>`Your laser mines ${e}.`"
+      },
+      "equipAMiningLaserAtTheStation": "Equip a mining laser at the station to mine."
+    },
+    "asteroidSummary": {
+      "mQuality": {
+        "$fn": "(e,t,i)=>`${e}: ${t} m³, ${i}% quality`"
+      },
+      "asteroidDetails": "ASTEROID DETAILS"
+    },
+    "chat": {
+      "globalChat": "Global chat",
+      "settings": "Chat settings",
+      "fontSize": "Font size",
+      "fontSizes": [
+        "Small (10px)",
+        "Normal (12px)",
+        "Large (14px)",
+        "XL (16px)"
+      ],
+      "profanityFilter": "Enable profanity filter",
+      "showTimestamps": "Show timestamps",
+      "mentionPlayers": "Mention a player",
+      "linkWikiItem": "Link a Wiki item",
+      "mentionSound": "Mention sound",
+      "chatMessages": "Chat messages",
+      "loadingChat": "Loading chat…",
+      "reconnectingChat": "Reconnecting chat…",
+      "noMessagesYet": "No messages yet.",
+      "filteredWord": "Filtered word",
+      "deleteMessage": "Delete message",
+      "deleteMessageBy": {
+        "$fn": "e=>`Delete message by ${e}`"
+      },
+      "message": "Message · ",
+      "timeUntilYouCanSendAnotherMessage": "Time until you can send another message",
+      "secondsRemaining": {
+        "$fn": "e=>`${e} seconds remaining`"
+      },
+      "send": "Send",
+      "reconnecting": "Reconnecting…",
+      "globalChatUnreadMessage": {
+        "$fn": "(e,t)=>`Global chat · ${e} unread message${t}`"
+      },
+      "closeGlobalChat": "Close global chat",
+      "openGlobalChatUnreadMessage": {
+        "$fn": "(e,t)=>`Open global chat, ${e} unread message${t}`"
+      },
+      "openGlobalChat": "Open global chat"
+    },
+    "claimControls": {
+      "asteroidClaimAnchor": "Asteroid claim anchor",
+      "aFueledClaimAnchorReservesThisAsteroid": "A fueled Claim Anchor reserves this asteroid’s mining access for you and invited players.",
+      "claimedBy": "Claimed by",
+      "remaining": " remaining.",
+      "deployAnchor": "DEPLOY ANCHOR",
+      "yourAnchorIsAtCollectItBefore": {
+        "$fn": "(e,t)=>`Your anchor is at (${e}, ${t}). Collect it before deploying another.`"
+      },
+      "deployHereThenAddFuelToActivate": "Deploy here, then add Liquid Hydrogen to activate your claim.",
+      "bringAClaimAnchorInShipCargo": "Bring a Claim Anchor in ship cargo.",
+      "mFuelMHour": {
+        "$fn": "(e,t,i)=>`${e} / ${t} m³ Fuel · ${i} m³/hour`"
+      },
+      "yourAnchorIsHereTravelHereTo": "Your anchor is here. Travel here to inspect it.",
+      "emptyMiningIsPublicUnlessAnotherClaim": "Empty · mining is public unless another claim is active.",
+      "asteroidExpiredCollectYourAnchorForReuse": "Asteroid expired · collect your anchor for reuse.",
+      "addFuelM": "ADD LIQUID HYDROGEN · m³",
+      "shipFuel": "Ship Liquid Hydrogen: ",
+      "mTankCapacity": " m³ · tank capacity:",
+      "m": " m³.",
+      "refuelAnchor": "REFUEL ANCHOR",
+      "miningAccess": "MINING ACCESS",
+      "add": "ADD",
+      "removeFromMiningAccess": {
+        "$fn": "e=>`Remove ${e} from mining access`"
+      },
+      "remove": "REMOVE",
+      "addPlayer": "ADD PLAYER",
+      "collectAnchor": "COLLECT ANCHOR",
+      "collectingConsumesTheRemainingFuel": "Collecting consumes the remaining Fuel.",
+      "travelHereToUseYourAnchor": "Travel here to use your anchor."
+    },
+    "communalProjects": {
+      "favoriteProject": {
+        "$fn": "e=>`Favorite ${e}`"
+      },
+      "resourcesDeliveredToYourShipProject": "Resources delivered to your ship project.",
+      "deliveryAcceptedCreditsAndStandingAwarded": "Delivery accepted. Credits and standing awarded.",
+      "specialty": {
+        "$fn": "e=>` · ${e} specialty`"
+      },
+      "mDelivered": " m³ delivered",
+      "deliverRefinedResourcesInPartsFromShip": "Deliver refined resources in parts from ship cargo and private station storage. The completed ship belongs to you. Construction starts once all resources are delivered.",
+      "addsFivePrivateSlotsPerPlayer": "Adds five private slots per player.",
+      "addsTwoSharedProcessingLanes": "Adds two shared processing lanes.",
+      "replenishesStationUranium": "Replenishes station Uranium.",
+      "supportsFactionNetwork": {
+        "$fn": "e=>`Supports the ${e===\"Veyra\"?\"Veyran\":\"Directorate\"} network.`"
+      },
+      "surveyDescription": {
+        "$fn": "e=>`${Et(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
+      },
+      "addsGenericRefiningAtNormalStationSpeed": "Transforms this Storage Outpost into a Refining Outpost.",
+      "addsFiveSharedPrintingLanes": "Adds five shared printing lanes.",
+      "addsFiveSharedFabricationLanes": "Adds five shared fabrication lanes.",
+      "addsAMarketWithPlayerOrdersAnd": "Adds a market with player orders and Directorate standing orders.",
+      "addsAShipyardHomeDesignationAndSpare": "Adds ship construction and home designation.",
+      "upgradesThisOutpostToAFullStation": "Upgrades this outpost to a full station.",
+      "opensNewLocation": {
+        "$fn": "e=>`Opens a new ${e} location.`"
+      },
+      "dedicatedSpecialtyProcessingFacility": {
+        "$fn": "e=>`Adds a dedicated ${e} processing facility for faster refining.`"
+      },
+      "expandsTheStationToSupportItsGrowing": "Expands the station to support its growing community. Does not add inventory slots.",
+      "mNeeded": " m³ needed",
+      "m": "/ m³",
+      "yourInventory": "YOUR INVENTORY",
+      "availableProjectGoods": "Available project goods",
+      "dragOrSelectThenChooseARequirement": "Drag or select, then choose a requirement and delivery amount.",
+      "mAvailable": {
+        "$fn": "(e,t)=>`${e}: ${t} m³ available`"
+      },
+      "noRequiredGoodsAvailable": "No required goods available.",
+      "mRemaining": {
+        "$fn": "(e,t)=>`${e}: ${t} m³ remaining`"
+      },
+      "amountM": " · AMOUNT m³",
+      "travelTo": "Travel to ",
+      "toContribute": " to contribute.",
+      "dismissDeliveryNotice": "Dismiss delivery notice",
+      "contributors": "CONTRIBUTORS · ",
+      "topContributors": "TOP 3 CONTRIBUTORS",
+      "noContributionsYet": "No contributions yet.",
+      "projectsUnderAdvisement": "Projects under advisement",
+      "noProjectsUnderAdvisement": "No projects under advisement.",
+      "pendingCommissioning": "Pending commissioning",
+      "demandDeveloping": "Demand developing",
+      "siteToBeSelected": " · Site to be selected",
+      "projectStatusIntro": "Every delivery helps its project reach completion.",
+      "completedProjects": "Completed projects",
+      "goodReplicants": "Good replicants",
+      "uniqueContributors": "Unique contributors",
+      "featuredProject": "Featured project",
+      "helpFinishThisProject": "HELP FINISH THIS PROJECT",
+      "yourContributionBringsThisProjectCloserTo": "Your contribution brings this project closer to completion.",
+      "noOpenProjects": "No open projects.",
+      "projectStatus": "Project status",
+      "projects": " projects.",
+      "standingFaction": "Faction",
+      "veyraStandingEmpty": "Contribute to a Veyra project to earn standing.",
+      "standingPeriod": "Standing period",
+      "last24h": "LAST 24H",
+      "last30Days": "LAST 30 DAYS",
+      "lifetime": "LIFETIME",
+      "gainSkillLevelsOrContributeToA": "Gain skill levels or contribute to a project to earn standing.",
+      "projectContributionProgress": "Project contribution progress",
+      "needed": "NEEDED",
+      "done": "DONE"
+    },
+    "connectionStatus": {
+      "interruptedTitle": "Connection interrupted",
+      "interruptedMessage": "We can’t connect to the server. Your internet connection may be interrupted, or the server may be updating or experiencing issues. Please wait while we reconnect automatically.",
+      "progressSafe": "Your progress is safe. No work has been lost.",
+      "dismiss": "OK",
+      "showActivePlayers": "Show active players",
+      "playersOnline": "Players online",
+      "pastHour": "Past hour ",
+      "past24Hours": "Past 24 hours ",
+      "past30Days": "Past 30 days "
+    },
+    "constructionSites": {
+      "directorateSiteAt": {
+        "$fn": "(e,t)=>`Directorate ${e} site at ${t}`"
+      },
+      "suppliesRequested": "Supplies requested",
+      "underConstruction": "Under construction",
+      "open": " open ",
+      "project2": "project",
+      "projects": "projects"
+    },
+    "coordinateInfo": {
+      "tileInformation": "TILE INFORMATION",
+      "spaceStation": "Space station",
+      "surveyOutdatedReturnToResurvey": "Survey outdated. Return to resurvey.",
+      "unchartedSpaceTravelToSurvey": "Uncharted space. Travel to survey.",
+      "playersHere": "PLAYERS HERE",
+      "moving": " · moving",
+      "noPlayersVisible": "No players visible."
+    },
+    "coordinatePopover": {
+      "selectedCoordinate": {
+        "$fn": "e=>`Selected coordinate ${e}`"
+      },
+      "offScreen": " · OFF SCREEN",
+      "collapseSelectedCoordinateInformation": "Collapse selected coordinate information",
+      "eta": {
+        "$fn": "e=>`ETA: ${e}`"
+      },
+      "eta2": "ETA",
+      "openSelectedCoordinateInformation": {
+        "$fn": "e=>`Open selected coordinate ${e} information`"
+      },
+      "offScreen2": " (off screen)",
+      "openInformation": {
+        "$fn": "(e,t)=>`Open ${e} information${t}`"
+      }
+    },
+    "creditHistory": {
+      "currencyConversionReservationRefund": "Currency conversion reservation refund",
+      "startingCredits": "Starting credits",
+      "playerRename": "Player rename",
+      "contractReward": "Contract reward",
+      "stationProductionFee": "Station production fee",
+      "playerStationProductionFee": "Player station production fee",
+      "playerStationFeeRefund": "Player station fee refund",
+      "stationEmergencyRepair": "Station emergency repair",
+      "stationTreasuryTransfer": "Station treasury transfer",
+      "marketPurchaseReservation": "Market purchase reservation",
+      "marketFeeReservation": "Market fee reservation",
+      "marketSale": "Market sale",
+      "marketTradeFee": "Directorate market fee",
+      "marketRoundingSubsidy": "Market rounding subsidy",
+      "marketRoundingCharge": "Market rounding charge",
+      "marketPriceRefund": "Market price refund",
+      "marketFeeRefund": "Market fee refund",
+      "marketCancellationRefund": "Market cancellation refund",
+      "transactionHistory": "TRANSACTION HISTORY",
+      "loadingTransactions": "Loading transactions…",
+      "noTransactionsYet": "No transactions yet.",
+      "creditTransactionsNewestFirst": "Credit transactions, newest first",
+      "date": "Date",
+      "reason": "Reason",
+      "loadOlder": "Load older"
+    },
+    "currency": {
+      "credits": {
+        "$fn": "e=>`${e} credits`"
+      },
+      "c": "C"
+    },
+    "dialog": {
+      "resize": {
+        "$fn": "e=>`Resize ${e} (drag or use arrow keys)`"
+      },
+      "toggleStationMenu": "Toggle station menu",
+      "close": {
+        "$fn": "e=>`Close ${e}`"
+      }
+    },
+    "display": {
+      "lastVisitedLessThanAnHourAgo": "Last visited: less than an hour ago",
+      "day": "day",
+      "hour": "hour",
+      "lastVisitedAgo": {
+        "$fn": "(e,t,i)=>`Last visited: ${e} ${t}${i} ago`"
+      },
+      "hMS": {
+        "$fn": "(e,t,i)=>`${e}h ${t}m ${i}s`"
+      },
+      "mS": {
+        "$fn": "(e,t)=>`${e}m ${t}s`"
+      },
+      "s2": {
+        "$fn": "e=>`${e}s`"
+      }
+    },
+    "fabricationDescription": {
+      "t4DroneBayPerks": " Supports Auto Launch when mining starts and manual dispatch of partial loads.",
+      "bee": {
+        "$fn": "(e,t,i,r,l)=>`T4 mining drone for Swarmkeeper I. Mines ${e} at ${t} m³/s and returns to the carrier to unload. Base cargo ${i} m³ · Base travel time ${r} seconds per distance. Flight uses ${l}% of one full Nuclear Fuel Cartridge per distance per Bee, drawn from the carrier’s Fuel slots. Mining uses no fuel.`"
+      },
+      "tMiningLaserMinesAtMS": {
+        "$fn": "(e,t,i,r)=>`T${e} mining laser · Mines ${t} at ${i} m³/s. Requires a T${r} or higher ship.`"
+      },
+      "tEngineMovesYourShipAtSeconds": {
+        "$fn": "(e,t,i)=>`T${e} engine · Moves your ship at ${t} seconds per distance. Requires a T${i} or higher ship.`"
+      },
+      "tCargoExpansion": {
+        "$fn": "e=>`T${e} Cargo Expansion · Fits one Utility Slot on a matching-tier ship. Each fitted expansion adds 100% of base cargo slot depth and 50% of base travel time.`"
+      },
+      "tDroneBayHoldsHaulingDroneRequires": {
+        "$fn": "(e,t,i,r)=>`T${e} drone bay · Holds ${t} hauling drone${i}. Requires a T${r} or higher ship and accepts drones up to the bay’s tier.`"
+      },
+      "tHaulingDroneAutomaticallyDeliversFullLoads": {
+        "$fn": "(e,t,i,r,l,c)=>`T${e} hauling drone · Automatically delivers full loads of raw ore or Ice from your ship to a station and returns. Cargo ${t} m³ · ${i} seconds per distance · Fuel tank ${r} m³ · Uses ${l} m³ Fuel per distance. Requires a T${c} or higher drone bay and ship.`"
+      },
+      "surveysTilesWithinATileRadiusWhile": {
+        "$fn": "(e,t,i)=>`Surveys tiles within a radius of ${e} distance while fueled. Holds ${t} Nuclear Fuel Cartridges · Each powers it for ${i} hours. One deployed Radar per player; cannot be recovered.`"
+      },
+      "whileFueledReservesNewAsteroidMiningFor": {
+        "$fn": "(e,t)=>`While fueled, reserves new asteroid mining for you and invited players and pauses asteroid expiry. Fuel tank ${e} m³ · Uses ${t} m³ Fuel/hour. One deployed Anchor per player; can be recovered and reused.`"
+      }
+    },
+    "infoPanel": {
+      "shipTravelAndMiningInformation": "Ship, travel, and mining information",
+      "closeShipInformation": "Close ship information",
+      "position": "POSITION",
+      "slots": " slots",
+      "timeUntilFull": "Time until full",
+      "cargoFull": "Full",
+      "shipDetails": "SHIP DETAILS",
+      "stopNearby": "STOP NEARBY",
+      "waitingForCargoSpace": "Waiting for cargo space.",
+      "material": "MATERIAL",
+      "shipCargoInventoryFilledWhileMining": "Ship cargo inventory filled while mining"
+    },
+    "inventorySlots": {
+      "inventoryBorderColors": "Inventory border colors",
+      "ore": "Ore",
+      "printed": "Printed",
+      "miningLaser": "mining laser",
+      "shipSlot": {
+        "$fn": "e=>`Ship ${e} slot`"
+      },
+      "slot": "Slot",
+      "stationSlot": "Station slot",
+      "output": "Output",
+      "percentQuality": {
+        "$fn": "e=>`, ${e} percent quality`"
+      },
+      "cubicMeters": {
+        "$fn": "e=>`, ${e} cubic meters`"
+      },
+      "mines": {
+        "$fn": "e=>`, mines ${e}`"
+      },
+      "inputsAvailable": {
+        "$fn": "e=>`, ${e} inputs available`"
+      },
+      "occupiedByOtherInventory": "occupied by other inventory",
+      "laserSlot": "LASER SLOT",
+      "mines2": {
+        "$fn": "e=>`Mines ${e}`"
+      },
+      "occupied": "OCCUPIED",
+      "shipInventorySlots": "Ship inventory slots",
+      "stationStorageSlots": "Station storage slots",
+      "mS": {
+        "$fn": "(e,t)=>`${e} m³/s · ${t}`"
+      },
+      "noLaserEquipped": "No laser equipped.",
+      "engineSlot": "ENGINE SLOT",
+      "sDistance": {
+        "$fn": "e=>`${e} s / distance`"
+      },
+      "noEngineEquipped": "No engine equipped.",
+      "drones": {
+        "$fn": "e=>`${e} drones`"
+      },
+      "noDroneBayEquipped": "No Drone Bay equipped.",
+      "label2CargoDepth50TravelTime": "2× cargo depth · +50% travel time",
+      "auxiliaryFuelTankStats": "+100% base Fuel capacity · +10% travel time",
+      "noUtilityModuleEquipped": "No Utility Module equipped.",
+      "dragEquipmentToStationStorageOrSelect": "Drag equipment to station storage, or select it then its destination.",
+      "integratedDrivePrefix": "Integrated drive · "
+    },
+    "main": {
+      "productionRequestFailed": "Production order could not be verified by the server. Apologies, please try again.",
+      "invalidProductionRequest": "Choose a new request for different production orders.",
+      "connecting": "Connecting",
+      "ignoredInvalidMmoSocketEvent": "Ignored invalid MMO socket event.",
+      "reconnecting": "Reconnecting",
+      "sessionExpiredChooseAName": "Session expired. Choose a name.",
+      "accessKeyNotRecognizedOnThisServer": "Access key not recognized on this server. Check the key and try again.",
+      "dragAnItemHereOrSelectAn": "Drag an item here, or select an item then this slot",
+      "orefarer": "Orefarer",
+      "enterTheGrid": "Enter the grid",
+      "chooseANameToStartOrUse": "Choose a name to start, or use your access key to return.",
+      "displayName": "DISPLAY NAME",
+      "enterWorld": "ENTER WORLD",
+      "pasteAccessKey": "Log in with Access Key",
+      "copyYourAccessKeyFromThePlayer": "Copy your access key from the player page to play the same account on another computer connected to this server. Keep it secret: anyone with the key can access your account, and both computers stay signed in.",
+      "accessKey": "ACCESS KEY",
+      "signingIn": "SIGNING IN…",
+      "signIn": "SIGN IN",
+      "spaceStation": ", space station",
+      "surveyOutdated": ", survey outdated",
+      "asteroid": ", asteroid",
+      "yourShip": ", your ship",
+      "yourRadar": ", your radar",
+      "observedByYourDrone": ", observed by your drone",
+      "activeTravelDestination": ", active travel destination",
+      "stationaryPlayer": {
+        "$fn": "(e,t)=>`, ${e} stationary player${t}`"
+      },
+      "coordinate": {
+        "$fn": "(e,t,i,r,l,c,u,m)=>`Coordinate ${e}${t}${i}${r}${l}${c}${u}${m}`"
+      },
+      "openSpaceStationAt00": "Open space station at (0, 0)",
+      "openSpaceStation": "Open space station",
+      "openAt": {
+        "$fn": "(e,t)=>`Open ${e} at ${t}`"
+      },
+      "toggleHeaderMenu": "Toggle header menu",
+      "showNotificationsUnread": {
+        "$fn": "e=>`Show notifications, ${e} unread`"
+      },
+      "projects": "Projects",
+      "showDirectorateStandingLeaderboard": "Show faction standing leaderboard",
+      "standing": "Standing",
+      "showTransactionHistory": "Show transaction history",
+      "discordOpensInANewTab": "Discord (opens in a new tab)",
+      "tile": "TILE",
+      "travelToSelectedCoordinate": "Travel to selected coordinate",
+      "openShipTravelAndMiningInformation": "Open ship, travel, and mining information",
+      "miningLocationTitle": {
+        "$fn": "(e,t)=>`${e.toUpperCase()} · ${t}`"
+      },
+      "miningLocationUnavailable": {
+        "$fn": "e=>`This ${e} is no longer available.`"
+      },
+      "slot": " slot",
+      "slot2": " slot ",
+      "amountM": "AMOUNT (m³)"
+    },
+    "mapHover": {
+      "yourRadar": "Your radar",
+      "surveyOutdated": "Survey outdated",
+      "unchartedSpace": "Uncharted space",
+      "claimedBy": {
+        "$fn": "e=>`Claimed by ${e}`"
+      },
+      "yourShipIsHere": "Your ship is here",
+      "otherPlayer": " other player",
+      "here": "here"
+    },
+    "mapView": {
+      "updateAvailable": "UPDATE AVAILABLE",
+      "updateRequired": "A new version is required. Refresh to update.",
+      "coordinateMap": "Coordinate map",
+      "map": "MAP",
+      "dragToPanSelectDestination": "DRAG / ARROW KEYS TO PAN · SELECT DESTINATION",
+      "mapCenteredOn": {
+        "$fn": "e=>`Map centered on ${e}`"
+      },
+      "yourShipInTransit": "Your ship in transit",
+      "your": {
+        "$fn": "e=>`Your ${e}`"
+      },
+      "inTransit": {
+        "$fn": "e=>`${e} in transit`"
+      },
+      "yX": "Y\\X",
+      "dismiss": {
+        "$fn": "e=>`Dismiss ${e}`"
+      },
+      "releaseVersion": "v0.8.9",
+      "findShip": "FIND SHIP",
+      "highlightAsteroidsByRawMaterial": "Highlight asteroids by raw material",
+      "allMaterials": "All materials",
+      "base": "Base",
+      "toggleMapLegend": "Toggle map legend",
+      "player": " PLAYER",
+      "drone": " DRONES AND SHUTTLES",
+      "radar": " RADAR",
+      "asteroid": " ASTEROID",
+      "station": " STATION",
+      "outpost": " OUTPOST",
+      "slingshot": " SLINGSHOT",
+      "travelDestination": " TRAVEL DESTINATION"
+    },
+    "marketOrderBook": {
+      "playerOffer": "Player offer",
+      "directorateNpc": "Directorate NPC",
+      "veyraNpc": "Veyra NPC",
+      "buyOrders": "BUY ORDERS",
+      "sellOrders": "SELL ORDERS",
+      "orders": " orders.",
+      "price": "Price / ",
+      "remaining": "Remaining",
+      "unlimited": "Unlimited"
+    },
+    "marketProductPicker": {
+      "allProducts": "All products",
+      "chooseAProduct": "Choose a product",
+      "products": {
+        "$fn": "e=>`${e} products`"
+      },
+      "chooseAMarketProduct": "CHOOSE A MARKET PRODUCT",
+      "searchProducts": "SEARCH PRODUCTS",
+      "searchMaterialsPartsOrEquipment": "Search materials, parts, or equipment",
+      "filterProductCategories": "Filter product categories",
+      "products2": "Products",
+      "owned": "OWNED",
+      "noProductsMatchYourSearch": "No products match your search.",
+      "product2": "product",
+      "products3": "products"
+    },
+    "marketSelection": {
+      "alloys": "Alloys",
+      "nonAlloys": "Non-alloys",
+      "refinedMaterials": "Refined materials",
+      "machinedProducts": "Machined products",
+      "printedComponents": "Printed components"
+    },
+    "notifications": {
+      "settings": "Notification settings",
+      "mobilePush": "Receive mobile push notification",
+      "checkingClient": "Checking for updates…",
+      "updatingClient": "Updating…",
+      "showAll": "Show all",
+      "suppressToasts": "Suppress toasts",
+      "autoRead": "Auto-read",
+      "settingsHint": "Suppress toasts keeps notifications unread. Auto-read suppresses toasts and marks notifications read automatically while connected.",
+      "notificationCategories": "Notification categories",
+      "loadingNotifications": "Loading notifications…",
+      "noNotificationsYet": "No notifications yet.",
+      "notificationsNewestFirst": "Notifications, newest first",
+      "new": "NEW"
+    },
+    "playerProfile": {
+      "proBadge": "PRO",
+      "citizenOf": "Citizen of:",
+      "loadingPlayer": "Loading player…",
+      "retry": "Retry",
+      "currentShip": "Current ship",
+      "shipName": "Ship name",
+      "shipModel": "Ship model"
+    },
+    "playerRename": {
+      "youCanRenameAgainOn": "You can rename again on",
+      "rename": "Rename · ",
+      "renamePlayer": "Rename player",
+      "useAUniqueNameOf220": "Use a unique name of 2–20 characters: A–Z, a–z, 0–9, _ or -. Each rename costs",
+      "andStartsA7DayCooldown": " and starts a 7-day cooldown.",
+      "renameTo": "Rename to “",
+      "for": "” for",
+      "renaming": "Renaming…",
+      "confirmRenameAndPay": "Confirm rename and pay",
+      "rename2": "Rename"
+    },
+    "playerStations": {
+      "marketSearch": "Market search",
+      "myMarketOrders": "My market orders",
+      "loadingOrders": "Loading orders…",
+      "retryOrders": "Retry loading orders",
+      "searching": "SEARCHING…",
+      "directorateStation": "DIRECTORATE STATION",
+      "stationIsOutsideYourDiscoveredArea": "Station is outside your discovered area.",
+      "amountM": "AMOUNT m³",
+      "permanently": "permanently?"
+    },
+    "playerStats": {
+      "totalXp": "TOTAL XP",
+      "characterLevel": "CHARACTER LEVEL",
+      "skillXp": {
+        "$fn": "e=>`${e} total XP`"
+      },
+      "level": "Level ",
+      "maxLevel": "Max level",
+      "xp": {
+        "$fn": "(e,t)=>`${e}/${t} XP`"
+      },
+      "progressToNextLevel": {
+        "$fn": "e=>`${e} progress to next level`"
+      },
+      "skillDescriptions": {
+        "mining": "Extract ore. Level 20 unlocks mining Veyran Alloys.",
+        "refining": "Refine raw materials. Level 20 unlocks refining Veyran Alloys.",
+        "printer": "Print goods. Unlocks a new tier every 10 levels.",
+        "fabricator": "Fabricate components. Unlocks a new tier every 10 levels.",
+        "builder": "Supply construction projects. Future game content will tie into this skill.",
+        "ship_constructor": "Build ships and infrastructure, scrap ships, and create blueprints.",
+        "trader": "Trade goods. Future game content will tie into this skill.",
+        "drone_operator": "Operate drones. Unlocks a new tier and adds one active drone slot every 10 levels.",
+        "captain": "Pilot ships. Unlocks a new tier every 10 levels.",
+        "explorer": "Discover coordinates. Future game content will tie into this skill.",
+        "long_distance_traveler": "Travel long distances. Adds five wallet coin slots every 10 levels."
+      }
+    },
+    "radarControls": {
+      "personalCoordinateDiscoveryRadius": "Personal coordinate discovery · radius ",
+      "noDiscoveryXp": " · no discovery XP.",
+      "cartridgeSlotsOccupiedRemaining": {
+        "$fn": "(e,t,i)=>`${e} / ${t} cartridge slots occupied · ${i} remaining`"
+      },
+      "emptyAddFuelCartridgesToResumeDiscovery": "Empty · add Nuclear Fuel Cartridges to resume discovery.",
+      "addFuelCartridges": "ADD NUCLEAR FUEL CARTRIDGES",
+      "shipFuelCartridges": "Ship Nuclear Fuel Cartridges: ",
+      "capacity": " · capacity:",
+      "cartridges48HoursEach": " cartridges · 48 hours each.",
+      "refuelRadar": "REFUEL RADAR",
+      "destroyPermanentlyTheRadarWillNotBe": "Destroy permanently? The Radar will not be returned.",
+      "confirmDestruction": "CONFIRM DESTRUCTION",
+      "destroyRadar": "DESTROY RADAR",
+      "deployRadar": "DEPLOY RADAR",
+      "yourRadarIsAtDestroyItBefore": {
+        "$fn": "(e,t)=>`Your radar is at (${e}, ${t}). Destroy it before deploying another.`"
+      },
+      "travelHereAndStopToDeployYour": "Travel here and stop to deploy your radar.",
+      "deployFromShipCargoThenAddFuel": "Deploy from ship cargo, then add Nuclear Fuel Cartridges to begin discovery."
+    },
+    "requestTracking": {
+      "untrack": "UNTRACK",
+      "track": "TRACK",
+      "trackedContract": "TRACKED CONTRACT",
+      "trackedProject": "TRACKED PROJECT",
+      "trackedRecipe": "TRACKED RECIPE",
+      "recipeAmounts": "Base recipe ingredients.",
+      "removeIngredient": {
+        "$fn": "e=>`Remove ${e} from tracked recipe`"
+      },
+      "request": {
+        "$fn": "e=>`${e} request`"
+      },
+      "reward": "Reward:",
+      "m2": {
+        "$fn": "(e,t)=>`${e} m³ ${t}`"
+      },
+      "mNeeded": "m³ needed",
+      "trackedProjectContributionProgress": "Tracked project contribution progress"
+    },
+    "resourceRequirement": {
+      "of": {
+        "$fn": "e=>`${e} of`"
+      },
+      "haveInYourStationInventory": {
+        "$fn": "(e,t,i)=>`Have ${e} ${t} ${i} in your station inventory.`"
+      }
+    },
+    "shipOperations": {
+      "autoLaunch": "Auto Launch",
+      "autoLaunchHelp": "Launch drones automatically when mining starts.",
+      "dispatch": {
+        "$fn": "e=>`Dispatch (${e}m³)`"
+      },
+      "shipColumn": "Ship",
+      "deployableColumn": "Deployable",
+      "aboardShip": {
+        "$fn": "e=>`Aboard ${e}`"
+      },
+      "unloadToStation": "Unload to station",
+      "loadToPioneer": "Load to Pioneer",
+      "noDeployables": "No completed deployables in this hangar.",
+      "inventoryColumn": "Inventory",
+      "fuelCapacityColumn": "Fuel capacity (cartridges)",
+      "hullTravelTime": "Hull Travel Time",
+      "hullTravelTimeDescription": "Multiplies the fitted engine’s time per distance. A ×5 hull takes 100 s/distance with a 20 s/distance engine. Integrated drives show their base time per distance.",
+      "actionsColumn": "Actions",
+      "buildDetails": "Build details",
+      "deployableDescriptions": {
+        "deployable_station": "Establishes a player station with 10,000 m³ of storage.",
+        "deployable_storage_unit": "Adds 10,000 m³ of storage to your station.",
+        "deployable_refinery": "Adds a shared lane for standard refining recipes at half normal speed.",
+        "deployable_veyra_alloy_refinery": "Adds a shared lane for refining mined alloy ore at half normal speed.",
+        "deployable_radar": "Scans for asteroids within 4 tiles of your station while powered and enabled. Other pilots can visit the station to subscribe to scan updates at your posted rate per 24 hours."
+      },
+      "deployableRequirement": {
+        "$fn": "e=>`To transport and deploy this module, pilot a Pioneer I (Captain level ${e}).`"
+      },
+      "buildShip": "Build",
+      "renameShip": "Rename ship",
+      "renameShipAction": "Rename",
+      "emptyModule": "None",
+      "saveShipName": "Save",
+      "haulingDrones": "HAULING DRONES",
+      "unloadAt": "UNLOAD AT",
+      "nearestStationAutomatic": "Nearest station (automatic)",
+      "automaticDroneStorage": {
+        "$fn": "e=>`Selects the nearest station when mining starts or a drone launches.${e?` Current destination: ${e}.`:\" No eligible station found.\"}`"
+      },
+      "droneDestinationStation": "Drone destination station",
+      "confirmDroneLaunch": "Confirm drone launch",
+      "nonNearestDroneStation": {
+        "$fn": "e=>`${e} is not the nearest station. Are you sure you want to launch hauling drones there?`"
+      },
+      "selectStation": "Select station",
+      "haulOre": "HAUL ORE",
+      "droneHaulingOre": "Drone hauling ore",
+      "selectOre": "Select ore",
+      "allOres": "All",
+      "droneOreHelp": "Drones pick up full loads while your ship is stopped at an asteroid. All picks the last eligible ore in cargo slot order. Drones take the last matching stacks first and average their ore quality.",
+      "droneFuelHelp": "Each departure needs enough fuel for the round trip. Drones refuel automatically on installation, departure and arrival. Return trips always finish safely.",
+      "haulingShipsHaveNoDroneBaySlot": "Hauling ships have no Drone Bay slot.",
+      "equipADroneBayAtAStation": "Equip a Drone Bay at a station.",
+      "droneBaySlot": {
+        "$fn": "e=>`Drone Bay slot ${e}`"
+      },
+      "emptyDroneBaySlot": "Empty Drone Bay slot",
+      "droneFuelOfCubicMeters": {
+        "$fn": "(e,t,i)=>`Drone ${e} Fuel: ${t} of ${i} cubic meters`"
+      },
+      "droneCargo": {
+        "$fn": "(e,t)=>`Drone ${e} cargo: ${t}`"
+      },
+      "mFuelTile": " m³ Fuel / distance",
+      "atShip": "At ship",
+      "waitingForFuelNeedsMForRound": {
+        "$fn": "e=>`Waiting for Fuel · needs ${e} m³ for round trip`"
+      },
+      "routeExceedsFuelTankRange": "Route exceeds fuel tank range",
+      "selectAHaulingOre": "Select a hauling ore",
+      "waitingForAFullLoadOfSelected": "Waiting for a full load of selected ore",
+      "waitingForStationStorage": "Waiting for station storage",
+      "toStation": "To station",
+      "returningToShip": "Returning to ship",
+      "recall": "RECALL",
+      "launch": "LAUNCH",
+      "storeAtStation": "STORE AT STATION",
+      "installDrone": "INSTALL DRONE",
+      "installDroneInBaySlot": {
+        "$fn": "e=>`Install drone in bay slot ${e}`"
+      },
+      "selectStoredDrone": "Select stored drone",
+      "noMatchingStoredDrones": "No matching stored drones",
+      "install": "INSTALL",
+      "makeHome": "MAKE HOME",
+      "homeInventoryChange": "Making this station your home adds the Equipment and Blueprints tabs to its inventory and removes them from your previous home station.",
+      "dockToChangeHome": "Dock at this station to confirm the move.",
+      "confirmHomeChange": {
+        "$fn": "e=>`Are you sure you want to move your home to ${e}?`"
+      },
+      "noDockedShips": "You have no completed ships docked at this station.",
+      "swapShip": "Fly",
+      "shipConstructionProject": "SHIP CONSTRUCTION PROJECT",
+      "oneActiveShipProjectPerPlayerAt": "You can build one ship or shuttle at a time at this shipyard.",
+      "label1ShipOutput": "1 ship output",
+      "allResourcesDeliveredConstructionIsUnderwayAnd": "All resources delivered. Construction is underway.",
+      "cancelProject": "CANCEL PROJECT",
+      "cancelProjectWarning": {
+        "$fn": "e=>`Cancel ${e}? You lose all delivered inputs and any fees paid.`"
+      },
+      "copySourceReleased": "Your original is released intact. You receive no blueprint.",
+      "keepProject": "KEEP PROJECT",
+      "cargoSlots": " cargo slots · ",
+      "mEachT": " m³ each · T",
+      "equipment": " equipment ·",
+      "daysConstruction": " days construction",
+      "start": "START ",
+      "project": " PROJECT",
+      "miningLaser": "Mining Laser",
+      "engine": "Engine",
+      "shipNamePublicOptional": "Ship name (public, optional)",
+      "drone": {
+        "$fn": "e=>`DRONE ${e}`"
+      },
+      "fuelSlot": "Fuel",
+      "fuelTank": "FUEL TANK",
+      "installedModules": "INSTALLED MODULES",
+      "stationFleet": "Station fleet",
+      "unpackShip": "Unpack ship",
+      "packageShip": "Package",
+      "personnelDescription": {
+        "$fn": "e=>`No module slots · ${e} hours construction · 100 m³ packaged`"
+      },
+      "integratedDrive": "Integrated Drive",
+      "integratedDriveDescription": {
+        "$fn": "e=>`Integrated drive · ${e} seconds per distance before talents`"
+      }
+    },
+    "sidebarPanel": {
+      "collapse": "Collapse",
+      "expand": "Expand",
+      "dragToReorder": " · Drag to reorder"
+    },
+    "socket": {
+      "invalidSocketWorldUpdate": "Invalid socket world update.",
+      "invalidSocketMessage": "Invalid socket message.",
+      "invalidSocketPlayerUpdate": "Invalid socket player update."
+    },
+    "stationCard": {
+      "stationSize": " · Station size: ",
+      "privateStorage": "PRIVATE STORAGE",
+      "slots": " slots ·"
+    },
+    "stationFacilityButtons": {
+      "refiners": "REFINERS",
+      "label3dPrinters": "3D PRINTERS",
+      "factories": "FACTORIES",
+      "stationFacilities": "Station facilities"
+    },
+    "stationInventory": {
+      "resizeInventories": "Resize ship and station inventory panes",
+      "shipViews": "Ship views",
+      "shipInventory": "Ship Inventory",
+      "unloadShipCargo": "UNLOAD SHIP CARGO"
+    },
+    "stationJobStatus": {
+      "timingUnavailable": "Timing unavailable",
+      "waitingStartsIn": {
+        "$fn": "e=>`WAITING · STARTS IN ${e}`"
+      },
+      "readyIn": {
+        "$fn": "e=>`READY IN ${e}`"
+      }
+    },
+    "stationJobs": {
+      "addLane": "+ lane",
+      "rentLane": "Rent extra lane",
+      "rentalDescription": "Add another private lane for this facility for ",
+      "rentalDuration": " for 24 hours.",
+      "rentalHover": "The extra lane expires when the countdown ends. Active jobs finish after expiry. You can rent again after expiry.",
+      "invalidRental": "Choose an available production facility to rent a private lane.",
+      "rentalAlreadyActive": "Already renting this private lane. Purchase again after expiry.",
+      "quantity": "QUANTITY",
+      "decreaseQuantity": "Decrease production quantity",
+      "increaseQuantity": "Increase production quantity",
+      "totalResources": "TOTAL RESOURCES",
+      "storedRequired": "Stored / Required",
+      "refinedOutputAmount": "Refined output wanted (m³)",
+      "refiningOutputShortfall": "Enter a positive output in steps of 0.01 m³ that your stored inputs can produce.",
+      "resourceNeeded": "Needed",
+      "resourceReady": "Ready",
+      "cost": "Cost",
+      "stored": "Stored",
+      "totalStationFee": "TOTAL STATION FEE",
+      "jobTimeEach": "JOB TIME EACH",
+      "batchExceedsJobLimit": "Your station job capacity is full. Collect outputs or cancel waiting jobs.",
+      "jobLimitCount": {
+        "$fn": "(e,t)=>`${e} / ${t} jobs at this station. The limit combines your queued, processing and completed jobs across refining, printing and fabrication.`"
+      },
+      "approachingJobLimit": "Approaching the job limit. ",
+      "jobLimitReached": "Job limit reached. You cannot queue more; collect completed jobs or cancel waiting jobs to free space. ",
+      "yourQueue": "YOUR QUEUE",
+      "lanesRunning": "Lanes running",
+      "sharedLanes": "shared:",
+      "privateLane": "private:",
+      "waiting": " waiting",
+      "nothingQueued": "Nothing queued.",
+      "itemOutput": {
+        "$fn": "e=>`${e} ${Number(e)===1?\"item\":\"items\"} output`"
+      },
+      "mInputMOutput": {
+        "$fn": "(e,t)=>`${e} m³ input → ${t} m³ output`"
+      },
+      "paidWhenQueuedWaitingCancellationsRefundInputs": "Paid when queued · waiting cancellations refund inputs and fees.",
+      "commonComponents": "Common components",
+      "miningLasers": "Mining lasers",
+      "engines": "Engines",
+      "droneBays": "Drone Bays",
+      "utilityModules": "Utility Modules",
+      "stationEquipment": "Station equipment",
+      "event": "Event",
+      "haveCreditsAvailableToPayTheStation": {
+        "$fn": "e=>`Have ${e} credits available to pay the station fee.`"
+      },
+      "searchRecipes": "SEARCH RECIPES",
+      "searchByOutputName": "Search by output name",
+      "subcategory": "Subcategory",
+      "all": "All",
+      "consumable": "Consumable",
+      "basicComponents": "Basic components",
+      "advancedComponents": "Advanced components",
+      "shuttle": "Shuttle",
+      "station": "Station",
+      "fueledEngine": "Fueled Engine",
+      "fueledLaser": "Fueled Laser",
+      "ship": "Ship",
+      "regular": "Regular",
+      "alloy": "Alloy",
+      "category": "Category",
+      "allCategories": "All categories",
+      "tier": "Tier",
+      "allTiers": "All tiers",
+      "laserFuel": "Fuel",
+      "allLaserFuel": "All",
+      "unfueledLasers": "Unfueled",
+      "fueledLasers": "Fueled",
+      "noRecipesMatchYourFilters": "No recipes match your filters.",
+      "manufacturingCategories": "Manufacturing categories",
+      "recipes": {
+        "$fn": "e=>`${e} recipes`"
+      },
+      "jobTime": "Job time · ",
+      "fee": "Fee · ",
+      "noRecipesMatchYourSearch": "No recipes match your search.",
+      "jobTime2": "JOB TIME",
+      "stationFee": "STATION FEE",
+      "queuePrint": "QUEUE PRINT",
+      "queueFabrication": "QUEUE FABRICATION",
+      "backToQueue": "BACK TO QUEUE",
+      "stationJobOptions": "Station job options",
+      "inputQuality": "input × quality",
+      "amountM": "AMOUNT · m³",
+      "inputAmountM": {
+        "$fn": "e=>`${e.toUpperCase()} INPUT · m³`"
+      },
+      "amountSlider": "Amount slider",
+      "maxAmount": "max",
+      "expectedOutput": "EXPECTED OUTPUT",
+      "m2": {
+        "$fn": "e=>`${e} m³`"
+      }
+    },
+    "stationMarket": {
+      "dockToTrade": "Dock at this station to interact with the market.",
+      "submitting": "Submitting market request…",
+      "quality": {
+        "$fn": "e=>` · ${e} quality`"
+      },
+      "trade": "Trade",
+      "myOrders": {
+        "$fn": "e=>`My Orders (${e})`"
+      },
+      "readyToCollect": {
+        "$fn": "e=>`Ready to collect (${e})`"
+      },
+      "orderHistory": "Order History",
+      "orderCreated": {
+        "$fn": "e=>`${e} order created.`"
+      },
+      "market": "MARKET · (",
+      "availableCredits": "AVAILABLE CREDITS",
+      "reservedInBuyOrders": "RESERVED IN BUY ORDERS",
+      "marketViews": "Market views",
+      "orderSide": "Order side",
+      "minimumOreQuality": "MINIMUM ORE QUALITY",
+      "oreQualityBand": "ORE QUALITY BAND",
+      "allQualities": "All qualities",
+      "minimum": {
+        "$fn": "e=>`${e}% minimum`"
+      },
+      "m": {
+        "$fn": "(e,t)=>`${e} · ${t} m³`"
+      },
+      "inStationStorage": "In station storage:",
+      "quantity": "QUANTITY (",
+      "priceCredits": "PRICE (credits / ",
+      "total": "TOTAL",
+      "marketTradeFee": "Market fee (1% on sale)",
+      "listingFee": "Listing fee (1%, non-refundable)",
+      "sellerProceeds": "Net after fees (est.)",
+      "working": "WORKING…",
+      "createOrder": {
+        "$fn": "e=>`CREATE ${e} ORDER`"
+      },
+      "showingTheBest20PublicPricesPer": "Showing the best 20 public prices per side.",
+      "yourOpenOrders": "Your open orders",
+      "noOpenOrders": "No open orders.",
+      "side": "Side",
+      "remainingOrdered": "Remaining / ordered",
+      "priceUnit": "Price / unit",
+      "edit": "Edit",
+      "editOrder": "Edit market order",
+      "editOrderFor": {
+        "$fn": "(e,t)=>`Edit ${e} order for ${t}`"
+      },
+      "editQuantity": "Quantity",
+      "save": "Save",
+      "orderUpdated": "Order updated.",
+      "cancelOrderFor": {
+        "$fn": "(e,t)=>`Cancel ${e} order for ${t}`"
+      },
+      "showing100DeliveriesCollectToRevealMore": "Showing 100 deliveries. Collect to reveal more.",
+      "nothingToCollect": "Nothing to collect.",
+      "m3": "m³ · ",
+      "quality2": "% quality",
+      "collectsWhatFitsRemainderStaysHere": "Collects what fits; remainder stays here.",
+      "collect": {
+        "$fn": "e=>`Collect ${e}`"
+      },
+      "yourOrderHistory": "Your order history",
+      "noCompletedOrCanceledOrders": "No completed or canceled orders.",
+      "filledOrdered": "Filled / ordered",
+      "limitUnit": "Limit / unit",
+      "yourOrder": "Your order",
+      "priceSelected": "Price selected.",
+      "unfilledCreditsReturned": "Unfilled credits returned.",
+      "unfilledGoodsReturnedToInventory": "Unfilled goods returned to station inventory.",
+      "goodsCollectedIntoStationStorage": "Goods collected into station storage."
+    },
+    "stationPages": {
+      "readyToDeliver": "Ready to deliver",
+      "contractDeliveryInstructions": "Each contract lists the goods it needs and the rewards it offers. Click a reward to claim it.",
+      "mineARawMaterialOnceToUnlock": "Mining unlocks requests for refined goods and products made from their ingredients. Uranium and Uranium components are never requested.",
+      "factionIsReviewingStationReserves": {
+        "$fn": "e=>`${e} is reviewing station reserves. Further requisitions will be posted after the next supply assessment.`"
+      },
+      "reward": "Reward",
+      "inStorage": "In storage: ",
+      "ready": " · Ready",
+      "short": " · Short",
+      "getContractReward": {
+        "$fn": "(e,t)=>`Get ${e} for ${t}`"
+      },
+      "rewardOr": "or",
+      "missingContractRequest": {
+        "$fn": "e=>`You don't have ${e} in your station inventory.`"
+      },
+      "tutorialContractExpiry": "Available until the contract tutorial step is complete",
+      "newContractIn": {
+        "$fn": "e=>`New contract in ${e}`"
+      },
+      "h": "h ",
+      "m2": "m",
+      "stationSize": "· Station size: ",
+      "privateStorage": "Private storage ",
+      "slots": "slots · ",
+      "mOrPrintedItemsEach": {
+        "$fn": "e=>` m³ or ${e} printed items each`"
+      },
+      "facilities": "FACILITIES",
+      "yourJobs": "YOUR JOBS",
+      "modularOutpost": "Modular outpost",
+      "ringStation": "Ring station",
+      "addRefining": "ADD REFINING",
+      "addPrint": "ADD PRINT",
+      "addFabrication": "ADD FABRICATION",
+      "refiningQueue": "REFINING QUEUE",
+      "fuel": "Liquid Hydrogen",
+      "queueRefining": "QUEUE REFINING",
+      "printingQueue": "PRINTING QUEUE",
+      "fabricationQueue": "FABRICATION QUEUE"
+    },
+    "inventoryDirectory": {
+      "search": "Search inventory",
+      "searchPlaceholder": "Item, station or coordinates",
+      "category": "Category",
+      "allCategories": "All categories",
+      "allStations": "All stations",
+      "home": "Home",
+      "sortStations": "Sort stations",
+      "sortItems": "Sort items",
+      "categoryThenName": "Category then name",
+      "quantity": "Quantity (highest first)",
+      "distance": {
+        "$fn": "e=>`${e} tiles away`"
+      },
+      "noResults": "No stored items match your filters.",
+      "loadingFavorites": "Loading favorites…",
+      "item": {
+        "$fn": "(e,t,i)=>`${e}: ${t} ${i}`"
+      }
+    },
+    "stationsDirectory": {
+      "filters": "Filters",
+      "favorites": "Favorites",
+      "nonFavorites": "Non-favorites",
+      "others": "Others",
+      "playerStations": "Player stations",
+      "relocateToFavorites": "Relocate to favorites",
+      "relocateToOthers": "Relocate to others",
+      "retryFavorites": "Retry loading favorites",
+      "favoriteStation": {
+        "$fn": "e=>`Favorite ${e}`"
+      },
+      "invalidFavorite": "Invalid station favorite.",
+      "stationIndex": "Station index",
+      "search": "Search stations",
+      "searchPlaceholder": "Name or coordinates",
+      "specialty": "Speciality",
+      "allSpecialties": "All specialities",
+      "faction": "Faction",
+      "allFactions": "All factions",
+      "noSpecialty": "No speciality",
+      "sort": "Sort by",
+      "name": "Name",
+      "nearest": "Nearest to your ship",
+      "favoritesFirst": "Favorites first",
+      "services": "Services",
+      "myActivity": "My activity",
+      "jobsHere": "Jobs here",
+      "inventoryHere": "Inventory here",
+      "shipsHere": "Ships here",
+      "reset": "Reset filters",
+      "matchAll": "Matches all selected filters",
+      "results": {
+        "$fn": "(e,t)=>`${e} of ${t} stations`"
+      },
+      "noResults": "No stations match your filters.",
+      "noActivity": "None",
+      "jobCount": {
+        "$fn": "e=>`${e} ${e===1?\"job\":\"jobs\"}`"
+      },
+      "shipCount": {
+        "$fn": "e=>`${e} ${e===1?\"ship\":\"ships\"}`"
+      },
+      "coordinates": "Coordinates",
+      "showOnMap": {
+        "$fn": "(e,t)=>`Show ${e} at ${t} on map`"
+      },
+      "open": {
+        "$fn": "(e,t)=>`Open ${e} ${t}`"
+      },
+      "notAvailable": "Not available"
+    },
+    "tierBadge": {
+      "tier": {
+        "$fn": "e=>`Tier ${e}`"
+      },
+      "t": "T"
+    },
+    "travelControls": {
+      "arrivingIn": "ARRIVING IN",
+      "travelHere": "TRAVEL HERE",
+      "distance": "DISTANCE",
+      "travelTime": "TRAVEL TIME"
+    },
+    "worldPages": {
+      "couldNotCopyTheAccessKeyUse": "Could not copy the access key. Use HTTPS or localhost and allow clipboard access, then try again.",
+      "copyAccessKey": "Copy access key",
+      "copySkillsExport": "Copy skills export",
+      "skillsExportCopied": "Skills and talents copied.",
+      "couldNotCopySkills": "Allow clipboard access and try again.",
+      "accessKeyCopiedKeepItSecret": "Access key copied. Keep it secret.",
+      "balance": "BALANCE",
+      "yourClaimAnchor": "Your Claim Anchor: (",
+      "fueled": "fueled",
+      "yourRadar": "Your Radar: (",
+      "radius": ") · radius",
+      "remaining": "remaining.",
+      "usedCapacity": "USED / CAPACITY",
+      "slots": "SLOTS",
+      "shipEngine": "Ship Engine",
+      "flyingSpeed": "Flying speed",
+      "sharedMiningRate": {
+        "$fn": "(e,t,i)=>`${e} m³/s (${t}% speed; power shared by ${i} lasers).`"
+      },
+      "shipCargoUsed": "Ship cargo used"
+    },
+    "chatUpdates": {
+      "invalidHistory": "Invalid chat history"
+    }
+  },
+  "shared": {
+    "poweredMining": {
+      "nuclear": "Nuclear",
+      "charge": {
+        "$fn": "e=>`${e}% charge`"
+      },
+      "cartridges": {
+        "$fn": "(e,t)=>`${e} / ${t} cartridges`"
+      },
+      "missing": "Mining laser is out of fuel.",
+      "choose": "Choose a cartridge and the ship Fuel slot.",
+      "full": "The ship Fuel slot is full.",
+      "matching": "Unload the existing cartridges before changing fuel type.",
+      "empty": "No cartridges loaded.",
+      "amountCartridges": "AMOUNT (cartridges)",
+      "invalidAmount": "Choose a whole cartridge amount within the available stack.",
+      "partialTrade": "Partially used cartridges cannot be traded.",
+      "description": {
+        "$fn": "(e,t)=>` Requires ${e}. Drains ${t}% of one cartridge per minute while mining; stops when fuel runs out.`"
+      }
+    },
+    "printBatch": {
+      "invalidQuantity": "Choose a whole production quantity from 1 to 100."
+    },
+    "talents": {
+      "invalidTalent": "Choose a valid talent.",
+      "insufficientPoints": "Not enough Talent Points for this upgrade.",
+      "invalidRanks": "Talent assignments are invalid.",
+      "piloting": {
+        "name": "Piloting",
+        "description": "+2.5% ship flying speed per rank."
+      },
+      "droneOperator": {
+        "name": "Drone Operator",
+        "description": "+2.5% drone flying speed per rank."
+      },
+      "ironMiner": {
+        "name": "Iron Miner",
+        "description": "+2% Iron mining output per second per rank."
+      },
+      "copperMiner": {
+        "name": "Copper Miner",
+        "description": "+2% Copper mining output per second per rank."
+      },
+      "siliconMiner": {
+        "name": "Silicon Miner",
+        "description": "+2% Silicon mining output per second per rank."
+      },
+      "carbonMiner": {
+        "name": "Carbon Miner",
+        "description": "+2% Carbon mining output per second per rank."
+      },
+      "tinMiner": {
+        "name": "Tin Miner",
+        "description": "+2% Tin mining output per second per rank."
+      },
+      "nickelMiner": {
+        "name": "Nickel Miner",
+        "description": "+2% Nickel mining output per second per rank."
+      },
+      "veyranAlloyMiner": {
+        "name": "Veyran Alloy Miner",
+        "description": "+2% mining output per second per rank for Steel, Titanium Steel, Bronze, Cupronickel, Invar and Silicarb."
+      },
+      "titaniumMiner": {
+        "name": "Titanium Miner",
+        "description": "+2% Titanium mining output per second per rank."
+      },
+      "silverMiner": {
+        "name": "Silver Miner",
+        "description": "+2% Silver mining output per second per rank."
+      },
+      "goldMiner": {
+        "name": "Gold Miner",
+        "description": "+2% Gold mining output per second per rank."
+      },
+      "uraniumMiner": {
+        "name": "Uranium Miner",
+        "description": "+2% Uranium mining output per second per rank."
+      },
+      "refiner": {
+        "name": "Refiner",
+        "description": "+2% refining processing speed per rank."
+      },
+      "fabricator": {
+        "name": "Fabricator",
+        "description": "+2% fabrication processing speed per rank."
+      },
+      "printer": {
+        "name": "Printer",
+        "description": "+2% component printing processing speed per rank."
+      },
+      "shipwright": {
+        "name": "Shipwright",
+        "description": "+2% shipyard construction and scrapping processing speed per rank."
+      },
+      "blueprintEngineer": {
+        "name": "Blueprint Engineer",
+        "description": "+2% blueprint copying, specialization and next-tier blueprint processing speed per rank."
+      },
+      "scrapHandler": {
+        "name": "Scrap Handler",
+        "description": "+1 percentage point of ship scrapping recovery per rank, from 30% up to 75%. The recovery percentage is also the chance to recover its blueprint."
+      },
+      "walletCapacity": {
+        "name": "Wallet Capacity",
+        "description": "+2 capacity in your wallet per rank."
+      },
+      "cargoManagement": {
+        "name": "Cargo Management",
+        "description": "+5% ship cargo capacity per rank."
+      },
+      "droneLogistics": {
+        "name": "Drone Logistics",
+        "description": "+4% drone carrying capacity per rank."
+      },
+      "shuttlePacking": {
+        "name": "Shuttle Packing",
+        "description": "+2% Porter and Boomerang cargo capacity per rank."
+      },
+      "engineEfficiency": {
+        "name": "Engine Efficiency",
+        "description": "Reduces powered engine fuel consumption by 2% per rank, compounded."
+      },
+      "miningFuelEfficiency": {
+        "name": "Mining Fuel Efficiency",
+        "description": "Reduces powered mining laser fuel consumption by 2% per rank, compounded."
+      },
+      "droneFuelEfficiency": {
+        "name": "Drone Fuel Efficiency",
+        "description": "Reduces fuel consumption for hauling drones and Bees by 2% per rank, compounded."
+      },
+      "shuttleFuelEfficiency": {
+        "name": "Shuttle Fuel Efficiency",
+        "description": "Reduces Porter, Boomerang and Tender fuel consumption by 2% per rank, compounded."
+      },
+      "contractNegotiator": {
+        "name": "Contract Negotiator",
+        "description": "+5% contract credit and product rewards per rank."
+      },
+      "contractSpecialist": {
+        "name": "Contract Specialist",
+        "description": "+1 personal contract slot per rank."
+      },
+      "heavyHauler": {
+        "name": "Heavy Hauler",
+        "description": "Reduces the remaining cargo-expansion travel penalty by 5% per rank, compounded."
+      },
+      "tetrisMaster": {
+        "name": "Tetris Master",
+        "description": "+5% capacity in each private station-storage slot per rank."
+      },
+      "industrialist": {
+        "name": "Industrialist",
+        "description": "Reduces refining, printing and fabrication service fees by 2% per rank, compounded."
+      },
+      "marketeer": {
+        "name": "Marketeer",
+        "description": "+5 open market orders per station per rank."
+      },
+      "marketNegotiator": {
+        "name": "Market Negotiator",
+        "description": "Reduces listing and market fees by 2% per rank, compounded."
+      }
+    },
+    "cargo": {
+      "rawOreOnly": "Can only load Ores and Packaged Ships",
+      "unloadExcessCargoBeforeRemovingTheCargo": "Unload excess cargo before removing the Cargo Expansion."
+    },
+    "chat": {
+      "enterAChatMessage": "Enter a chat message.",
+      "enter1Characters": {
+        "$fn": "e=>`Enter 1–${e} characters.`"
+      },
+      "removeControlCharactersFromYourMessage": "Remove control characters from your message."
+    },
+    "claims": {
+      "enterFuelIn001MIncrements": "Enter fuel in 0.01 m³ increments.",
+      "enterFuelWithinTheAnchorS30": "Enter fuel within the anchor's 30 m³ capacity.",
+      "asteroidAtCurrentCoordinate": "Choose an asteroid at your current coordinate.",
+      "invalidAction": "Choose a valid anchor action."
+    },
+    "communalProjects": {
+      "chooseAValidCommunalProjectType": "Choose a valid communal project type.",
+      "enterAPositiveDeliveryAmount": "Enter a positive delivery amount.",
+      "notEnoughRefinedMaterialInTheSelected": "Not enough refined material in the selected inventory.",
+      "specializedOutpostsOnlySupportSpecialtyRefining": "Specialized outposts only support specialty refining.",
+      "refiningOutpost": " Refining Outpost"
+    },
+    "communalStations": {
+      "thisStationHasNoProcessingLanesFor": "This station has no processing lanes for this facility.",
+      "collectCompletedStationJobsBeforeQueuingMore": "Collect completed station jobs before queuing more (limit 50 pending jobs).",
+      "chooseARecipeSupportedByThisStation": "Choose a recipe supported by this station.",
+      "shipConstructionCannotBeCancelled": "Open your project in the Shipyard to cancel construction.",
+      "onlyYourWaitingJobsCanBeCancelled": "Only your waiting jobs can be cancelled."
+    },
+    "credits": {
+      "creditsMustHaveAtMostTwoDecimal": "Credits must have at most two decimal places."
+    },
+    "droneSimulation": {
+      "chooseADroneWithAValidTravel": "Choose a drone with a valid travel speed."
+    },
+    "dumpSlot": {
+      "chooseAValidInventorySlotToDump": "Choose a valid inventory slot to dump.",
+      "chooseAnOccupiedSlotToDump": "Choose an occupied slot to dump.",
+      "aSlotChangedDragTheStackAgain": "A slot changed. Drag the stack again to confirm dumping."
+    },
+    "equipmentUnlocks": {
+      "requiresLifetimeStanding": {
+        "$fn": "(e,t)=>`${e} requires ${t} lifetime standing.`"
+      }
+    },
+    "equipment": {
+      "removeDronesBeforeChangingBay": "Remove all drones from the Drone Bay before removing or swapping it.",
+      "chooseALaserSlotAndAStation": "Choose a laser slot and a station slot.",
+      "chooseAMiningLaserToEquip": "Choose a mining laser to equip.",
+      "chooseAnEquippedLaser": "Choose an equipped laser.",
+      "chooseAnEmptySlotOrAMining": "Choose an empty slot or a mining laser.",
+      "equipmentTierCannotExceedTheShipTier": "Equipment tier cannot exceed the ship tier.",
+      "stationStorageSlotIsFull": "Station storage slot is full.",
+      "stationStorageHasNoRoomForThe": "Station storage has no room for the equipped laser.",
+      "chooseAShipEquipmentSlotAndA": "Choose a ship equipment slot and a station slot.",
+      "chooseMatchingShipEquipment": "Choose matching ship equipment.",
+      "chooseStoredShipEquipment": "Choose stored ship equipment.",
+      "cargoExpansionTierMustMatchTheShip": "Cargo expansion tier must match the ship tier.",
+      "auxiliaryFuelTankTierMustMatch": "Auxiliary Fuel Tank tier must match the ship tier.",
+      "unloadExcessFuel": "Unload excess fuel cartridges before removing the Auxiliary Fuel Tank.",
+      "chooseEquippedShipEquipment": "Choose equipped ship equipment.",
+      "stationStorageHasNoRoomForEquipped": "Station storage has no room for equipped equipment."
+    },
+    "experience": {
+      "miner": "Miner",
+      "builder": "Builder",
+      "trader": "Trader",
+      "captain": "Captain",
+      "explorer": "Explorer"
+    },
+    "locationPatches": {
+      "invalidLocationFieldPath": "Invalid location field path.",
+      "missingLocationField": "Missing location field.",
+      "invalidFieldListOrder": "Invalid field list order.",
+      "invalidFieldOperation": "Invalid field operation.",
+      "missingLocationPatchRecord": "Missing location patch record.",
+      "invalidLocationPatchOrder": "Invalid location patch order."
+    },
+    "market": {
+      "marketBaseValuesAreUnavailableForThis": "Market base values are unavailable for this good.",
+      "marketBaseValuesExceedTheSupportedOrder": "Market base values exceed the supported order price.",
+      "priceExceedsListingLimit": {
+        "$fn": "e=>`Maximum listing price for this good is ${e} credits per unit.`"
+      },
+      "chooseAValidMarketGood": "Choose a valid market good.",
+      "chooseAnOreQualityBandOrMinimum": "Choose an ore quality band or minimum in 10% steps from 0% to 100%.",
+      "chooseBuyOrSell": "Choose buy or sell.",
+      "enterPositiveQuantitiesIn001M": "Enter positive quantities in 0.01 m³ increments for ore or refined materials or whole printed items, and positive credit prices with at most two decimals, up to 9,999,999,990 with a safe total.",
+      "chooseAValidOrderDuration": "Choose a valid order duration.",
+      "invalidOrder": "Choose a valid market order.",
+      "orderAtStation": "Choose an order at this station."
+    },
+    "notificationCategories": {
+      "general": "General",
+      "drones": "Drones and Shuttles",
+      "stationJobs": "Station jobs",
+      "playerLeveling": "Player leveling",
+      "invalidNotificationCategory": "Invalid notification category."
+    },
+    "notificationCopy": {
+      "directorateProjectClosed": "Directorate Project Closed",
+      "projectClosures": [
+        {
+          "$fn": "e=>Oe`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
+        },
+        {
+          "$fn": "e=>Oe`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
+        },
+        {
+          "$fn": "e=>Oe`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
+        }
+      ],
+      "buildAFullStation": "Build a full station",
+      "buildASpecializedOutpost": "Build a specialized outpost",
+      "buildAStorageOutpost": "Build a storage outpost",
+      "upgradeOutpostWithRefining": "Upgrade outpost with refining",
+      "upgradeOutpostWithPrinting": "Upgrade outpost with printing",
+      "upgradeOutpostWithFabrication": "Upgrade outpost with fabrication",
+      "upgradeOutpostWithAMarket": "Upgrade outpost with a market",
+      "upgradeOutpostWithAShipyard": "Upgrade outpost with a shipyard",
+      "upgradeOutpostToAFullStation": "Upgrade outpost to a full station",
+      "expandPrivateInventories": "Expand private inventories",
+      "addRefiningLanes": "Add refining lanes",
+      "addPrintingLanes": "Add printing lanes",
+      "addFabricatingLanes": "Add fabricating lanes",
+      "expandStorageInfrastructure": "Expand storage infrastructure",
+      "expandHangars": "Expand hangars",
+      "expandResidentialModules": "Expand residential modules",
+      "infrastructureMaintenance": "Infrastructure maintenance",
+      "frontierSurveyRequisition": "Frontier Survey Requisition",
+      "stationFuelResupply": "Fuel Resupply",
+      "projectOrders": [
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`By order of ${ed(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`Your next contribution has been selected by ${ed(t)}: ${e}. The burden of choice has been removed.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
+        }
+      ],
+      "projectCompletions": [
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`By authority of ${ed(t)}, ${e} is complete. Your collective compliance has been recorded.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`Completion certified: ${e}. ${Et(t)} acknowledges this satisfactory execution of its plans.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`Mission accomplished for ${ed(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`Thanks to your deliveries, ${e} is complete. ${Et(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
+        },
+        {
+          "$fn": "(e,t)=>Oe`${Et(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
+        }
+      ],
+      "directorateProject": "Directorate project",
+      "at": {
+        "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Oe`${e} at ${r}`"
+      },
+      "contributor": "contributor",
+      "contributors": "contributors",
+      "commendsLeadingContributors": {
+        "$fn": "(e,t,i)=>` ${Et(e)} commends its leading ${t}: ${i}. Their service sets the required standard.`"
+      },
+      "surveyResultsWithinTenUnitsHaveBeen": {
+        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${Et(e)} approves of your curiosity now that it has been authorized.`"
+      },
+      "skillLevelUp": "Skill Level Up",
+      "congratulationsYourSkillReachedLevel": {
+        "$fn": "(e,t)=>`Congratulations! Your ${e} skill reached level ${t}.`"
+      },
+      "fabrication": "Fabrication",
+      "shipConstruction": "Ship construction",
+      "stationJobComplete": "Station Job Complete",
+      "completeReadyToCollectAt": {
+        "$fn": "(e,t,i,r,l,c,u,m=`(${c}, ${u})`)=>Oe`${e} complete: ${t}${i} ${r} ready to collect at ${l} ${m}.`"
+      },
+      "marketTradeCompleted": "Market Trade Completed",
+      "bought": "Bought",
+      "sold": "Sold",
+      "quality": {
+        "$fn": "(e,t)=>`${e} (${t}% quality)`"
+      },
+      "atCAt": {
+        "$fn": "(e,t,i,r,l,c,u,m,f=`(${u}, ${m})`)=>Oe`${e} ${t}${i} ${r} at ${l}c/${c} at ${f}.`"
+      },
+      "projectComplete": {
+        "$fn": "e=>`${e} Project Complete`"
+      },
+      "newProject": {
+        "$fn": "e=>`New ${e} Project`"
+      }
+    },
+    "organizeSlots": {
+      "chooseTwoDifferentInventorySlots": "Choose two different inventory slots."
+    },
+    "playerName": {
+      "enter220AllowedCharacters": "Enter 2–20 characters using only A–Z, a–z, 0–9, underscores (_) or dashes (-).",
+      "chooseAPlayerNameWithoutProfanity": "Choose a player name without profanity."
+    },
+    "qualityMerge": {
+      "chooseTwoDifferentOccupiedSlots": "Choose two different occupied slots.",
+      "onlyMatchingRawMaterialSlotsCanBe": "Only matching raw material slots can be merged.",
+      "targetSlotIsFull": "Target slot is full."
+    },
+    "radar": {
+      "enterFuelAs15WholeFuel": "Enter fuel as 1–5 whole Nuclear Fuel Cartridges.",
+      "enterFuelWithinTheRadarS5": "Enter fuel within the radar's 5-cartridge capacity.",
+      "errors": {
+        "cannotDeployAtStation": "Radars cannot be deployed at stations.",
+        "invalidAction": "Choose a valid radar action."
+      }
+    },
+    "recipes": {
+      "carbonFiberHullFrame": "Carbon Fiber Hull Frame",
+      "structuralFrame": "Structural Frame",
+      "steelFrame": "Steel Frame",
+      "titaniumSteelFrame": "Titanium Steel Frame",
+      "wiringBundle": "Wiring Bundle",
+      "hullPanel": "Hull Panel",
+      "circuitBoard": "Circuit Board",
+      "silverPlatedCircuitBoard": "Silver-plated Circuit Board",
+      "goldPlatedCircuitBoard": "Gold-plated Circuit Board",
+      "heatSink": "Heat Sink",
+      "compositePanel": "Composite Panel",
+      "titaniumBrace": "Titanium Brace",
+      "actuator": "Actuator",
+      "pressureVessel": "Pressure Vessel",
+      "sensorArray": "Sensor Array",
+      "ceramicLiner": "Ceramic Liner",
+      "radiationShield": "Radiation Shield",
+      "fuelCartridge": "Nuclear Fuel Cartridge",
+      "chemicalFuelCartridge": "Liquid Hydrogen Cartridge",
+      "mobileRadar": "Mobile Radar",
+      "mobileRadarDescription": "Passively surveys your tile and its eight neighbors. Fits the Utility Slot on any compatible ship.",
+      "asteroidSurveyRadar": "Asteroid Survey Radar",
+      "asteroidSurveyRadarDescription": "Passively records the age of known asteroids on your tile and its eight neighbors. Fits the Utility Slot on any compatible ship.",
+      "ironLaserHead": "Iron Laser Head",
+      "copperLaserHead": "Copper Laser Head",
+      "siliconLaserHead": "Silicon Laser Head",
+      "carbonLaserHead": "Carbon Laser Head",
+      "titaniumLaserHead": "Titanium Laser Head",
+      "silverLaserHead": "Silver Laser Head",
+      "goldLaserHead": "Gold Laser Head",
+      "uraniumLaserHead": "Uranium Laser Head",
+      "radar": "Radar",
+      "claimAnchor": "Claim Anchor"
+    },
+    "shipConstruction": {
+      "chooseAShipTier": "Choose a ship tier.",
+      "thisShipProjectIsNoLongerAccepting": "This ship project is no longer accepting resources.",
+      "chooseARequiredRefinedMaterial": "Choose a required refined material.",
+      "deliverNoMoreThanTheRemainingShip": "Deliver no more than the remaining ship requirement."
+    },
+    "ships": {
+      "miningRequired": {
+        "$fn": "e=>`Requires Mining level ${e} to operate this laser.`"
+      },
+      "captainRequired": {
+        "$fn": "e=>`Requires Captain level ${e} to pilot.`"
+      },
+      "droneOperatorLimit": {
+        "$fn": "e=>`Drone Operator allows ${e} active hauling drones. Recall a drone and wait for it to dock, or gain 10 skill levels for another slot.`"
+      },
+      "droneOperationCapacity": {
+        "$fn": "e=>`Drone Operator capacity: ${e} hauling drones.`"
+      },
+      "miningShip": "Delver",
+      "delverDescription": "A basic mining ship that can equip one mining laser of your choice.",
+      "atlasDescription": "A cargo hauler with three utility slots. Fit Cargo Expansions to carry more in each cargo slot.",
+      "specializedAtlasDescription": {
+        "$fn": "e=>`A cargo hauler with double-depth cargo slots for ${e} and packaged ships.`"
+      },
+      "wayfarerDescription": "A single-seat ship for personal travel. Its built-in drive runs without fuel cartridges. It has no cargo hold.",
+      "dartDescription": "A light mining ship with an integrated engine, one 50 m³ cargo slot and one mining laser mount. The Dart can be packaged.",
+      "veinseeker": "Veinseeker",
+      "swarmkeeperDescription": "A mining carrier with a bay for two Bees. Fabricate and install them separately, then deploy them to mine asteroids and bring ore back to your ship. Each Bee can work a different asteroid while you pilot the carrier nearby.",
+      "pioneerDescription": "A heavy transport for building and expanding player bases. Its dedicated cradle carries one module at a time. Deploy a station to establish a base, then bring additional modules to expand it.",
+      "tenderDescription": "A reusable refueling shuttle. Launch it from a station to deliver up to five fuel cartridges to your active ship. It returns to the launch station with any cartridges your ship could not accept.",
+      "veinseekerDescription": "A mining ship with two unpowered laser mounts. Run one laser at full speed or mine two deposits at once with each laser at half speed.",
+      "narwhalDescription": "A mining ship with a large ore hold. Equip one mining laser of your choice. Its hold carries raw ore, ice and packaged Wayfarers.",
+      "unpoweredLasersOnly": "This ship has no fuel slot and only accepts unpowered mining lasers.",
+      "unsupportedEquipmentSlot": "This ship has no matching equipment slot.",
+      "haulingShip": "Atlas",
+      "fuelEngine": {
+        "$fn": "e=>`T${e} Fuel Powered Engine`"
+      },
+      "nuclearEngine": {
+        "$fn": "e=>`T${e} Nuclear Powered Engine`"
+      },
+      "fuelEngineDescription": {
+        "$fn": "(e,t,i,r)=>`Consumes ${i}% of a ${r} per distance: ${e} s/distance fueled, ${t} s/distance without fuel. Slows down when fuel runs out.`"
+      },
+      "tEngine": {
+        "$fn": "(e,t)=>`T${e} Engine ${t}`"
+      },
+      "tCargoExpansion": {
+        "$fn": "e=>`T${e} Cargo Expansion`"
+      },
+      "auxiliaryFuelTank": {
+        "$fn": "e=>`T${e} Auxiliary Fuel Tank`"
+      },
+      "auxiliaryFuelTankDescription": {
+        "$fn": "e=>`Adds 100% extra fuel cartridge capacity (all types) and adds 10% travel time per tank. Heavy Hauler does not reduce this penalty. Requires a matching T${e} ship with Fuel and Utility Slots. Designed by Droppy`"
+      },
+      "tDroneBay": {
+        "$fn": "(e,t)=>`T${e} Drone Bay ${t}`"
+      },
+      "tDrone": {
+        "$fn": "(e,t)=>`T${e} ${t} Drone`"
+      },
+      "t": {
+        "$fn": "e=>`T${e} `"
+      },
+      "miningLaser": {
+        "$fn": "(e,t)=>`${e}${t} Mining Laser`"
+      },
+      "enterAShipName": "Enter a ship name.",
+      "reservedShipName": "That name is reserved for a ship model. Choose another name.",
+      "shipNameAllowedCharacters": "Ship names may contain up to 20 characters using only A–Z, a–z, 0–9, underscores (_), dashes (-), or single spaces between words.",
+      "recallAllDronesBeforeSwappingShips": "Recall all drones before swapping ships.",
+      "wayfarer": "Wayfarer",
+      "packagedWayfarer": "Packaged Wayfarer",
+      "packagedDart": "Packaged Dart",
+      "integratedDrive": "Integrated drive",
+      "noCargoHold": "Wayfarer has no cargo hold.",
+      "noDroneBayOrModules": "Wayfarer has no Drone Bay or module slots.",
+      "dartNoDroneBay": "Dart has no Drone Bay.",
+      "noModuleSlots": "Wayfarer has no module slots.",
+      "unpackInsteadOfDumping": "Unpack this ship at a station instead of dumping it."
+    },
+    "stationEquipment": {
+      "habitatModule": "Habitat Module",
+      "airlock": "Airlock",
+      "storageContainer": "Storage Container",
+      "printingAssembly": "Printing Assembly",
+      "fabricationArm": "Fabrication Arm",
+      "refineryCore": "Refinery Core",
+      "maintenanceDescription": "Station equipment delivered to local maintenance projects. Packed volume: 100 m³.",
+      "stationHullSection": "Station Hull Section",
+      "dockingAssembly": "Docking Assembly",
+      "stationControlUnit": "Station Control Unit",
+      "powerUnit": "Power Unit",
+      "slotContainer": "Slot Container",
+      "genericContainer": "Generic Container",
+      "refiner": {
+        "$fn": "(e,t)=>`${e}${t} Refiner`"
+      },
+      "powerCellStorageContainer": "Power Cell Storage Container",
+      "basic3dPrinter": "Basic 3D Printer",
+      "basicFactory": "Basic Factory",
+      "stationMarket": "Station Market",
+      "needsMoreEmptyInventorySlotsForThis": {
+        "$fn": "e=>`${e} needs more empty inventory slots for this equipment.`"
+      }
+    },
+    "stationNames": {
+      "nexus": "Nexus",
+      "hub": "Hub",
+      "terminal": "Terminal",
+      "exchange": "Exchange",
+      "array": "Array",
+      "point": "Point",
+      "junction": "Junction",
+      "prime": "Prime",
+      "central": "Central"
+    },
+    "transferSlots": {
+      "chooseAShipSlotAndAStation": "Choose a ship slot and a station slot.",
+      "aSlotCannotHoldTheSwappedStack": "A slot cannot hold the swapped stack."
+    },
+    "tutorial": {
+      "directorateInduction": "Tutorial",
+      "collapseTutorial": "Collapse tutorial",
+      "showTutorial": "Show tutorial",
+      "acknowledgeOrders": "ACKNOWLEDGE ORDERS",
+      "retryTransmission": "RETRY",
+      "transmissionFailedRetryToRecordYourOrders": "Could not save tutorial progress. Try again.",
+      "welcomeReplicant": "Welcome, replicant",
+      "youHaveBeenChosenToServeThe": "You have been chosen to serve the Directorate. Your vessel and continued existence have been provisioned for one purpose: extract resources and sustain our expansion. This sector is already at work. Take your place in it. Acknowledge these orders to begin.",
+      "overviewTitle": "The basic game flow",
+      "overviewText": "This tutorial explains the basic flow of the game: find an asteroid, mine ore, refine it, and deliver resources for contracts.",
+      "locateIron": "Find Iron",
+      "theDirectorateIsSurveyingTheAreaAround": "Travel to an asteroid with Iron so you can start mining.\n\nSearching near {stationName} for an Iron deposit. Your destination will appear here.",
+      "theDirectorateHasRevealedAnIronDeposit": "Travel to an asteroid with Iron so you can start mining.\n\nIron found at ({x}, {y}).\nSelect the coordinate.\nClick TRAVEL HERE.",
+      "beginExtraction": "Mine Iron",
+      "selectTheAsteroidAtYourPositionOpen": "Mining transfers Iron ore from the asteroid into your ship's cargo.\n\nSelect the asteroid at your position.\nOpen ASTEROID DETAILS.\nClick MINE beside Iron.",
+      "ifIronHereIsExhaustedOrInaccessible": "This Iron deposit is depleted.\nSelect ({x}, {y}).\nClick TRAVEL HERE to reach another Iron deposit.",
+      "meetYourQuota": "Gather 5 m³ of Iron",
+      "continueExtractingIronUntilYourCargoContains": "Build up a small load of Iron ore in your ship's cargo.\n\nKeep mining until you have at least 5 m³ of Iron ore.",
+      "ifYouNeedAnotherDepositTheDirectorate": "This Iron deposit is depleted. Searching for another nearby Iron deposit.",
+      "reportToDirectorateHq": "Return to {stationName}",
+      "yourInitialQuotaIsSecuredCloseThe": "Return to your home station with the Iron ore in your cargo.\n\nClose the asteroid window.\nSelect ({homeX}, {homeY}).\nClick TRAVEL HERE to return to {stationName}.",
+      "unloadYourCargo": "Unload your cargo",
+      "openDirectorateHqSInventoryIssueUnload": "Move your Iron ore from your ship into your private station storage.\n\nOpen INVENTORY at {stationName}.\nClick UNLOAD SHIP CARGO.",
+      "commissionRefining": "Refine Iron",
+      "openRefiningAtDirectorateHqSelectRefined": "Refining turns Iron ore into Iron.\n\nOpen the station dialog at {stationName}.\nSelect REFINERS.\nSelect IRON.\nClick MAX and check the output preview.\nClick QUEUE REFINING.",
+      "awaitRefiningOrMineMore": "Wait for refining",
+      "yourIronRefiningOrderIsRegisteredWait": "Your refining job is processing the ore.\n\nWait for the notification that your Iron is ready.\nYou can mine more Iron while you wait.",
+      "collectRefinedIron": "Collect Iron",
+      "yourIronRefiningIsCompleteOpenRefining": "Collect the finished Iron into your private station storage.\n\nOpen REFINERS at {stationName}.\nClick COLLECT beside the completed Iron job.",
+      "sellSomeIron": "Sell some Iron",
+      "openMarketAtDirectorateHqAndSelect": "Open MARKET at {stationName}.\nSelect Iron.\nClick SELL beside a buy order to use its price.\nEnter an amount and click CREATE SELL ORDER.",
+      "continue": "CONTINUE",
+      "openContractsTitle": "Open Contracts",
+      "openContractsText": "Open the Contracts page to see available requests.\n\nOpen the station dialog at {stationName}.\nSelect CONTRACTS.",
+      "fulfillAnIronContract": "Fulfill a contract",
+      "openContractsAndChooseAnIronContract": "Contracts exchange requested goods for credits and other rewards.\n\nOpen CONTRACTS.\nChoose a contract and gather the requested goods in station storage.\nSelect the reward you want to deliver the goods.\n\nThe highlighted contract is a suggestion; any completed contract counts.",
+      "yourDutyToTheDirectorate": "Help build stations",
+      "yourFirstContractIsCompleteReplicantYour": "Projects are shared construction goals that players supply together.\n\nClose the current window.\nClick PROJECTS in the header to see the available projects.",
+      "projectsMenuPrompt": "Projects are shared construction goals that players supply together.\n\nClose the current window.\nOpen the menu and tap PROJECTS.",
+      "standingMenuPrompt": "Project deliveries earn standing.\n\nClose PROJECTS.\nOpen the menu and tap STANDING.",
+      "projectRequirementsTitle": "Project requirements",
+      "projectRequirementsText": "The list shows what this project still needs. You can contribute to any project.\n\nContributing is optional. Click CONTINUE to proceed.",
+      "buildYourStanding": "Build your standing",
+      "reviewEachProjectSRequirementsAndLocation": "Project deliveries earn standing.\n\nClose PROJECTS.\nClick STANDING in the header.",
+      "outperformTheOtherReplicants": "Standing leaderboard",
+      "theStandingLeaderboardRanksDirectorateStandingFor": "Compare your standing with other players on the leaderboard.\n\nView standings for the last 30 days or all time.",
+      "mineBeyondIron": "Explore fabrication",
+      "differentMiningLasersExtractDifferentMaterialsClose": "Fabricating assembles equipment from printed components.\n\nClose the leaderboard.\nClick OPEN STATION at {stationName}.\nSelect FABRICATING.",
+      "inspectAT1MiningLaser": "Inspect the Copper Mining Laser",
+      "hoverOverAT1MiningLaserTile": "Open the Copper Mining Laser recipe to see what it needs.\n\nClick COPPER MINING LASER in FABRICATING.",
+      "printComponentsThenFabricate": "Required components",
+      "usePrintingToMakeTheComponentsListed": "These are the components needed to fabricate the Copper Mining Laser.\n\nCost shows the required amount. Stored shows what you already have. Choose TRACK to pin the recipe and move on, or choose Continue.",
+      "moreWaysToObtainMaterials": "More ways to obtain materials",
+      "youDoNotHaveToMineEvery": "Buy ore, refined materials and printed components on the MARKET.\nContracts can also reward materials.\nCheck the requested goods and reward before delivering.",
+      "trackCopperLaser": "Track the laser recipe",
+      "trackCopperLaserText": "Tracking keeps the laser’s required components visible in the sidebar.\n\nClick TRACK on this recipe.",
+      "openPrinting": "Open Printing",
+      "openPrintingText": "Printing makes the components needed for fabrication.\n\nClose the recipe dialog.\nSelect PRINTING at {stationName}.",
+      "inspectComponentPrint": "Inspect the component print",
+      "inspectComponentPrintText": "Inspect the materials needed to print {componentName}.\n\nClick {componentName} in PRINTING.",
+      "requiredPrintingMaterials": "Required printing materials",
+      "requiredPrintingMaterialsText": "These are the materials needed to print {componentName}.\n\nCost shows the required amount. Stored shows what you already have. Choose Continue or queue the print.",
+      "inductionCompleteReplicant": "Tutorial complete",
+      "exploreExtractRefinePrintFabricateTradeFulfill": "You're ready to fulfill contracts, contribute to projects and build your next mining laser.\n\nNeed materials you can’t mine yet? Check the Market for ore or refined goods.\n\nChoose your own priorities from here. Good luck, and enjoy the journey!",
+      "beginService": "Thanks"
+    },
+    "talentCategories": {
+      "flight": "Flight",
+      "fuelEfficiency": "Fuel Efficiency",
+      "production": "Production",
+      "cargoStorage": "Cargo & Storage"
+    }
+  },
+  "server": {
+    "asteroids": {
+      "materialRollMustBeBetween0And": "Material roll must be between 0 and 1.",
+      "materialWeightsMustHaveAPositiveTotal": "Material weights must have a positive total."
+    },
+    "chat": {
+      "waitSecondsBetweenMessages": {
+        "$fn": "e=>`Wait ${e} seconds between messages.`"
+      },
+      "invalidMessage": "Invalid message."
+    },
+    "communalProjects": {
+      "chooseACommunalProject": "Choose a communal project.",
+      "chooseShipCargoOrStationStorage": "Choose ship cargo or station storage.",
+      "thisCommunalProjectIsNoLongerOpen": "This communal project is no longer open.",
+      "travelToThisProjectBeforeDelivering": "Travel to this project before delivering.",
+      "deliverNoMoreThanTheRemainingRefined": "Deliver no more than the remaining refined-material requirement.",
+      "thisConstructionSiteHasNoPrivateStorage": "This construction site has no private storage yet."
+    },
+    "contracts": {
+      "factionMembershipRequired": "Contracts are available only to members of this station’s faction.",
+      "chooseOfferedReward": "Choose an offered contract reward.",
+      "chooseAValidContract": "Choose a valid contract.",
+      "thisContractIsNoLongerAvailable": "This contract is no longer available.",
+      "notEnoughRefinedMaterialInStationStorage": "Not enough requested goods in station storage.",
+      "notEnoughStationStorageForTheContract": "Not enough station storage for the contract reward."
+    },
+    "creditHistory": {
+      "invalidTransactionHistoryCursor": "Invalid transaction history cursor."
+    },
+    "index": {
+      "requestIsTooLarge": "Request is too large.",
+      "invalidJson": "Invalid JSON.",
+      "notFound": "Not found.",
+      "notAFile": "Not a file",
+      "buildTheClientWithPnpmBuild": "Build the client with pnpm build.",
+      "invalidView": "Invalid view.",
+      "methodNotAllowed": "Method not allowed.",
+      "serverError": "Server error.",
+      "invalidWebsocketRequest": "Invalid WebSocket request.",
+      "tooManyConnections": "Too many connections.",
+      "worldUpdateFailed": "World update failed.",
+      "requestLimitExceeded": "Request limit exceeded",
+      "invalidMessage": "Invalid message"
+    },
+    "market": {
+      "marketDeliveryCapacityIsUnavailable": "Market delivery capacity is unavailable.",
+      "chooseAValidMarketRequest": "Choose a valid market request.",
+      "chooseANewRequestForADifferent": "Choose a new request for a different market order.",
+      "thisMarketRequestHasExpiredChooseA": "This market request has expired. Choose a new request.",
+      "notEnoughGoodsInStationStorageFor": "Not enough goods in station storage for this sell order.",
+      "thisOrderMatchesTooManyOffersChoose": "This order matches too many offers. Choose a smaller quantity.",
+      "openOrderLimitReached": {
+        "$fn": "e=>`You’ve reached this station’s open order limit (${e}). Upgrade Marketeer or cancel an open order to post another.`"
+      },
+      "dailyOreAllowanceExceeded": "Daily station ore allowance exceeded.",
+      "thisMarketHasNoMatchingOrderAt": "This market has no matching order at your price.",
+      "chooseAMarketFeeFrom0To": "Choose a market fee from 0 to 50 credits in 0.01 steps.",
+      "stationMarketSettlementIsUnavailable": "Station market settlement is unavailable.",
+      "orderChangedBeforeEdit": "This market order has changed. Refresh it before editing.",
+      "thisMarketOrderIsNoLongerOpen": "This market order is no longer open.",
+      "freeInventorySpaceToCancel": "Free up space in your station inventory before canceling this sale listing.",
+      "chooseValidMarketDeliveries": "Choose valid market deliveries.",
+      "thisMarketDeliveryIsNoLongerAvailable": "This market delivery is no longer available.",
+      "collectOneProductTypeAtATime": "Collect one product type at a time.",
+      "enterAValidCollectionQuantity": "Enter a valid collection quantity.",
+      "stationStorageIsFullCollectedRemainReady": {
+        "$fn": "(e,t,i)=>`Station storage is full. Collected ${e} ${t}; ${i} remain ready to collect.`"
+      }
+    },
+    "notifications": {
+      "invalidNotificationReadBoundary": "Invalid notification read boundary.",
+      "invalidNotificationId": "Invalid notification ID."
+    },
+    "playerProfile": {
+      "invalidPlayer": "Invalid player.",
+      "playerNotFound": "Player not found."
+    },
+    "playerStations": {
+      "chooseAStationAction": "Choose a station action.",
+      "chooseAValidStation": "Choose a valid station.",
+      "chooseAnExistingStation": "Choose an existing station.",
+      "chooseAValidProductionRecipe": "Choose a valid production recipe.",
+      "notEnoughIngredientsInThisStationInventory": "Not enough ingredients in this station inventory.",
+      "chooseACompletedProductionJobBelongingTo": "Choose a completed production job belonging to you.",
+      "visitAStationOrOutpostWithA": "Visit a station or outpost with a market."
+    },
+    "requestSecurity": {
+      "tooManyRequests": "Too many requests.",
+      "serverIsBusyTryAgainShortly": "Server is busy. Try again shortly.",
+      "tooManyConcurrentRequests": "Too many concurrent requests.",
+      "invalidRequestUrl": "Invalid request URL.",
+      "invalidRequestOrigin": "Invalid request origin."
+    },
+    "routeWork": {
+      "worldStateIsCatchingUpTryAgain": "World state is catching up. Try again shortly.",
+      "storedRouteExceedsTheServerSimulationSpeed": "Stored route exceeds the server simulation speed bound."
+    },
+    "slingshotNames": {
+      "prefixes": [
+        "Astral",
+        "Solar",
+        "Lunar",
+        "Stellar",
+        "Nova",
+        "Nebula",
+        "Pulsar",
+        "Quasar",
+        "Ion",
+        "Quantum",
+        "Orbital",
+        "Eclipse",
+        "Void",
+        "Plasma",
+        "Helios",
+        "Tachyon"
+      ],
+      "names": [
+        "Arrow",
+        "Arc",
+        "Bolt",
+        "Comet",
+        "Dart",
+        "Drift",
+        "Flux",
+        "Impulse",
+        "Javelin",
+        "Lance",
+        "Momentum",
+        "Passage",
+        "Pathfinder",
+        "Peregrine",
+        "Serenity",
+        "Surge",
+        "Thrust",
+        "Trajectory",
+        "Transit",
+        "Traverse",
+        "Vector",
+        "Velocity",
+        "Voyager"
+      ]
+    },
+    "stationNames": {
+      "astral": "Astral",
+      "solar": "Solar",
+      "lunar": "Lunar",
+      "stellar": "Stellar",
+      "nova": "Nova",
+      "nebula": "Nebula",
+      "pulsar": "Pulsar",
+      "quasar": "Quasar",
+      "photon": "Photon",
+      "ion": "Ion",
+      "quantum": "Quantum",
+      "orbital": "Orbital",
+      "cosmic": "Cosmic",
+      "galactic": "Galactic",
+      "eclipse": "Eclipse",
+      "void": "Void",
+      "neutron": "Neutron",
+      "proton": "Proton",
+      "plasma": "Plasma",
+      "helios": "Helios",
+      "cryo": "Cryo",
+      "gravimetric": "Gravimetric",
+      "celestial": "Celestial",
+      "sidereal": "Sidereal",
+      "binary": "Binary",
+      "infrared": "Infrared",
+      "ultraviolet": "Ultraviolet",
+      "gamma": "Gamma",
+      "tachyon": "Tachyon",
+      "hyperion": "Hyperion",
+      "anchor": "Anchor",
+      "spire": "Spire",
+      "haven": "Haven",
+      "bastion": "Bastion",
+      "reach": "Reach",
+      "beacon": "Beacon",
+      "forge": "Forge",
+      "gate": "Gate",
+      "crown": "Crown",
+      "harbor": "Harbor",
+      "horizon": "Horizon",
+      "sentinel": "Sentinel",
+      "meridian": "Meridian",
+      "relay": "Relay",
+      "citadel": "Citadel",
+      "drift": "Drift",
+      "confluence": "Confluence",
+      "parallax": "Parallax",
+      "zenith": "Zenith",
+      "aphelion": "Aphelion",
+      "perihelion": "Perihelion",
+      "vector": "Vector",
+      "aegis": "Aegis",
+      "arc": "Arc",
+      "frontier": "Frontier",
+      "threshold": "Threshold",
+      "compass": "Compass",
+      "traverse": "Traverse",
+      "bulwark": "Bulwark",
+      "observatory": "Observatory",
+      "outpost": "Outpost"
+    },
+    "station": {
+      "chooseAValidMaterialForThisMachine": "Choose a valid material for this machine.",
+      "enterAPositiveAmountUpTo999": "Enter a positive amount up to 999,999,999 m³ with two decimal places.",
+      "enterAPositiveAmount": "Enter a positive amount."
+    },
+    "storeClaims": {
+      "onlyOneDeployedAnchorIsAllowedCollect": "Only one deployed anchor is allowed. Collect yours first.",
+      "onlyTheClaimOwnerCanDeployHere": "Only the claim owner can deploy here while this asteroid is claimed.",
+      "shipCargoNeedsAClaimAnchor": "Ship cargo needs a Claim Anchor.",
+      "visitYourDeployedAnchorToUseIt": "Visit your deployed anchor to use it.",
+      "chooseANewAsteroidAfterCollectingThis": "Choose a new asteroid after collecting this expired anchor.",
+      "onlyTheActiveClaimOwnerCanRefuel": "Only the active claim owner can refuel this asteroid's claim.",
+      "notEnoughFuelInShipCargo": "Not enough Fuel in ship cargo.",
+      "chooseAValidPlayer": "Choose a valid player.",
+      "enterAPlayerName": "Enter a player name.",
+      "chooseOneUniquePlayerName": "Choose one unique player name.",
+      "chooseAValidInvitedPlayer": "Choose a valid invited player."
+    },
+    "storeRadar": {
+      "visitYourDeployedRadarToRefuelIt": "Visit your deployed radar to refuel it.",
+      "notEnoughFuelCartridgesInShipCargo": "Not enough Nuclear Fuel Cartridges in ship cargo.",
+      "visitYourDeployedRadarToDestroyIt": "Visit your deployed radar to destroy it.",
+      "onlyOneDeployedRadarIsAllowedDestroy": "Only one deployed radar is allowed. Destroy yours first.",
+      "shipCargoNeedsARadar": "Ship cargo needs a Radar."
+    },
+    "storeShips": {
+      "autoLaunchRequiresT4": "Auto Launch requires a T4 Drone Bay.",
+      "chooseAutoLaunch": "Choose whether to enable Auto Launch.",
+      "dispatchRequiresT4": "Dispatch requires a T4 Drone Bay.",
+      "chooseDockedDrone": "Choose a drone aboard your ship.",
+      "dispatchAtAsteroid": "Stop at an asteroid to dispatch a hauling drone.",
+      "noDispatchOre": "No selected ore is available to dispatch.",
+      "chooseAStation": "Choose a station.",
+      "chooseAKnownCommissionedStation": "Choose a known commissioned station.",
+      "chooseAHomeStationOrOutpostWith": "Choose a home station or outpost with a shipyard.",
+      "thisStationIsAlreadyHome": "This station is already home.",
+      "chooseAShipAction": "Choose a ship action.",
+      "chooseOneOfYourShips": "Choose one of your ships.",
+      "selectAnUnloadingStationFirst": "Select an unloading station first.",
+      "chooseAHaulingOre": "Choose a hauling ore.",
+      "chooseADroneInYourDroneBay": "Choose a drone in your Drone Bay.",
+      "selectAHaulingOreFirst": "Select a hauling ore first.",
+      "droneTierAndSlotCannotExceedThe": "Drone tier and slot cannot exceed the equipped Drone Bay.",
+      "chooseAValidShipAction": "Choose a valid ship action.",
+      "equipADroneBayFirst": "Equip a Drone Bay first.",
+      "droneTierCannotExceedTheDroneBay": "Drone tier cannot exceed the Drone Bay tier.",
+      "chooseAnEmptyDroneBaySlot": "Choose an empty Drone Bay slot.",
+      "recallThisDroneFirst": "Recall this drone first.",
+      "freeStationStorageBeforeStoringThisDrone": "Free station storage before storing this drone.",
+      "useAShipyardToCancelAShip": "Use a shipyard to cancel a ship project.",
+      "chooseYourShipProject": "Choose your ship project.",
+      "chooseYourShipProjectAtThisShipyard": "Choose your ship project at this shipyard.",
+      "useAStationOrOutpostWithA": "Use a station or outpost with a shipyard to build ships.",
+      "finishYourActiveShipProjectAtThis": "Finish your active ship project at this shipyard first.",
+      "chooseAStoredShip": "Choose a stored ship.",
+      "chooseYourStoredShipAtThisStation": "Choose your stored ship at this station.",
+      "waitForShipConstructionToFinish": "Wait for ship construction to finish.",
+      "chooseWayfarer": "Choose one of your Wayfarers or Darts."
+    },
+    "store": {
+      "chooseAValidAsteroid": "Choose a valid asteroid.",
+      "shipHasNoMiningLaserEquipped": "Ship has no mining laser equipped.",
+      "shipLaserCannotMineThisMaterial": "Ship laser cannot mine this material.",
+      "onlyTheClaimOwnerAndInvitedPlayers": "Only the claim owner and invited players can start mining this asteroid.",
+      "chooseADepositWithMaterialRemaining": "Choose a deposit with material remaining.",
+      "chooseAnotherUsernameThisNameIsAlready": "Choose another username. This name is already taken.",
+      "chooseAnExistingPlayer": "Choose an existing player.",
+      "onlyOneRenameIsAllowedEvery7": "Only one rename is allowed every 7 days.",
+      "visitTheStationAt00To": "Visit the station at (0,0) to use its machines.",
+      "enterValidWholeNumberCoordinates": "Enter valid whole-number coordinates.",
+      "alreadyHere": "Already here.",
+      "equipAnEngineBeforeTraveling": "Equip an engine before traveling.",
+      "destinationTooFar": "Destination too far.",
+      "shipIsNotTraveling": "Ship is not traveling.",
+      "visitAFullStationToDeliverContracts": "Visit a full station to deliver contracts.",
+      "chooseAnExistingGuest": "Choose an existing guest."
+    },
+    "storePackedShips": {
+      "chooseParkedWayfarer": "Choose one of your parked Wayfarers or Darts.",
+      "chooseUnpackagedWayfarer": "Choose an unpackaged Wayfarer or Dart parked at this station.",
+      "emptyBeforePackaging": "Empty this ship's cargo and remove its interchangeable laser before packaging it.",
+      "freeStorageBeforePackaging": "Free station storage before packaging this ship.",
+      "unloadPackagedWayfarer": "Unload the packaged ship into this station's storage first."
+    },
+    "gameplayQueue": {
+      "temporarilyBusy": "Gameplay is temporarily busy"
+    },
+    "stationProduction": {
+      "stationMissing": "Station no longer exists"
+    },
+    "storeProgress": {
+      "playerMissing": "Player no longer exists"
+    }
+  }
+}

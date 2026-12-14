@@ -1,0 +1,179 @@
+{
+  "q5": [
+    {
+      "id": "customization",
+      "title": "Customize your profile",
+      "html": "<h1>Customize your profile</h1>\n<p>Open your profile and select <strong>Edit profile</strong> on your banner. In <strong>Banner</strong> or <strong>Borders</strong>, each locked option shows what you need to do to unlock it or how many credits it costs. Select an available option to preview it, then choose <strong>Save</strong>.</p>\n<h2>Skill titles</h2>\n<p>Reach level 20, 40, 60 or 80 in any skill to earn its Apprentice, Licensed, Veteran or Master title. Each unlock appears in your notifications.</p>\n<p>Open <strong>Edit profile → Title</strong> and select an earned title under <strong>Skill Titles</strong>. Save to display it on your banner.</p>\n<h2>Ship appearance</h2>\n<p>Open <strong>Edit profile → Ship</strong> to choose a map icon for each ship class. Pick one color for all your ships and a separate color for your shuttles and delivery drones. Select <strong>Save</strong> to show your choices on the map.</p>"
+    },
+    {
+      "id": "unlock-laser",
+      "title": "Unlock the next laser",
+      "html": "<h1>Unlock the next laser</h1>\n<ol><li>In <strong>Fabricating</strong>, choose the laser you want and check which parts it needs. In <strong>Printing</strong>, open each part’s recipe to see which refined materials to gather.</li><li>A contract may offer a material you need as a reward. Unfinished offers rotate on schedule while you’re away. Delivered slots refill at the next half-hour. Check the <strong>Market</strong> too. You may find refined material ready to use, or ore you can refine yourself.</li><li>Put the refined materials in station storage, print and collect the parts, then fabricate the laser. Collect it and fit it to your ship.</li></ol>"
+    },
+    {
+      "id": "build-ship",
+      "title": "Build your next ship",
+      "html": "<h1>Build your next ship</h1>\n<ol><li>Dock at a station with a <strong>Shipyard</strong>. Under <strong>Ships</strong>, choose a hull and open <strong>Build details</strong> to see what it needs.</li><li>Select <strong>Build</strong>, choose a specialization and confirm. Generalized ships need the base blueprint for that model and tier. Specialized ships need the matching specialized blueprint.</li><li>Check the Blueprints tab in your home station’s inventory or the station Market for the matching blueprint. At your home shipyard, you can deliver the blueprint directly from the hold. Deliver the listed materials to your project. Assembly starts automatically after the last delivery. When it finishes, open the station’s <strong>Ships</strong> page to switch to your new ship.</li></ol>"
+    },
+    {
+      "id": "fit-ship",
+      "title": "Fit out a newly built ship",
+      "html": "<h1>Fit out a newly built ship</h1>\n<ol><li>When assembly finishes, open <strong>Ships</strong> at the station and switch to your new hull. Its engine mount starts empty. Specialized Delvers and Narwhals already have a permanent mining laser.</li><li>While docked, select an engine in your inventory, then select the ship’s <strong>Engine</strong> slot. You can also drag it onto the slot. If the hull has an empty laser mount, fit a laser for the ore you want to mine the same way.</li><li>Operating T2, T3 and T4 mining lasers requires Mining level 10, 20 and 30 respectively. You can fit a laser before reaching its required level. Match the equipment tier to the hull for full speed. A lower-tier engine slows travel and a lower-tier laser slows mining. Hover or focus the warning on the fitted slot to see the penalty. Equipment above the hull’s tier cannot be fitted.</li></ol>"
+    },
+    {
+      "id": "scrap-ship",
+      "title": "Scrap a ship",
+      "html": "<h1>Scrap a ship</h1>\n<ol><li>Dock at a Shipyard. Empty the ship&#39;s cargo, fuel, removable equipment and carried craft, then switch to another ship. Unpack a packaged ship before scrapping it.</li><li>Open <strong>Shipyard → Scrapping</strong> and choose the docked ship. Review its material returns, duration and blueprint chance, then choose <strong>Scrap</strong>. Confirm <strong>Scrap ship</strong> to permanently consume the hull and start the job. Scrapping cannot be cancelled.</li><li>Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship&#39;s matching blueprint when scrapping finishes. Scrapping takes half the blueprint&#39;s copying time, with Shipwright bonuses.</li><li>Open <strong>Project</strong> to follow progress and collect the recovered items. Storage space does not block starting the job. Collect what fits; anything left stays available here until you collect it.</li></ol>"
+    },
+    {
+      "id": "blueprint",
+      "title": "Make a blueprint",
+      "html": "<h1>Make a blueprint</h1>\n<p>Some blueprints are sold by NPCs and are always available through the <strong>Market</strong> at Shipyards that build those models. Other blueprints may be available from other players on the Market. You can also make your own at a Shipyard using one of these three methods.</p>\n<h2>Copy a ship, shuttle or deployable</h2>\n<ol><li>Park the ship or shuttle you want to copy at a Shipyard that builds its model, or have the finished deployable ready there. If you’re flying the source ship, switch to another ship first.</li><li>Open <strong>Shipyard → Blueprints</strong> and choose <strong>Create blueprint from ship, shuttle or deployable</strong>. Select the model and its <strong>Source in hangar</strong>, then choose <strong>Create blueprint</strong> to pay the fee. Deliver five matching-tier Ship Design Packages for a piloted ship, or two matching-tier Shuttle Design Packages for a Porter, Boomerang or Tender, to start the timer. Fuelless copies also need their listed cartridges. Deployable copies start immediately without design packages.</li><li>The source stays unavailable during copying. When the timer ends, choose <strong>Redeem copy</strong> to release it and place the blueprint in station storage.</li></ol>\n<h2>Specialize a blueprint</h2>\n<ol><li>Open <strong>Shipyard → Blueprints</strong> and choose <strong>Specialize blueprint</strong>. Select the model and the <strong>Blueprint specialization</strong> you want.</li><li>Check the required blueprint and materials, then choose <strong>Start specialization</strong> to pay the fee. Deliver the listed items to the project. Specialization consumes the input blueprint and materials.</li><li>When the timer ends, choose <strong>Redeem blueprint</strong> to place the specialized blueprint in station storage.</li></ol>\n<h2>Make a next-tier blueprint</h2>\n<ol><li>Park a ship of the preceding tier at a Shipyard that builds the target model. If you’re flying it, switch to another ship first.</li><li>Open <strong>Shipyard → Blueprints</strong> and choose <strong>Create next-tier blueprint from ship</strong>. Select the model upgrade and its <strong>Source in hangar</strong>.</li><li>Choose <strong>Create next-tier blueprint</strong> to pay the fee, then deliver 25 target-tier Ship Design Packages, or Shuttle Design Packages for a Porter or Boomerang, to start copying. Print these packages from refined materials. The source ship stays unavailable until redemption.</li><li>When the timer ends, choose <strong>Redeem copy</strong> to release the original ship and place the next-tier blueprint in station storage.</li></ol>"
+    },
+    {
+      "id": "mine",
+      "title": "Mine ore",
+      "html": "<h1>Mine ore</h1>\n<ol><li>At a station, equip a laser that can mine the ore you need. Leave room for the ore in your cargo hold.</li><li>Check <strong>Asteroid Details</strong> on the map to find a deposit of that ore. Travel to the asteroid, then choose <strong>Mine</strong> beside the deposit.</li><li>Ore goes into your cargo as you mine. Choose <strong>Stop</strong> when you have enough, then return to a station and unload the ore for refining.</li></ol>"
+    },
+    {
+      "id": "print",
+      "title": "Print components",
+      "html": "<h1>Print components</h1>\n<ol><li>Dock at a station with <strong>Printing</strong>. Choose the component you need under <strong>Common components</strong> or <strong>Laser heads</strong>.</li><li>Set the number of copies. Compare <strong>Cost</strong> and <strong>Stored</strong>, then put any missing refined materials into your private storage at this station.</li><li>Choose <strong>Queue Print</strong> to reserve the materials and pay the fee. When the batch finishes, collect the components into station storage.</li></ol>"
+    },
+    {
+      "id": "refine",
+      "title": "Refine ore",
+      "html": "<h1>Refine ore</h1>\n<ol><li>Dock at a station with <strong>Refining</strong> and move the ore into your private storage there. Check the station’s recipes to see which materials its refinery can process.</li><li>Open the recipe and enter the input volume. Review the stored ingredients, expected output and fee. For raw ore, the amount recovered depends on its quality.</li><li>Queue the job. When processing finishes, collect the refined material into station storage. If only part fits, make room and collect the remainder.</li></ol>"
+    },
+    {
+      "id": "asteroid-discoveries",
+      "title": "Buy and share asteroid discoveries",
+      "html": "<h1>Buy and share asteroid discoveries</h1>\n<p>Open <strong>Asteroid Discoveries</strong> at a station or outpost. Choose a material or alloy from the dropdown to see how many local asteroids are available to you. Your ship, drones and radars automatically share their finds with every station or outpost within 9 tiles. Where the circles overlap, either location can sell the discovery.</p>\n<h2>Buy coordinates</h2>\n<p>Dock to buy. <strong>5 highest quality</strong> costs 500 credits and ranks asteroids by the quality of the selected material. <strong>All discoveries</strong> is dynamically priced based on the number of discoveries. Each purchase earns 1 standing with the selling station’s faction.</p>\n<p>Each purchase reveals distinct asteroids. Select a purchased coordinate to locate it on the map. Asteroids you have independently found or already bought drop out of your available count at every station.</p>\n<h2>Earn from discoveries</h2>\n<p>The selling station’s faction, Directorate or Veyra, keeps 10% of the price. Each asteroid in the purchase earns an equal share of the other 90%. Pilots who independently found that asteroid with their ship, drones or radar split its share equally. Station radar finds earn rewards for the radar owner. Radar subscribers receive purchased data and do not earn a share from it. Once you buy an asteroid’s location, discovering it later cannot earn you rewards for that asteroid.</p>"
+    },
+    {
+      "id": "market",
+      "title": "Use the market",
+      "html": "<h1>Use the market</h1>\n<ol><li>Open a station’s <strong>Market</strong>. Under <strong>Trade</strong>, choose a product to see its buy and sell orders. Check the price per unit and any quality conditions.</li><li>Choose <strong>Buy</strong> or <strong>Sell</strong>, enter the quantity and set your price limit. A buy reserves credits at your maximum price. A sell reserves goods from your private storage at that station.</li><li>Submit the order. Compatible orders fill at the existing order’s price. Any unfilled quantity stays under <strong>My Orders</strong>, where you can edit or cancel it.</li><li>Each fill of a refined material buy order counts toward its contract unlock. Purchases, contract rewards and collected refining output add up toward the same 100 m³ per material.</li><li>Collect purchases from <strong>Ready to collect</strong> at the trading station. Sale proceeds go directly to your balance.</li></ol>"
+    },
+    {
+      "id": "veyran",
+      "title": "Use a Veyran laser",
+      "html": "<h1>Use a Veyran laser</h1>\n<ol><li>Fabricate the alloy laser at a Veyra station and fit it to a ship that supports its tier. Each laser needs two deposits on the same asteroid.</li><li>Travel there and select the alloy in <strong>Asteroid Details</strong> to mine it. The laser’s description lists the fixed ratio consumed from the two deposits. Alloy quality is lower when either deposit’s yield differs from its expected percentage. Mining stops when either deposit runs out or cargo fills.</li><li>For Steel, the laser mines five parts Iron to one part Carbon. The ideal deposit yields are about 83.33% Iron and 16.67% Carbon. Deposits with 80% Iron and 25% Carbon yield Steel ore at 88.33% quality.</li></ol>"
+    },
+    {
+      "id": "faction-standing",
+      "title": "Earn standing with a faction",
+      "html": "<h1>Earn standing with a faction</h1>\n<ol><li>Check the station’s faction in its information panel. For <strong>Veyra</strong> standing, look for a project at a Veyra station or construction commissioned by Veyra. Other station projects award <strong>Directorate</strong> standing.</li><li>Open the project and check its contribution rewards. Deliver a requested item that awards standing. Each contribution earns standing with one faction.</li><li>Open <strong>Standing</strong> in the main menu and select the faction you helped. Choose <strong>Last 24h</strong>, <strong>Last 30 days</strong> or <strong>Lifetime</strong> to see your standing in that period.</li></ol>"
+    }
+  ],
+  "un": [
+    {
+      "id": "customization",
+      "title": "Customize your profile",
+      "body": "\nOpen your profile and select **Edit profile** on your banner. In **Banner** or **Borders**, each locked option shows what you need to do to unlock it or how many credits it costs. Select an available option to preview it, then choose **Save**.\n\n## Skill titles\n\nReach level 20, 40, 60 or 80 in any skill to earn its Apprentice, Licensed, Veteran or Master title. Each unlock appears in your notifications.\n\nOpen **Edit profile → Title** and select an earned title under **Skill Titles**. Save to display it on your banner.\n\n## Ship appearance\n\nOpen **Edit profile → Ship** to choose a map icon for each ship class. Pick one color for all your ships and a separate color for your shuttles and delivery drones. Select **Save** to show your choices on the map.\n"
+    },
+    {
+      "id": "unlock-laser",
+      "title": "Unlock the next laser",
+      "body": [
+        "In **Fabricating**, choose the laser you want and check which parts it needs. In **Printing**, open each part’s recipe to see which refined materials to gather.",
+        "A contract may offer a material you need as a reward. Unfinished offers rotate on schedule while you’re away. Delivered slots refill at the next half-hour. Check the **Market** too. You may find refined material ready to use, or ore you can refine yourself.",
+        "Put the refined materials in station storage, print and collect the parts, then fabricate the laser. Collect it and fit it to your ship."
+      ]
+    },
+    {
+      "id": "build-ship",
+      "title": "Build your next ship",
+      "body": [
+        "Dock at a station with a **Shipyard**. Under **Ships**, choose a hull and open **Build details** to see what it needs.",
+        "Select **Build**, choose a specialization and confirm. Generalized ships need the base blueprint for that model and tier. Specialized ships need the matching specialized blueprint.",
+        "Check the Blueprints tab in your home station’s inventory or the station Market for the matching blueprint. At your home shipyard, you can deliver the blueprint directly from the hold. Deliver the listed materials to your project. Assembly starts automatically after the last delivery. When it finishes, open the station’s **Ships** page to switch to your new ship."
+      ]
+    },
+    {
+      "id": "fit-ship",
+      "title": "Fit out a newly built ship",
+      "body": [
+        "When assembly finishes, open **Ships** at the station and switch to your new hull. Its engine mount starts empty. Specialized Delvers and Narwhals already have a permanent mining laser.",
+        "While docked, select an engine in your inventory, then select the ship’s **Engine** slot. You can also drag it onto the slot. If the hull has an empty laser mount, fit a laser for the ore you want to mine the same way.",
+        "Operating T2, T3 and T4 mining lasers requires Mining level 10, 20 and 30 respectively. You can fit a laser before reaching its required level. Match the equipment tier to the hull for full speed. A lower-tier engine slows travel and a lower-tier laser slows mining. Hover or focus the warning on the fitted slot to see the penalty. Equipment above the hull’s tier cannot be fitted."
+      ]
+    },
+    {
+      "id": "scrap-ship",
+      "title": "Scrap a ship",
+      "body": [
+        "Dock at a Shipyard. Empty the ship's cargo, fuel, removable equipment and carried craft, then switch to another ship. Unpack a packaged ship before scrapping it.",
+        "Open **Shipyard → Scrapping** and choose the docked ship. Review its material returns, duration and blueprint chance, then choose **Scrap**. Confirm **Scrap ship** to permanently consume the hull and start the job. Scrapping cannot be cancelled.",
+        "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping takes half the blueprint's copying time, with Shipwright bonuses.",
+        "Open **Project** to follow progress and collect the recovered items. Storage space does not block starting the job. Collect what fits; anything left stays available here until you collect it."
+      ]
+    },
+    {
+      "id": "blueprint",
+      "title": "Make a blueprint",
+      "body": "\nSome blueprints are sold by NPCs and are always available through the **Market** at Shipyards that build those models. Other blueprints may be available from other players on the Market. You can also make your own at a Shipyard using one of these three methods.\n\n## Copy a ship, shuttle or deployable\n\n1. Park the ship or shuttle you want to copy at a Shipyard that builds its model, or have the finished deployable ready there. If you’re flying the source ship, switch to another ship first.\n2. Open **Shipyard → Blueprints** and choose **Create blueprint from ship, shuttle or deployable**. Select the model and its **Source in hangar**, then choose **Create blueprint** to pay the fee. Deliver five matching-tier Ship Design Packages for a piloted ship, or two matching-tier Shuttle Design Packages for a Porter, Boomerang or Tender, to start the timer. Fuelless copies also need their listed cartridges. Deployable copies start immediately without design packages.\n3. The source stays unavailable during copying. When the timer ends, choose **Redeem copy** to release it and place the blueprint in station storage.\n\n## Specialize a blueprint\n\n1. Open **Shipyard → Blueprints** and choose **Specialize blueprint**. Select the model and the **Blueprint specialization** you want.\n2. Check the required blueprint and materials, then choose **Start specialization** to pay the fee. Deliver the listed items to the project. Specialization consumes the input blueprint and materials.\n3. When the timer ends, choose **Redeem blueprint** to place the specialized blueprint in station storage.\n\n## Make a next-tier blueprint\n\n1. Park a ship of the preceding tier at a Shipyard that builds the target model. If you’re flying it, switch to another ship first.\n2. Open **Shipyard → Blueprints** and choose **Create next-tier blueprint from ship**. Select the model upgrade and its **Source in hangar**.\n3. Choose **Create next-tier blueprint** to pay the fee, then deliver 25 target-tier Ship Design Packages, or Shuttle Design Packages for a Porter or Boomerang, to start copying. Print these packages from refined materials. The source ship stays unavailable until redemption.\n4. When the timer ends, choose **Redeem copy** to release the original ship and place the next-tier blueprint in station storage.\n"
+    },
+    {
+      "id": "mine",
+      "title": "Mine ore",
+      "body": [
+        "At a station, equip a laser that can mine the ore you need. Leave room for the ore in your cargo hold.",
+        "Check **Asteroid Details** on the map to find a deposit of that ore. Travel to the asteroid, then choose **Mine** beside the deposit.",
+        "Ore goes into your cargo as you mine. Choose **Stop** when you have enough, then return to a station and unload the ore for refining."
+      ]
+    },
+    {
+      "id": "print",
+      "title": "Print components",
+      "body": [
+        "Dock at a station with **Printing**. Choose the component you need under **Common components** or **Laser heads**.",
+        "Set the number of copies. Compare **Cost** and **Stored**, then put any missing refined materials into your private storage at this station.",
+        "Choose **Queue Print** to reserve the materials and pay the fee. When the batch finishes, collect the components into station storage."
+      ]
+    },
+    {
+      "id": "refine",
+      "title": "Refine ore",
+      "body": [
+        "Dock at a station with **Refining** and move the ore into your private storage there. Check the station’s recipes to see which materials its refinery can process.",
+        "Open the recipe and enter the input volume. Review the stored ingredients, expected output and fee. For raw ore, the amount recovered depends on its quality.",
+        "Queue the job. When processing finishes, collect the refined material into station storage. If only part fits, make room and collect the remainder."
+      ]
+    },
+    {
+      "id": "asteroid-discoveries",
+      "title": "Buy and share asteroid discoveries",
+      "body": "\nOpen **Asteroid Discoveries** at a station or outpost. Choose a material or alloy from the dropdown to see how many local asteroids are available to you. Your ship, drones and radars automatically share their finds with every station or outpost within 9 tiles. Where the circles overlap, either location can sell the discovery.\n\n## Buy coordinates\n\nDock to buy. **5 highest quality** costs 500 credits and ranks asteroids by the quality of the selected material. **All discoveries** is dynamically priced based on the number of discoveries. Each purchase earns 1 standing with the selling station’s faction.\n\nEach purchase reveals distinct asteroids. Select a purchased coordinate to locate it on the map. Asteroids you have independently found or already bought drop out of your available count at every station.\n\n## Earn from discoveries\n\nThe selling station’s faction, Directorate or Veyra, keeps 10% of the price. Each asteroid in the purchase earns an equal share of the other 90%. Pilots who independently found that asteroid with their ship, drones or radar split its share equally. Station radar finds earn rewards for the radar owner. Radar subscribers receive purchased data and do not earn a share from it. Once you buy an asteroid’s location, discovering it later cannot earn you rewards for that asteroid.\n"
+    },
+    {
+      "id": "market",
+      "title": "Use the market",
+      "body": [
+        "Open a station’s **Market**. Under **Trade**, choose a product to see its buy and sell orders. Check the price per unit and any quality conditions.",
+        "Choose **Buy** or **Sell**, enter the quantity and set your price limit. A buy reserves credits at your maximum price. A sell reserves goods from your private storage at that station.",
+        "Submit the order. Compatible orders fill at the existing order’s price. Any unfilled quantity stays under **My Orders**, where you can edit or cancel it.",
+        "Each fill of a refined material buy order counts toward its contract unlock. Purchases, contract rewards and collected refining output add up toward the same 100 m³ per material.",
+        "Collect purchases from **Ready to collect** at the trading station. Sale proceeds go directly to your balance."
+      ]
+    },
+    {
+      "id": "veyran",
+      "title": "Use a Veyran laser",
+      "body": [
+        "Fabricate the alloy laser at a Veyra station and fit it to a ship that supports its tier. Each laser needs two deposits on the same asteroid.",
+        "Travel there and select the alloy in **Asteroid Details** to mine it. The laser’s description lists the fixed ratio consumed from the two deposits. Alloy quality is lower when either deposit’s yield differs from its expected percentage. Mining stops when either deposit runs out or cargo fills.",
+        "For Steel, the laser mines five parts Iron to one part Carbon. The ideal deposit yields are about 83.33% Iron and 16.67% Carbon. Deposits with 80% Iron and 25% Carbon yield Steel ore at 88.33% quality."
+      ]
+    },
+    {
+      "id": "faction-standing",
+      "title": "Earn standing with a faction",
+      "body": [
+        "Check the station’s faction in its information panel. For **Veyra** standing, look for a project at a Veyra station or construction commissioned by Veyra. Other station projects award **Directorate** standing.",
+        "Open the project and check its contribution rewards. Deliver a requested item that awards standing. Each contribution earns standing with one faction.",
+        "Open **Standing** in the main menu and select the faction you helped. Choose **Last 24h**, **Last 30 days** or **Lifetime** to see your standing in that period."
+      ]
+    }
+  ]
+}

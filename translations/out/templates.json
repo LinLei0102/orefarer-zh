@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "client.fabricationDescription.bee",
+    "re": "T4 mining drone for Swarmkeeper I\\. Mines (.+?) at (.+?) m³/s and returns to the carrier to unload\\. Base cargo (.+?) m³ · Base travel time (.+?) seconds per distance\\. Flight uses (.+?)% of one full Nuclear Fuel Cartridge per distance per Bee, drawn from the carrier['’]s Fuel slots\\. Mining uses no fuel\\.",
+    "to": "为蜂群统领 I 配备的 T4 采矿无人机。可以 $2 m³/s 的速度开采 $1，并返回母舰卸载。基础货舱 $3 m³ · 基础航行时间：每单位距离 $4 秒。每架采矿蜂每飞行一单位距离，消耗一个满核燃料罐的 $5%，由母舰的燃料槽供给。采矿不消耗燃料。"
+  },
+  {
+    "id": "boomerang.summary",
+    "re": "A reusable courier shuttle that delivers up to (.+?) m³ of refined materials to a project, then returns to its launch station\\. Remotely operated, not flyable\\. Holds 5 Nuclear Fuel Cartridges and uses 1% cartridge charge per distance\\. Travel time: (.+?)s per distance\\.",
+    "to": "可重复使用的货运穿梭机，可将最多 $1 m³ 的精炼材料运送至项目，然后返回发射它的空间站。远程操控，不可驾驶。可装载 5 个核燃料罐，每单位距离消耗 1% 的燃料罐充能。航行时间：每单位距离 $2 秒。"
+  },
+  {
+    "id": "client.fabricationDescription.tHaulingDroneAutomaticallyDeliversFullLoads",
+    "re": "T(.+?) hauling drone · Automatically delivers full loads of raw ore or Ice from your ship to a station and returns\\. Cargo (.+?) m³ · (.+?) seconds per distance · Fuel tank (.+?) m³ · Uses (.+?) m³ Fuel per distance\\. Requires a T(.+?) or higher drone bay and ship\\.",
+    "to": "T$1 运输无人机 · 自动将满载的原矿或冰从你的飞船运送至空间站，然后返回。货舱 $2 m³ · 每单位距离 $3 秒 · 燃料罐 $4 m³ · 每单位距离消耗 $5 m³ 燃料。需要 T$6 或更高等级的无人机舱与飞船。"
+  },
+  {
+    "id": "client.communalProjects.surveyDescription",
+    "re": "The Directorate has selected a new section of space for inspection\\. Deliver the survey supplies here\\. On completion, every contributor receives survey results within ten distance\\. Your curiosity has been approved in advance\\.",
+    "to": "管理局已选定一片新的太空区域进行勘测。请将勘测补给物资运送至此。完成后，每位贡献者都会收到 10 距离范围内的勘测结果。你的好奇心已提前获批。"
+  },
+  {
+    "id": "client.communalProjects.surveyDescription",
+    "re": "Veyra has selected a new section of space for inspection\\. Deliver the survey supplies here\\. On completion, every contributor receives survey results within ten distance\\. Your curiosity has been approved in advance\\.",
+    "to": "维拉已选定一片新的太空区域进行勘测。请将勘测补给物资运送至此。完成后，每位贡献者都会收到 10 距离范围内的勘测结果。你的好奇心已提前获批。"
+  },
+  {
+    "id": "porter.summary",
+    "re": "A reusable shuttle that carries up to (.+?) m³ of cargo between stations\\. Remotely operated, not flyable\\. Holds 5 Liquid Hydrogen Cartridges and uses 1% cartridge charge per distance\\. Travel time: (.+?)s per distance\\.",
+    "to": "可重复使用的穿梭机，可在空间站之间运送最多 $1 m³ 货物。远程操控，不可驾驶。可装载 5 个液氢燃料罐，每单位距离消耗 1% 的燃料罐充能。航行时间：每单位距离 $2 秒。"
+  },
+  {
+    "id": "shared.ships.auxiliaryFuelTankDescription",
+    "re": "Adds 100% extra fuel cartridge capacity \\(all types\\) and adds 10% travel time per tank\\. Heavy Hauler does not reduce this penalty\\. Requires a matching T(.+?) ship with Fuel and Utility Slots\\. Designed by Droppy",
+    "to": "额外增加 100% 的燃料罐容量（所有类型），且每个燃料罐会使航行时间增加 10%。“重型运输”天赋不会降低这一惩罚。需要一艘配备燃料槽与功能槽的匹配 T$1 飞船。由 Droppy 设计。"
+  },
+  {
+    "id": "client.fabricationDescription.whileFueledReservesNewAsteroidMiningFor",
+    "re": "While fueled, reserves new asteroid mining for you and invited players and pauses asteroid expiry\\. Fuel tank (.+?) m³ · Uses (.+?) m³ Fuel/hour\\. One deployed Anchor per player; can be recovered and reused\\.",
+    "to": "加注燃料后，可为你和受邀玩家预留新小行星的开采权，并暂停小行星过期。燃料罐 $1 m³ · 每小时消耗 $2 m³ 燃料。每名玩家只能部署一个锚点；可回收并重复使用。"
+  },
+  {
+    "id": "client.fabricationDescription.surveysTilesWithinATileRadiusWhile",
+    "re": "Surveys tiles within a radius of (.+?) distance while fueled\\. Holds (.+?) Nuclear Fuel Cartridges · Each powers it for (.+?) hours\\. One deployed Radar per player; cannot be recovered\\.",
+    "to": "加注燃料后，可勘测半径 $1 距离范围内的地块。可容纳 $2 个核燃料罐 · 每个可为其供电 $3 小时。每名玩家只能部署一台雷达；部署后不可回收。"
+  },
+  {
+    "id": "client.fabricationDescription.tCargoExpansion",
+    "re": "T(.+?) Cargo Expansion · Fits one Utility Slot on a matching-tier ship\\. Each fitted expansion adds 100% of base cargo slot depth and 50% of base travel time\\.",
+    "to": "T$1 货舱扩容 · 可安装于同等级飞船的一个功能槽。每个已安装的扩容会使基础货舱槽容量增加 100%，并使基础航行时间增加 50%。"
+  },
+  {
+    "id": "shared.notificationCopy.surveyResultsWithinTenUnitsHaveBeen",
+    "re": "Survey results within ten distance have been issued to every contributor\\. The Directorate approves of your curiosity now that it has been authorized\\.",
+    "to": "十格距离内的勘测结果已分发给每一位贡献者。鉴于你的好奇心现已获批，管理局对此表示认可。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.9",
+    "re": "Directorate project complete: (.+?)\\. Thank you for your contributions\\. We['’]d offer everyone a medal, but that would require another materials requisition\\.",
+    "to": "管理局项目已完成：$1。感谢大家的贡献。我们本想给每人发一枚奖章，但那还得再走一次物资申请流程。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.12",
+    "re": "The Directorate has approved (.+?)\\. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so\\.['’]",
+    "to": "管理局已批准 $1。简报详尽周全，物资清单也已备妥，最后的指示简短得令人耳目一新：‘就这么办。’"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.9",
+    "re": "Veyra project complete: (.+?)\\. Thank you for your contributions\\. We['’]d offer everyone a medal, but that would require another materials requisition\\.",
+    "to": "维拉项目已完成：$1。感谢大家的贡献。我们本想给每人发一枚奖章，但那还得再走一次物资申请流程。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.5",
+    "re": "Mission accomplished for the Directorate: (.+?) is complete\\. All cargo accounted for, all paperwork mostly accounted for\\. Thank you for your help\\.",
+    "to": "管理局的任务已达成：$1 已完成。所有货物均已核对清楚，文书手续也基本理清。感谢你的帮助。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.11",
+    "re": "The Directorate confirms completion of (.+?)\\. Thank you to all contributors, including anyone who took the scenic route through an asteroid field\\.",
+    "to": "管理局确认 $1 已完成。感谢所有贡献者，包括那些绕道穿过小行星带、欣赏了沿途风景的人。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.4",
+    "re": "The Directorate confirms that (.+?) is complete\\. Thanks to everyone who made a delivery\\. You may now resume your regularly scheduled adventures\\.",
+    "to": "管理局确认 $1 已完成。感谢每一位参与交付的人。你现在可以回到原定安排的冒险中去了。"
+  },
+  {
+    "id": "shared.notificationCopy.surveyResultsWithinTenUnitsHaveBeen",
+    "re": "Survey results within ten distance have been issued to every contributor\\. Veyra approves of your curiosity now that it has been authorized\\.",
+    "to": "十格距离内的勘测结果已分发给每一位贡献者。鉴于你的好奇心现已获批，维拉对此表示认可。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.12",
+    "re": "Veyra has approved (.+?)\\. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so\\.['’]",
+    "to": "维拉已批准 $1。简报详尽周全，物资清单也已备妥，最后的指示简短得令人耳目一新：‘就这么办。’"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.6",
+    "re": "The Directorate has finished work on (.+?)\\. It took several pilots and a lot of cargo space\\. Fortunately, nobody had to reverse the polarity\\.",
+    "to": "管理局已完成 $1 的工作。这动用了好几名飞行员和大量货舱空间。幸运的是，没人需要去反转极性。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.10",
+    "re": "Thanks to your deliveries, (.+?) is complete\\. The Directorate has updated its records from ‘a bold plan['’] to ‘a thing that actually exists\\.['’]",
+    "to": "感谢你们的交付，$1 已完成。管理局已将其记录从“大胆的计划”更新为“确实存在的东西”。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.5",
+    "re": "Mission accomplished for Veyra: (.+?) is complete\\. All cargo accounted for, all paperwork mostly accounted for\\. Thank you for your help\\.",
+    "to": "维拉的任务已达成：$1 已完成。所有货物均已核对清楚，文书手续也基本理清。感谢你的帮助。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.7",
+    "re": "The Directorate reports the final delivery for (.+?) has arrived\\. Thank you for helping out\\. The odds turned out to be quite reasonable\\.",
+    "to": "管理局报告称，$1 的最后一批交付物资已抵达。感谢你的帮助。事实证明，成功概率相当合理。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.11",
+    "re": "Veyra confirms completion of (.+?)\\. Thank you to all contributors, including anyone who took the scenic route through an asteroid field\\.",
+    "to": "维拉确认 $1 已完成。感谢所有贡献者，包括那些绕道穿过小行星带、欣赏了沿途风景的人。"
+  },
+  {
+    "id": "client.stationJobs.jobLimitCount",
+    "re": "(.+?) / (.+?) jobs at this station\\. The limit combines your queued, processing and completed jobs across refining, printing and fabrication\\.",
+    "to": "本空间站有 $1 / $2 个作业。该上限会合并计算你在精炼、打印和制造中排队中、处理中及已完成的作业。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.4",
+    "re": "Veyra confirms that (.+?) is complete\\. Thanks to everyone who made a delivery\\. You may now resume your regularly scheduled adventures\\.",
+    "to": "维拉确认 $1 已完成。感谢每一位参与交付的人。你现在可以回到原定安排的冒险中去了。"
+  },
+  {
+    "id": "shared.ships.droneOperatorLimit",
+    "re": "Drone Operator allows (.+?) active hauling drones\\. Recall a drone and wait for it to dock, or gain 10 skill levels for another slot\\.",
+    "to": "无人机操作员允许启用 $1 架运输无人机。召回一架无人机并等待它停靠，或提升 10 个技能等级以解锁另一个槽位。"
+  },
+  {
+    "id": "shared.notificationCopy.projectClosures.1",
+    "re": "By order of the Directorate, (.+?) will not be pursued\\. Your resources have served the valuable purpose of informing this decision\\.",
+    "to": "奉管理局之命，$1 将不再推进。你所投入的资源发挥了宝贵作用，为这一决定提供了依据。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.6",
+    "re": "Veyra has finished work on (.+?)\\. It took several pilots and a lot of cargo space\\. Fortunately, nobody had to reverse the polarity\\.",
+    "to": "维拉已完成 $1 的工作。这动用了好几名飞行员和大量货舱空间。幸运的是，没人需要去反转极性。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.10",
+    "re": "Thanks to your deliveries, (.+?) is complete\\. Veyra has updated its records from ‘a bold plan['’] to ‘a thing that actually exists\\.['’]",
+    "to": "感谢你们的交付，$1 已完成。维拉已将其记录从“大胆的计划”更新为“确实存在的东西”。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.8",
+    "re": "The Directorate has opened (.+?)\\. Contributions are welcome\\. You don['’]t need to be the chosen one; available cargo space will do\\.",
+    "to": "管理局已开放 $1。欢迎贡献。你无需成为天选之人；只要有可用的货舱空间就行。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.7",
+    "re": "Veyra reports the final delivery for (.+?) has arrived\\. Thank you for helping out\\. The odds turned out to be quite reasonable\\.",
+    "to": "维拉报告称，$1 的最后一批交付物资已抵达。感谢你的帮助。事实证明，成功概率相当合理。"
+  },
+  {
+    "id": "shared.notificationCopy.projectClosures.2",
+    "re": "The Directorate has withdrawn approval for (.+?)\\. Please redirect your unquestioning dedication to an approved objective\\.",
+    "to": "管理局已撤销对 $1 的批准。请将你毫无保留的奉献转向已获批准的目标。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.8",
+    "re": "Veyra has opened (.+?)\\. Contributions are welcome\\. You don['’]t need to be the chosen one; available cargo space will do\\.",
+    "to": "维拉已开放 $1。欢迎贡献。你无需成为天选之人；只要有可用的货舱空间就行。"
+  },
+  {
+    "id": "client.stationPages.factionIsReviewingStationReserves",
+    "re": "Directorate is reviewing station reserves\\. Further requisitions will be posted after the next supply assessment\\.",
+    "to": "管理局正在核查空间站储备。更多征用需求将在下一次补给评估后公布。"
+  },
+  {
+    "id": "server.market.openOrderLimitReached",
+    "re": "You['’]ve reached this station['’]s open order limit \\((.+?)\\)\\. Upgrade Marketeer or cancel an open order to post another\\.",
+    "to": "你已达到本空间站的未结订单上限（$1）。升级市场商人，或取消一笔未成交的订单，即可发布新订单。"
+  },
+  {
+    "id": "boomerang.delivered",
+    "re": "Boomerang \\((.+?)\\) delivered (.+?) m³ (.+?) to (.+?) (.+?), earning (.+?) credits and (.+?) standing, and is returning to its departure station\\.",
+    "to": "回旋镖（$1）已将 $2 m³ $3 运送至 $4 $5，获得 $6 信用点和 $7 声望，正在返回出发空间站。"
+  },
+  {
+    "id": "boomerang.deliveredItems",
+    "re": "Boomerang \\((.+?)\\) delivered (.+?) × (.+?) to (.+?) (.+?), earning (.+?) credits and (.+?) standing, and is returning to its departure station\\.",
+    "to": "回旋镖（$1）已将 $2 × $3 运送至 $4 $5，获得 $6 信用点和 $7 声望，正在返回出发空间站。"
+  },
+  {
+    "id": "shared.ships.fuelEngineDescription",
+    "re": "Consumes (.+?)% of a (.+?) per distance: (.+?) s/distance fueled, (.+?) s/distance without fuel\\. Slows down when fuel runs out\\.",
+    "to": "每单位距离消耗 $1% 的 $2 电量：有燃料时 $3 秒/距离，无燃料时 $4 秒/距离。燃料耗尽后速度会降低。"
+  },
+  {
+    "id": "client.stationPages.factionIsReviewingStationReserves",
+    "re": "Veyra is reviewing station reserves\\. Further requisitions will be posted after the next supply assessment\\.",
+    "to": "维拉正在核查空间站储备。更多征用需求将在下一次补给评估后公布。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.5",
+    "re": "The Directorate calls upon your tireless dedication: (.+?)\\. Any reports of tiredness will be filed accordingly\\.",
+    "to": "管理局召唤你不知疲倦的奉献：$1。任何关于疲劳的报告都将照章归档。"
+  },
+  {
+    "id": "boomerang.delivered",
+    "re": "Boomerang delivered (.+?) m³ (.+?) to (.+?) (.+?), earning (.+?) credits and (.+?) standing, and is returning to its departure station\\.",
+    "to": "回旋镖已将 $1 m³ $2 运送至 $3 $4，获得 $5 信用点和 $6 声望，正在返回出发空间站。"
+  },
+  {
+    "id": "client.fabricationDescription.tDroneBayHoldsHaulingDroneRequires",
+    "re": "T(.+?) drone bay · Holds (.+?) hauling drones\\. Requires a T(.+?) or higher ship and accepts drones up to the bay['’]s tier\\.",
+    "to": "T$1 无人机舱 · 可容纳 $2 架运输无人机。需要一艘 T$3 或更高等级的飞船，并接受等级不高于该无人机舱的无人机。"
+  },
+  {
+    "id": "shared.notificationCopy.projectClosures.0",
+    "re": "The Directorate has chosen not to pursue (.+?)\\. Previous enthusiasm has been reclassified as a clerical error\\.",
+    "to": "管理局已决定不再推进 $1。先前的热情已被重新归类为文书错误。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.2",
+    "re": "By order of the Directorate, report with resources: (.+?)\\. This is your opportunity to demonstrate compliance\\.",
+    "to": "奉管理局之命，携以下资源报到：$1。这是你展现顺从的机会。"
+  },
+  {
+    "id": "boomerang.deliveredItems",
+    "re": "Boomerang delivered (.+?) × (.+?) to (.+?) (.+?), earning (.+?) credits and (.+?) standing, and is returning to its departure station\\.",
+    "to": "回旋镖已将 $1 × $2 运送至 $3 $4，获得 $5 信用点和 $6 声望，正在返回出发空间站。"
+  },
+  {
+    "id": "client.fabricationDescription.tDroneBayHoldsHaulingDroneRequires",
+    "re": "T(.+?) drone bay · Holds (.+?) hauling drone\\. Requires a T(.+?) or higher ship and accepts drones up to the bay['’]s tier\\.",
+    "to": "T$1 无人机舱 · 可容纳 $2 架运输无人机。需要一艘 T$3 或更高等级的飞船，并接受等级不高于该无人机舱的无人机。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.6",
+    "re": "A new Directorate project requires your resources: (.+?)\\. Gratitude will be issued in the approved quantity\\.",
+    "to": "管理局的新项目需要你的资源：$1。谢意将按批准的数量发放。"
+  },
+  {
+    "id": "client.stationPages.factionIsReviewingStationReserves",
+    "re": "(.+?) is reviewing station reserves\\. Further requisitions will be posted after the next supply assessment\\.",
+    "to": "$1 正在核查空间站储备。更多征用需求将在下一次补给评估后公布。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.4",
+    "re": "Your next contribution has been selected by the Directorate: (.+?)\\. The burden of choice has been removed\\.",
+    "to": "管理局已为你选定了下一项贡献：$1。选择的负担已经消除。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.10",
+    "re": "A new Directorate project is ready: (.+?)\\. If you['’]ve been looking for a useful side quest, this one pays\\.",
+    "to": "管理局的新项目已就绪：$1。如果你一直在找有用的支线任务，这个任务报酬不错。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.11",
+    "re": "The Directorate requests deliveries for (.+?)\\. No ancient prophecy is involved\\. We checked with Planning\\.",
+    "to": "管理局请求为 $1 交付物资。这其中不涉及任何古老预言。我们已向规划部门核实过。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.0",
+    "re": "The Directorate has ordered you to contribute to a new project: (.+?)\\. Your enthusiasm has been assumed\\.",
+    "to": "管理局已下令让你为一个新项目贡献力量：$1。你的热情已被视为理所当然。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.6",
+    "re": "A new Veyra project requires your resources: (.+?)\\. Gratitude will be issued in the approved quantity\\.",
+    "to": "维拉的新项目需要你的资源：$1。谢意将按批准的数量发放。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.5",
+    "re": "Veyra calls upon your tireless dedication: (.+?)\\. Any reports of tiredness will be filed accordingly\\.",
+    "to": "维拉召唤你不知疲倦的奉献：$1。任何关于疲劳的报告都将照章归档。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.2",
+    "re": "By order of Veyra, report with resources: (.+?)\\. This is your opportunity to demonstrate compliance\\.",
+    "to": "奉维拉之命，携以下资源报到：$1。这是你展现顺从的机会。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.2",
+    "re": "The Directorate declares (.+?) complete\\. Resources have been converted into progress, as instructed\\.",
+    "to": "管理局宣布 $1 已完成。资源已按指示转化为进展。"
+  },
+  {
+    "id": "client.shipOperations.automaticDroneStorage",
+    "re": "Selects the nearest station when mining starts or a drone launches\\. No eligible station found\\.",
+    "to": "采矿开始或无人机发射时，自动选择最近的空间站。未找到符合条件的空间站。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.10",
+    "re": "A new Veyra project is ready: (.+?)\\. If you['’]ve been looking for a useful side quest, this one pays\\.",
+    "to": "维拉的新项目已就绪：$1。如果你一直在找有用的支线任务，这个任务报酬不错。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.3",
+    "re": "Completion certified: (.+?)\\. The Directorate acknowledges this satisfactory execution of its plans\\.",
+    "to": "完成认证：$1。管理局认可其计划得到了令人满意的执行。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.8",
+    "re": "The Directorate is pleased to report that (.+?) is complete\\. No planet-sized weapons were required\\.",
+    "to": "管理局欣然报告称，$1 已完成。无需动用行星级武器。"
+  },
+  {
+    "id": "shared.notificationCopy.commendsLeadingContributors",
+    "re": "The Directorate commends its leading contributors: (.+?)\\. Their service sets the required standard\\.",
+    "to": "管理局表彰其杰出的贡献者们：$1。他们的服务树立了应有的标准。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.1",
+    "re": "The Directorate requires your contribution: (.+?)\\. Personal plans have been deemed less important\\.",
+    "to": "管理局需要你的贡献：$1。个人计划已被认定为不那么重要。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.7",
+    "re": "The Directorate has approved another opportunity to serve: (.+?)\\. Please keep your relief orderly\\.",
+    "to": "管理局已批准又一个效劳的机会：$1。请有序地表达你的如释重负。"
+  },
+  {
+    "id": "shared.notificationCopy.commendsLeadingContributors",
+    "re": "The Directorate commends its leading contributor: (.+?)\\. Their service sets the required standard\\.",
+    "to": "管理局表彰其杰出的贡献者：$1。其服务树立了应有的标准。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.9",
+    "re": "The Directorate needs supplies for (.+?)\\. Set a course, check your fuel, and help us get it done\\.",
+    "to": "管理局需要 $1 所需的补给。设定航线，检查燃料，帮我们完成这件事。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.1",
+    "re": "By authority of the Directorate, (.+?) is complete\\. Your collective compliance has been recorded\\.",
+    "to": "根据管理局的授权，$1 已完成。你们的集体配合已记录在案。"
+  },
+  {
+    "id": "pro.instantSale",
+    "re": "(.+?) of (.+?) tokens will sell instantly against matching buy orders\\. The remaining (.+?) will be listed\\.",
+    "to": "$1 / $2 个代币将按匹配的买单即时成交，其余 $3 个将挂单出售。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.4",
+    "re": "Your next contribution has been selected by Veyra: (.+?)\\. The burden of choice has been removed\\.",
+    "to": "维拉已为你选定了下一项贡献：$1。选择的负担已经消除。"
+  },
+  {
+    "id": "client.shipOperations.automaticDroneStorage",
+    "re": "Selects the nearest station when mining starts or a drone launches\\. Current destination: (.+?)\\.",
+    "to": "采矿开始或无人机发射时，自动选择最近的空间站。当前目的地：$1。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.11",
+    "re": "Veyra requests deliveries for (.+?)\\. No ancient prophecy is involved\\. We checked with Planning\\.",
+    "to": "维拉请求为 $1 交付物资。这其中不涉及任何古老预言。我们已向规划部门核实过。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.0",
+    "re": "Veyra has ordered you to contribute to a new project: (.+?)\\. Your enthusiasm has been assumed\\.",
+    "to": "维拉已下令让你为一个新项目贡献力量：$1。你的热情已被视为理所当然。"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter \\((.+?)\\) docked at (.+?) (.+?) and unloaded (.+?)\\. Cargo remains aboard; use Unload after making room\\.",
+    "to": "搬运者（$1）已停靠于 $2 $3，并卸载了 $4。货物仍留在船上；腾出空间后请使用“卸载”。"
+  },
+  {
+    "id": "shared.poweredMining.description",
+    "re": "Requires (.+?)\\. Drains (.+?)% of one cartridge per minute while mining; stops when fuel runs out\\.",
+    "to": "需要 $1。开采时每分钟消耗一个燃料罐的 $2%；燃料耗尽后停止。"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter docked at (.+?) (.+?) and unloaded (.+?)\\. Cargo remains aboard; use Unload after making room\\.",
+    "to": "搬运者已停靠于 $1 $2，并卸载了 $3。货物仍留在船上；腾出空间后请使用“卸载”。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.2",
+    "re": "Veyra declares (.+?) complete\\. Resources have been converted into progress, as instructed\\.",
+    "to": "维拉宣布 $1 已完成。资源已按指示转化为进展。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.3",
+    "re": "Completion certified: (.+?)\\. Veyra acknowledges this satisfactory execution of its plans\\.",
+    "to": "完成认证：$1。维拉认可其计划得到了令人满意的执行。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.8",
+    "re": "Veyra is pleased to report that (.+?) is complete\\. No planet-sized weapons were required\\.",
+    "to": "维拉欣然报告称，$1 已完成。无需动用行星级武器。"
+  },
+  {
+    "id": "shared.notificationCopy.commendsLeadingContributors",
+    "re": "Veyra commends its leading contributors: (.+?)\\. Their service sets the required standard\\.",
+    "to": "维拉表彰其杰出的贡献者们：$1。他们的服务树立了应有的标准。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.1",
+    "re": "Veyra requires your contribution: (.+?)\\. Personal plans have been deemed less important\\.",
+    "to": "维拉需要你的贡献：$1。个人计划已被认定为不那么重要。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.7",
+    "re": "Veyra has approved another opportunity to serve: (.+?)\\. Please keep your relief orderly\\.",
+    "to": "维拉已批准又一个效劳的机会：$1。请有序地表达你的如释重负。"
+  },
+  {
+    "id": "shared.notificationCopy.commendsLeadingContributors",
+    "re": "Veyra commends its leading contributor: (.+?)\\. Their service sets the required standard\\.",
+    "to": "维拉表彰其杰出的贡献者：$1。其服务树立了应有的标准。"
+  },
+  {
+    "id": "dailyTasks.descriptions.project",
+    "re": "Contribute (.+?) m³ of any materials to communal projects in person at the project site",
+    "to": "亲自在项目现场向公共项目交付 $1 m³ 任意材料"
+  },
+  {
+    "id": "client.shipOperations.nonNearestDroneStation",
+    "re": "(.+?) is not the nearest station\\. Are you sure you want to launch hauling drones there\\?",
+    "to": "$1 不是最近的空间站。确定要向那里派遣运输无人机吗？"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.3",
+    "re": "The Directorate has found a purpose for your surplus resources: (.+?)\\. You are welcome\\.",
+    "to": "管理局已为你的富余资源找到了用武之地：$1。不用客气。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.9",
+    "re": "Veyra needs supplies for (.+?)\\. Set a course, check your fuel, and help us get it done\\.",
+    "to": "维拉需要 $1 所需的补给。设定航线，检查燃料，帮我们完成这件事。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.1",
+    "re": "By authority of Veyra, (.+?) is complete\\. Your collective compliance has been recorded\\.",
+    "to": "根据维拉的授权，$1 已完成。你们的集体配合已记录在案。"
+  },
+  {
+    "id": "client.fabricationDescription.tEngineMovesYourShipAtSeconds",
+    "re": "T(.+?) engine · Moves your ship at (.+?) seconds per distance\\. Requires a T(.+?) or higher ship\\.",
+    "to": "T$1 引擎 · 使你的飞船每单位距离耗时 $2 秒。需要一艘 T$3 或更高等级的飞船。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.0",
+    "re": "The Directorate confirms completion: (.+?)\\. The prescribed outcome has been achieved\\.",
+    "to": "管理局确认完成：$1。既定结果已经达成。"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter \\((.+?)\\) docked at (.+?) (.+?)\\. Cargo remains aboard; use Unload after making room\\.",
+    "to": "搬运者（$1）已停靠于 $2 $3。货物仍留在船上；腾出空间后请使用“卸载”。"
+  },
+  {
+    "id": "deliveryDrones.trashed",
+    "re": "Trashed (.+?): storage could not accept it or the project no longer needed it\\.",
+    "to": "已丢弃 $1：仓库未能接收该物品，或项目已不再需要它。"
+  },
+  {
+    "id": "client.shipOperations.deployableRequirement",
+    "re": "To transport and deploy this module, pilot a Pioneer I \\(Captain level (.+?)\\)\\.",
+    "to": "要运输并部署此模块，请驾驶先驱者 I（舰长等级 $1）。"
+  },
+  {
+    "id": "shared.notificationCopy.projectOrders.3",
+    "re": "Veyra has found a purpose for your surplus resources: (.+?)\\. You are welcome\\.",
+    "to": "维拉已为你的富余资源找到了用武之地：$1。不用客气。"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter docked at (.+?) (.+?)\\. Cargo remains aboard; use Unload after making room\\.",
+    "to": "搬运者已停靠于 $1 $2。货物仍留在船上；腾出空间后请使用“卸载”。"
+  },
+  {
+    "id": "pro.freeLane",
+    "re": "Activate this lane for 24 hours with Pro\\. (.+?) free activations remaining\\.",
+    "to": "使用 Pro 可将此生产线激活 24 小时。还可免费激活 $1 次。"
+  },
+  {
+    "id": "shared.notificationCopy.projectCompletions.0",
+    "re": "Veyra confirms completion: (.+?)\\. The prescribed outcome has been achieved\\.",
+    "to": "维拉确认完成：$1。既定结果已经达成。"
+  },
+  {
+    "id": "dailyTasks.streakBonus",
+    "re": "Complete all 10 tasks for (.+?) days in a row to earn (.+?) bonus Silver Coins\\.",
+    "to": "连续 $1 天完成全部 10 项任务，即可获得 $2 枚奖励银币。"
+  },
+  {
+    "id": "shared.ships.specializedAtlasDescription",
+    "re": "A cargo hauler with double-depth cargo slots for (.+?) and packaged ships\\.",
+    "to": "货运飞船，拥有双倍深度的货舱槽位，可装载 $1 以及封装飞船。"
+  },
+  {
+    "id": "shared.stationEquipment.needsMoreEmptyInventorySlotsForThis",
+    "re": "Station storage needs more empty inventory slots for this equipment\\.",
+    "to": "空间站仓库需要更多空的库存槽位来存放这件装备。"
+  },
+  {
+    "id": "pro.saleQuestion",
+    "re": "Are you sure you want to sell (.+?) subscription tokens for (.+?) credits\\?",
+    "to": "确定要以 $2 信用点出售 $1 个订阅代币吗？"
+  },
+  {
+    "id": "pro.saleQuestion",
+    "re": "Are you sure you want to sell (.+?) subscription token for (.+?) credits\\?",
+    "to": "确定要以 $2 信用点出售 $1 个订阅代币吗？"
+  },
+  {
+    "id": "server.market.stationStorageIsFullCollectedRemainReady",
+    "re": "Station storage is full\\. Collected (.+?) (.+?); (.+?) remain ready to collect\\.",
+    "to": "空间站仓库已满。已收取 $1 $2；仍有 $3 可领取。"
+  },
+  {
+    "id": "client.fabricationDescription.tMiningLaserMinesAtMS",
+    "re": "T(.+?) mining laser · Mines (.+?) at (.+?) m³/s\\. Requires a T(.+?) or higher ship\\.",
+    "to": "T$1 采矿激光器 · 开采 $2，速度为 $3 m³/s。需要一艘 T$4 或更高等级的飞船。"
+  },
+  {
+    "id": "client.claimControls.yourAnchorIsAtCollectItBefore",
+    "re": "Your anchor is at \\((.+?), (.+?)\\)\\. Collect it before deploying another\\.",
+    "to": "你的锚点位于 ($1, $2)。请先回收它，再部署另一个。"
+  },
+  {
+    "id": "pro.instantSale",
+    "re": "This sale is instant because there is a matching buy order\\.",
+    "to": "由于存在匹配的买单，本次出售即时成交。"
+  },
+  {
+    "id": "boomerang.arrival",
+    "re": "Boomerang \\((.+?)\\) docked at (.+?) (.+?)\\. Cargo remains aboard; use Unload\\.",
+    "to": "回旋镖（$1）已停靠于 $2 $3。货物仍留在船上；请使用“卸载”。"
+  },
+  {
+    "id": "dailyTasks.descriptions.asteroid_ages",
+    "re": "Scan the ages of (.+?) asteroids you have not age-scanned before",
+    "to": "对 $1 颗尚未扫描过年龄的小行星进行年龄扫描"
+  },
+  {
+    "id": "client.radarControls.yourRadarIsAtDestroyItBefore",
+    "re": "Your radar is at \\((.+?), (.+?)\\)\\. Destroy it before deploying another\\.",
+    "to": "你的雷达位于 ($1, $2)。请先摧毁它，再部署另一个。"
+  },
+  {
+    "id": "client.communalProjects.dedicatedSpecialtyProcessingFacility",
+    "re": "Adds a dedicated (.+?) processing facility for faster refining\\.",
+    "to": "增加一座专用的 $1 加工设施，以加快精炼速度。"
+  },
+  {
+    "id": "client.shipOperations.cancelProjectWarning",
+    "re": "Cancel (.+?)\\? You lose all delivered inputs and any fees paid\\.",
+    "to": "取消 $1？你将失去所有已交付的投入物资，以及已支付的费用。"
+  },
+  {
+    "id": "shared.market.priceExceedsListingLimit",
+    "re": "Maximum listing price for this good is (.+?) credits per unit\\.",
+    "to": "该商品的最高上架价格为 $1 信用点/单位。"
+  },
+  {
+    "id": "shared.stationEquipment.needsMoreEmptyInventorySlotsForThis",
+    "re": "Ship needs more empty inventory slots for this equipment\\.",
+    "to": "飞船需要更多空的库存槽位来存放这件装备。"
+  },
+  {
+    "id": "boomerang.arrival",
+    "re": "Boomerang docked at (.+?) (.+?)\\. Cargo remains aboard; use Unload\\.",
+    "to": "回旋镖已停靠于 $1 $2。货物仍留在船上；请使用“卸载”。"
+  },
+  {
+    "id": "client.shipOperations.personnelDescription",
+    "re": "No module slots · (.+?) hours construction · 100 m³ packaged",
+    "to": "无模块槽 · $1 小时建造工期 · 封装体积 100 m³"
+  },
+  {
+    "id": "client.shipOperations.integratedDriveDescription",
+    "re": "Integrated drive · (.+?) seconds per distance before talents",
+    "to": "集成驱动器 · $1 秒/距离（未计入天赋）"
+  },
+  {
+    "id": "porter.availableFuel",
+    "re": "In inventory: (.+?) Liquid Hydrogen Cartridges · Can load: (.+?)",
+    "to": "库存中：$1 个液氢燃料罐 · 可装载：$2"
+  },
+  {
+    "id": "shared.stationEquipment.needsMoreEmptyInventorySlotsForThis",
+    "re": "(.+?) needs more empty inventory slots for this equipment\\.",
+    "to": "$1 需要更多空的库存槽位来存放这件装备。"
+  },
+  {
+    "id": "shared.notificationCopy.completeReadyToCollectAt",
+    "re": "Ship construction complete: (.+?) (.+?) ready to collect at (.+?) (\\([^()]*\\))\\.",
+    "to": "飞船建造已完成：$1 $2 可在 $3 $4 领取。"
+  },
+  {
+    "id": "pro.laneBalance",
+    "re": "(.+?) of 10 free lane activations remaining this period\\.",
+    "to": "本期剩余 $1 / 10 次免费生产线激活。"
+  },
+  {
+    "id": "boomerang.availableFuel",
+    "re": "In inventory: (.+?) Nuclear Fuel Cartridges · Can load: (.+?)",
+    "to": "库存中：$1 个核燃料罐 · 可装载：$2"
+  },
+  {
+    "id": "dailyTasks.descriptions.boomerang",
+    "re": "Deliver (.+?) m³ of goods to a project using a Boomerang",
+    "to": "使用回旋镖向项目运送 $1 m³ 物资"
+  },
+  {
+    "id": "dailyTasks.descriptions.drone",
+    "re": "Deliver (.+?) m³ of ore to station storage using drones",
+    "to": "使用无人机将 $1 m³ 矿石运送至空间站仓库"
+  },
+  {
+    "id": "deliveryDrones.contributed",
+    "re": "Contributed (.+?) m³ (.+?); earned (.+?) credits and (.+?) standing\\.",
+    "to": "已贡献 $1 m³ $2；获得 $3 信用点和 $4 声望。"
+  },
+  {
+    "id": "banners.combinedStandingReason",
+    "re": "Unlocked by reaching (.+?) combined faction standing",
+    "to": "达到 $1 点综合阵营声望后解锁"
+  },
+  {
+    "id": "deliveryDrones.contributedItems",
+    "re": "Contributed (.+?) × (.+?); earned (.+?) credits and (.+?) standing\\.",
+    "to": "已贡献 $1 × $2；获得 $3 信用点和 $4 声望。"
+  },
+  {
+    "id": "client.stationJobs.haveCreditsAvailableToPayTheStation",
+    "re": "Have (.+?) credits available to pay the station fee\\.",
+    "to": "需要有 $1 信用点可用于支付空间站费用。"
+  },
+  {
+    "id": "shared.notificationCopy.completeReadyToCollectAt",
+    "re": "Refining complete: (.+?) m³ (.+?) ready to collect at (.+?) (\\([^()]*\\))\\.",
+    "to": "精炼已完成：$1 m³ $2 可在 $3 $4 领取。"
+  },
+  {
+    "id": "shared.notificationCopy.completeReadyToCollectAt",
+    "re": "Fabrication complete: (.+?) (.+?) ready to collect at (.+?) (\\([^()]*\\))\\.",
+    "to": "制造已完成：$1 $2 可在 $3 $4 领取。"
+  },
+  {
+    "id": "shared.ships.miningRequired",
+    "re": "Requires Mining level (.+?) to operate this laser\\.",
+    "to": "需要采矿等级 $1 才能操作这台激光器。"
+  },
+  {
+    "id": "dailyTasks.descriptions.buy_order",
+    "re": "Post buy orders for (.+?) m³ of refined materials",
+    "to": "发布 $1 m³ 精炼材料的买单"
+  },
+  {
+    "id": "dailyTasks.descriptions.porter",
+    "re": "Ship (.+?) m³ of goods with a Porter or Boomerang",
+    "to": "使用搬运者或回旋镖运输 $1 m³ 物资"
+  },
+  {
+    "id": "client.shipOperations.confirmHomeChange",
+    "re": "Are you sure you want to move your home to (.+?)\\?",
+    "to": "确定要将你的家园迁至 $1 吗？"
+  },
+  {
+    "id": "shared.notificationCopy.congratulationsYourSkillReachedLevel",
+    "re": "Congratulations! Your (.+?) skill reached level (.+?)\\.",
+    "to": "恭喜！你的 $1 技能达到等级 $2。"
+  },
+  {
+    "id": "client.shipOperations.waitingForFuelNeedsMForRound",
+    "re": "Waiting for Fuel · needs (.+?) m³ for round trip",
+    "to": "等待燃料 · 需要 $1 m³（往返）"
+  },
+  {
+    "id": "shared.notificationCopy.completeReadyToCollectAt",
+    "re": "Refining complete: (.+?) (.+?) ready to collect at (.+?) (\\([^()]*\\))\\.",
+    "to": "精炼已完成：$1 $2 可在 $3 $4 领取。"
+  },
+  {
+    "id": "shared.notificationCopy.completeReadyToCollectAt",
+    "re": "Printing complete: (.+?) (.+?) ready to collect at (.+?) (\\([^()]*\\))\\.",
+    "to": "打印已完成：$1 $2 可在 $3 $4 领取。"
+  },
+  {
+    "id": "client.resourceRequirement.haveInYourStationInventory",
+    "re": "Have (.+?) items of (.+?) in your station inventory\\.",
+    "to": "你的空间站仓库中需有 $1 件 $2。"
+  },
+  {
+    "id": "client.stationPages.missingContractRequest",
+    "re": "You don['’]t have (.+?) in your station inventory\\.",
+    "to": "你的空间站仓库中没有 $1。"
+  },
+  {
+    "id": "dailyTasks.descriptions.sell_printed",
+    "re": "Post a sell order for 1 printed component",
+    "to": "发布 1 个打印组件的卖单"
+  },
+  {
+    "id": "client.radarControls.cartridgeSlotsOccupiedRemaining",
+    "re": "(.+?) / (.+?) cartridge slots occupied · (.+?) remaining",
+    "to": "$1 / $2 个燃料罐槽位已占用 · 剩余 $3 个"
+  },
+  {
+    "id": "client.resourceRequirement.haveInYourStationInventory",
+    "re": "Have (.+?) item of (.+?) in your station inventory\\.",
+    "to": "你的空间站仓库中需有 $1 件 $2。"
+  },
+  {
+    "id": "client.worldPages.sharedMiningRate",
+    "re": "(.+?) m³/s \\((.+?)% speed; power shared by (.+?) lasers\\)\\.",
+    "to": "$1 m³/s（$2% 速度；动力由 $3 台激光器共享）。"
+  },
+  {
+    "id": "shared.ships.droneOperationCapacity",
+    "re": "Drone Operator capacity: (.+?) hauling drones\\.",
+    "to": "无人机操作员容量：$1 架运输无人机。"
+  },
+  {
+    "id": "dailyTasks.descriptions.refine",
+    "re": "Refine (.+?) m³ of (.+?) and collect the output\\.",
+    "to": "精炼 $1 m³ 的 $2 并收取产出。"
+  },
+  {
+    "id": "client.coordinatePopover.openSelectedCoordinateInformation",
+    "re": "Open selected coordinate (.+?) information",
+    "to": "打开所选坐标 $1 的信息"
+  },
+  {
+    "id": "client.main.miningLocationUnavailable",
+    "re": "This asteroid is no longer available\\.",
+    "to": "这颗小行星已不再可用。"
+  },
+  {
+    "id": "client.main.miningLocationUnavailable",
+    "re": "This derelict is no longer available\\.",
+    "to": "这艘遗弃飞船已不再可用。"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter \\((.+?)\\) docked at (.+?) (.+?) and unloaded (.+?)\\.",
+    "to": "搬运者（$1）已停靠于 $2 $3，并卸载了 $4。"
+  },
+  {
+    "id": "dailyTasks.streakDay",
+    "re": "Day (.+?), completed, (.+?) bonus Silver Coins",
+    "to": "第 $1 天，已完成，奖励 $2 枚银币"
+  },
+  {
+    "id": "client.asteroidDetails.equipAMiningLaserThatSupports",
+    "re": "Equip a mining laser that supports (.+?)\\.",
+    "to": "装备一台支持 $1 的采矿激光器。"
+  },
+  {
+    "id": "client.resourceRequirement.haveInYourStationInventory",
+    "re": "Have (.+?) m³ (.+?) in your station inventory\\.",
+    "to": "你的空间站仓库中需有 $1 m³ $2。"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Bought (.+?) m³ (.+?) \\((.+?)% quality\\) at (.+?)c/m³ at (\\([^()]*\\))\\.",
+    "to": "在 $5 以 $4c/m³ 的价格买入 $1 m³ $2（$3% 品质）。"
+  },
+  {
+    "id": "dailyTasks.descriptions.coordinates",
+    "re": "Survey (.+?) new or outdated coordinates",
+    "to": "勘测 $1 处新的或已过时的坐标"
+  },
+  {
+    "id": "client.talents.respecRefund",
+    "re": "Spend 1 free respec to recover (.+?) TP\\.",
+    "to": "消耗 1 次免费洗点以返还 $1 点 TP。"
+  },
+  {
+    "id": "banners.unlockMessage",
+    "re": "(.+?) is now available in Edit profile\\.",
+    "to": "$1 现可在编辑资料中选用。"
+  },
+  {
+    "id": "dailyTasks.streakDay",
+    "re": "Day (.+?), pending, (.+?) bonus Silver Coins",
+    "to": "第 $1 天，待完成，奖励 $2 枚银币"
+  },
+  {
+    "id": "client.asteroidDetails.travelHereToMine",
+    "re": "Travel here to mine this asteroid\\.",
+    "to": "前往此处开采这颗小行星。"
+  },
+  {
+    "id": "client.asteroidDetails.travelHereToMine",
+    "re": "Travel here to mine this derelict\\.",
+    "to": "前往此处开采这艘遗弃飞船。"
+  },
+  {
+    "id": "client.chat.openGlobalChatUnreadMessage",
+    "re": "Open global chat, (.+?) unread messages",
+    "to": "打开全局聊天，$1 条未读消息"
+  },
+  {
+    "id": "client.resourceRequirement.haveInYourStationInventory",
+    "re": "Have (.+?) (.+?) (.+?) in your station inventory\\.",
+    "to": "你的空间站仓库中需有 $1 $2 $3。"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Sold (.+?) m³ (.+?) \\((.+?)% quality\\) at (.+?)c/m³ at (\\([^()]*\\))\\.",
+    "to": "在 $5 以 $4c/m³ 的价格卖出 $1 m³ $2（$3% 品质）。"
+  },
+  {
+    "id": "banners.totalLevelReason",
+    "re": "Unlocked by reaching total level (.+?)",
+    "to": "达到总等级 $1 后解锁"
+  },
+  {
+    "id": "banners.purchasePrompt",
+    "re": "Unlock (.+?) permanently for (.+?) credits\\?",
+    "to": "花费 $2 信用点永久解锁 $1？"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter docked at (.+?) (.+?) and unloaded (.+?)\\.",
+    "to": "搬运者已停靠于 $1 $2，并卸载了 $3。"
+  },
+  {
+    "id": "client.chat.openGlobalChatUnreadMessage",
+    "re": "Open global chat, (.+?) unread message",
+    "to": "打开全局聊天，$1 条未读消息"
+  },
+  {
+    "id": "client.communalProjects.supportsFactionNetwork",
+    "re": "Supports the Directorate network\\.",
+    "to": "支持管理局网络。"
+  },
+  {
+    "id": "client.communalProjects.opensNewLocation",
+    "re": "Opens a new Directorate location\\.",
+    "to": "开放一处新的管理局地点。"
+  },
+  {
+    "id": "shared.ships.captainRequired",
+    "re": "Requires Captain level (.+?) to pilot\\.",
+    "to": "需要舰长等级 $1 才能驾驶。"
+  },
+  {
+    "id": "client.asteroidDetails.travelToMine",
+    "re": "Travel to this asteroid to mine\\.",
+    "to": "前往这颗小行星进行开采。"
+  },
+  {
+    "id": "client.asteroidDetails.travelToMine",
+    "re": "Travel to this derelict to mine\\.",
+    "to": "前往这艘遗弃飞船进行开采。"
+  },
+  {
+    "id": "client.dialog.resize",
+    "re": "Resize (.+?) \\(drag or use arrow keys\\)",
+    "to": "调整 $1 的大小（拖动或使用方向键）"
+  },
+  {
+    "id": "dailyTasks.descriptions.contract",
+    "re": "Complete (.+?) Directorate contracts",
+    "to": "完成 $1 份管理局合同"
+  },
+  {
+    "id": "server.chat.waitSecondsBetweenMessages",
+    "re": "Wait (.+?) seconds between messages\\.",
+    "to": "两条消息之间需等待 $1 秒。"
+  },
+  {
+    "id": "banners.standingReason",
+    "re": "Unlocked by reaching (.+?) standing",
+    "to": "达到 $1 点声望后解锁"
+  },
+  {
+    "id": "deliveryDrones.stationShuttleSlots",
+    "re": "Your shuttle slots: (.+?) of 4 used",
+    "to": "你的穿梭机槽位：已使用 $1 / 4"
+  },
+  {
+    "id": "dailyTasks.descriptions.buy_ore",
+    "re": "Post buy orders for (.+?) m³ of ore",
+    "to": "发布 $1 m³ 矿石的买单"
+  },
+  {
+    "id": "dailyTasks.descriptions.contract",
+    "re": "Complete (.+?) Directorate contract",
+    "to": "完成 $1 份管理局合同"
+  },
+  {
+    "id": "client.chat.globalChatUnreadMessage",
+    "re": "Global chat · (.+?) unread messages",
+    "to": "全局聊天 · $1 条未读消息"
+  },
+  {
+    "id": "client.coordinatePopover.openInformation",
+    "re": "Open (.+?) information \\(off screen\\)",
+    "to": "打开 $1 的信息（屏幕外）"
+  },
+  {
+    "id": "client.shipOperations.droneFuelOfCubicMeters",
+    "re": "Drone (.+?) Fuel: (.+?) of (.+?) cubic meters",
+    "to": "无人机 $1 的燃料：$2 / $3 立方米"
+  },
+  {
+    "id": "banners.xpReason",
+    "re": "Unlocked by earning (.+?) total XP",
+    "to": "累计获得 $1 点总经验值（XP）后解锁"
+  },
+  {
+    "id": "dailyTasks.descriptions.asteroids",
+    "re": "Discover (.+?) different asteroids",
+    "to": "发现 $1 颗不同的小行星"
+  },
+  {
+    "id": "dailyTasks.descriptions.print",
+    "re": "Print and collect (.+?) components",
+    "to": "打印并收取 $1 个组件"
+  },
+  {
+    "id": "client.chat.globalChatUnreadMessage",
+    "re": "Global chat · (.+?) unread message",
+    "to": "全局聊天 · $1 条未读消息"
+  },
+  {
+    "id": "client.main.miningLocationUnavailable",
+    "re": "This (.+?) is no longer available\\.",
+    "to": "此 $1 已不再可用。"
+  },
+  {
+    "id": "shared.equipmentUnlocks.requiresLifetimeStanding",
+    "re": "(.+?) requires (.+?) lifetime standing\\.",
+    "to": "$1 需要 $2 点累计声望。"
+  },
+  {
+    "id": "banners.skillReason",
+    "re": "Unlocked by reaching (.+?) level (.+?)",
+    "to": "达到 $1 等级 $2 后解锁"
+  },
+  {
+    "id": "deliveryDrones.arrivedAt",
+    "re": "Delivery drone arrived at (.+?) (.+?)\\.",
+    "to": "一次性运输无人机已抵达 $1 $2。"
+  },
+  {
+    "id": "deliveryDrones.delivered",
+    "re": "Unloaded (.+?) into your storage\\.",
+    "to": "已将 $1 卸入你的仓库。"
+  },
+  {
+    "id": "deliveryDrones.marker",
+    "re": "(.+?) · Disposable Delivery Drone",
+    "to": "$1 · 一次性运输无人机"
+  },
+  {
+    "id": "dailyTasks.descriptions.sell_ore",
+    "re": "Post sell orders for (.+?) m³ of (.+?)",
+    "to": "发布 $1 m³ $2 的卖单"
+  },
+  {
+    "id": "client.communalProjects.supportsFactionNetwork",
+    "re": "Supports the Veyran network\\.",
+    "to": "支持维拉网络。"
+  },
+  {
+    "id": "shared.notificationCopy.projectComplete",
+    "re": "Directorate Project Complete",
+    "to": "管理局项目完成"
+  },
+  {
+    "id": "pro.slot",
+    "re": "Subscription tokens: (.+?) of 50",
+    "to": "订阅代币：$1 / 50"
+  },
+  {
+    "id": "dailyTasks.descriptions.alloy",
+    "re": "Produce and collect (.+?) m³ of (.+?)",
+    "to": "生产并收取 $1 m³ 的 $2"
+  },
+  {
+    "id": "dailyTasks.descriptions.liquid_fuel",
+    "re": "Produce and collect (.+?) m³ of (.+?)",
+    "to": "生产并收取 $1 m³ 的 $2"
+  },
+  {
+    "id": "dailyTasks.descriptions.stations",
+    "re": "Dock at (.+?) different stations",
+    "to": "停靠 $1 座不同的空间站"
+  },
+  {
+    "id": "client.talents.rowPlannedCost",
+    "re": "Planned \\+(.+?) ranks · (.+?) TP total",
+    "to": "计划 +$1 级 · 共 $2 TP"
+  },
+  {
+    "id": "client.talents.upgradeLabel",
+    "re": "Upgrade (.+?) for (.+?) Talent Points",
+    "to": "花费 $2 点天赋点升级 $1"
+  },
+  {
+    "id": "client.communalProjects.opensNewLocation",
+    "re": "Opens a new Veyra location\\.",
+    "to": "开放一处新的维拉地点。"
+  },
+  {
+    "id": "client.main.showNotificationsUnread",
+    "re": "Show notifications, (.+?) unread",
+    "to": "显示通知，$1 条未读"
+  },
+  {
+    "id": "client.requestTracking.removeIngredient",
+    "re": "Remove (.+?) from tracked recipe",
+    "to": "从追踪配方中移除 $1"
+  },
+  {
+    "id": "pro.pendingTokens",
+    "re": "Pending token purchase \\(×(.+?)\\)",
+    "to": "待处理的代币购买（×$1）"
+  },
+  {
+    "id": "banners.combinedStandingRequirement",
+    "re": "(.+?) combined faction standing",
+    "to": "$1 点综合阵营声望"
+  },
+  {
+    "id": "client.talents.rowPlannedCost",
+    "re": "Planned \\+(.+?) rank · (.+?) TP total",
+    "to": "计划 +$1 级 · 共 $2 TP"
+  },
+  {
+    "id": "client.talents.upgradeLabel",
+    "re": "Upgrade (.+?) for (.+?) Talent Point",
+    "to": "花费 $2 点天赋点升级 $1"
+  },
+  {
+    "id": "client.asteroidDetails.travelHereToMine",
+    "re": "Travel here to mine this (.+?)\\.",
+    "to": "前往此处开采此 $1。"
+  },
+  {
+    "id": "client.claimControls.removeFromMiningAccess",
+    "re": "Remove (.+?) from mining access",
+    "to": "移除 $1 的开采权限"
+  },
+  {
+    "id": "client.shipOperations.installDroneInBaySlot",
+    "re": "Install drone in bay slot (.+?)",
+    "to": "将无人机安装到无人机舱槽位 $1"
+  },
+  {
+    "id": "boomerang.arrival",
+    "re": "Boomerang \\((.+?)\\) docked at (.+?) (.+?)\\.",
+    "to": "回旋镖（$1）已停靠于 $2 $3。"
+  },
+  {
+    "id": "dailyTasks.open",
+    "re": "Daily tasks \\((.+?) unfinished\\)",
+    "to": "每日任务（$1 项未完成）"
+  },
+  {
+    "id": "dailyTasks.descriptions.slingshot",
+    "re": "Complete 1 Slingshot trip",
+    "to": "完成 1 次引力弹弓之旅"
+  },
+  {
+    "id": "client.talents.undoLabel",
+    "re": "Undo one planned rank of (.+?)",
+    "to": "撤销 $1 的 1 项计划等级"
+  },
+  {
+    "id": "client.stationPages.mOrPrintedItemsEach",
+    "re": "m³ or (.+?) printed items each",
+    "to": "m³ 或 $1 件打印物品（每个）"
+  },
+  {
+    "id": "client.asteroidDetails.travelToMine",
+    "re": "Travel to this (.+?) to mine\\.",
+    "to": "前往此 $1 进行开采。"
+  },
+  {
+    "id": "client.display.lastVisitedAgo",
+    "re": "Last visited: ([0-9][0-9,.]*) hours ago",
+    "to": "上次到访：$1 小时前"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Bought (.+?) m³ (.+?) at (.+?)c/m³ at (\\([^()]*\\))\\.",
+    "to": "在 $4 以 $3c/m³ 的价格买入 $1 m³ $2。"
+  },
+  {
+    "id": "shared.ships.nuclearEngine",
+    "re": "T(.+?) Nuclear Powered Engine",
+    "to": "T$1 核动力引擎"
+  },
+  {
+    "id": "client.display.lastVisitedAgo",
+    "re": "Last visited: ([0-9][0-9,.]*) days ago",
+    "to": "上次到访：$1 天前"
+  },
+  {
+    "id": "client.display.lastVisitedAgo",
+    "re": "Last visited: ([0-9][0-9,.]*) hour ago",
+    "to": "上次到访：$1 小时前"
+  },
+  {
+    "id": "client.playerStats.progressToNextLevel",
+    "re": "(.+?) progress to next level",
+    "to": "$1 技能升级进度"
+  },
+  {
+    "id": "shared.notificationCopy.at",
+    "re": "Directorate project at (\\([^()]*\\))",
+    "to": "管理局项目，位于 $1"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Bought (.+?) (.+?) at (.+?)c/item at (\\([^()]*\\))\\.",
+    "to": "在 $4 以 $3c/件 的价格买入 $1 件 $2。"
+  },
+  {
+    "id": "shared.notificationCopy.newProject",
+    "re": "New Directorate Project",
+    "to": "新的管理局项目"
+  },
+  {
+    "id": "banners.purchaseReason",
+    "re": "Purchased for (.+?) credits",
+    "to": "已花费 $1 信用点购买"
+  },
+  {
+    "id": "stations.underConstructionBy",
+    "re": "Under construction by (.+?)",
+    "to": "由 $1 建造中"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter \\((.+?)\\) docked at (.+?) (.+?)\\.",
+    "to": "搬运者（$1）已停靠于 $2 $3。"
+  },
+  {
+    "id": "boomerang.arrival",
+    "re": "Boomerang docked at (.+?) (.+?)\\.",
+    "to": "回旋镖已停靠于 $1 $2。"
+  },
+  {
+    "id": "client.claimControls.mFuelMHour",
+    "re": "(.+?) / (.+?) m³ Fuel · (.+?) m³/hour",
+    "to": "$1 / $2 m³ 燃料 · $3 m³/小时"
+  },
+  {
+    "id": "client.communalProjects.opensNewLocation",
+    "re": "Opens a new (.+?) location\\.",
+    "to": "开放一处新的 $1 地点。"
+  },
+  {
+    "id": "client.display.lastVisitedAgo",
+    "re": "Last visited: ([0-9][0-9,.]*) day ago",
+    "to": "上次到访：$1 天前"
+  },
+  {
+    "id": "client.stationJobs.mInputMOutput",
+    "re": "(.+?) m³ input → (.+?) m³ output",
+    "to": "$1 m³ 投入 → $2 m³ 产出"
+  },
+  {
+    "id": "client.stationMarket.cancelOrderFor",
+    "re": "Cancel Sell order for (.+?)",
+    "to": "取消卖出订单，标的为 $1"
+  },
+  {
+    "id": "client.stationMarket.cancelOrderFor",
+    "re": "Cancel sell order for (.+?)",
+    "to": "取消卖出订单，标的为 $1"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Sold (.+?) m³ (.+?) at (.+?)c/m³ at (\\([^()]*\\))\\.",
+    "to": "在 $4 以 $3c/m³ 的价格卖出 $1 m³ $2。"
+  },
+  {
+    "id": "shared.notificationCopy.projectComplete",
+    "re": "Veyra Project Complete",
+    "to": "维拉项目完成"
+  },
+  {
+    "id": "client.constructionSites.directorateSiteAt",
+    "re": "Directorate (.+?) site at (.+?)",
+    "to": "管理局 $1 站点位于 $2"
+  },
+  {
+    "id": "client.main.stationaryPlayer",
+    "re": ", ([0-9][0-9,.]*) stationary players",
+    "to": "，$1 名静止的玩家"
+  },
+  {
+    "id": "client.stationMarket.cancelOrderFor",
+    "re": "Cancel Buy order for (.+?)",
+    "to": "取消买入订单，标的为 $1"
+  },
+  {
+    "id": "client.stationMarket.cancelOrderFor",
+    "re": "Cancel buy order for (.+?)",
+    "to": "取消买入订单，标的为 $1"
+  },
+  {
+    "id": "shared.notificationCopy.atCAt",
+    "re": "Sold (.+?) (.+?) at (.+?)c/item at (\\([^()]*\\))\\.",
+    "to": "在 $4 以 $3c/件 的价格卖出 $1 件 $2。"
+  },
+  {
+    "id": "shared.ships.fuelEngine",
+    "re": "T(.+?) Fuel Powered Engine",
+    "to": "T$1 燃料动力引擎"
+  },
+  {
+    "id": "shared.ships.auxiliaryFuelTank",
+    "re": "T(.+?) Auxiliary Fuel Tank",
+    "to": "T$1 辅助燃料罐"
+  },
+  {
+    "id": "inventory.labels.productionProgress",
+    "re": "(.+?) production progress",
+    "to": "$1 生产进度"
+  },
+  {
+    "id": "projects.labels.factionHeading",
+    "re": "DIRECTORATE PROJECTS",
+    "to": "管理局项目"
+  },
+  {
+    "id": "client.coordinatePopover.selectedCoordinate",
+    "re": "Selected coordinate (.+?)",
+    "to": "已选坐标 $1"
+  },
+  {
+    "id": "client.main.stationaryPlayer",
+    "re": ", ([0-9][0-9,.]*) stationary player",
+    "to": "，$1 名静止的玩家"
+  },
+  {
+    "id": "client.stationJobStatus.waitingStartsIn",
+    "re": "WAITING · STARTS IN (.+?)",
+    "to": "等待中 · 开始倒计时 $1"
+  },
+  {
+    "id": "shared.chat.enter1Characters",
+    "re": "Enter 1–(.+?) characters\\.",
+    "to": "请输入 1–$1 个字符。"
+  },
+  {
+    "id": "client.stationMarket.editOrderFor",
+    "re": "Edit Sell order for (.+?)",
+    "to": "编辑卖出订单，标的为 $1"
+  },
+  {
+    "id": "client.stationMarket.editOrderFor",
+    "re": "Edit sell order for (.+?)",
+    "to": "编辑卖出订单，标的为 $1"
+  },
+  {
+    "id": "porter.arrival",
+    "re": "Porter docked at (.+?) (.+?)\\.",
+    "to": "搬运者已停靠于 $1 $2。"
+  },
+  {
+    "id": "deliveryDrones.loadTripFuel",
+    "re": "Load Fuel · Add (.+?) m³",
+    "to": "装载燃料 · 添加 $1 m³"
+  },
+  {
+    "id": "welcome.taskProgress",
+    "re": "(.+?)/10 tasks completed",
+    "to": "已完成 $1/10 项任务"
+  },
+  {
+    "id": "dailyTasks.descriptions.chat",
+    "re": "Send a chat message",
+    "to": "发送一条聊天消息"
+  },
+  {
+    "id": "news.unread",
+    "re": "Open news \\((.+?) unread\\)",
+    "to": "打开新闻（$1 条未读）"
+  },
+  {
+    "id": "client.inventorySlots.inputsAvailable",
+    "re": ", (.+?) inputs available",
+    "to": "，$1 的投入材料可用"
+  },
+  {
+    "id": "client.stationMarket.readyToCollect",
+    "re": "Ready to collect \\((.+?)\\)",
+    "to": "可收取（$1）"
+  },
+  {
+    "id": "client.stationMarket.orderCreated",
+    "re": "Sell order created\\.",
+    "to": "卖单已创建。"
+  },
+  {
+    "id": "client.stationMarket.orderCreated",
+    "re": "sell order created\\.",
+    "to": "卖单已创建。"
+  },
+  {
+    "id": "client.stationMarket.editOrderFor",
+    "re": "Edit Buy order for (.+?)",
+    "to": "编辑买入订单，标的为 $1"
+  },
+  {
+    "id": "client.stationMarket.editOrderFor",
+    "re": "Edit buy order for (.+?)",
+    "to": "编辑买入订单，标的为 $1"
+  },
+  {
+    "id": "pro.walletBalance",
+    "re": "Wallet · (.+?) / (.+?) items",
+    "to": "钱包 · $1 / $2 件物品"
+  },
+  {
+    "id": "welcome.greeting",
+    "re": "Good to see you, (.+?)\\.",
+    "to": "很高兴见到你，$1。"
+  },
+  {
+    "id": "client.asteroidDetails.yourLaserMines",
+    "re": "Your laser mines (.+?)\\.",
+    "to": "你的激光器可开采 $1。"
+  },
+  {
+    "id": "client.chat.deleteMessageBy",
+    "re": "Delete message by (.+?)",
+    "to": "删除 $1 的消息"
+  },
+  {
+    "id": "client.chat.secondsRemaining",
+    "re": "(.+?) seconds remaining",
+    "to": "$1 秒剩余"
+  },
+  {
+    "id": "client.inventorySlots.percentQuality",
+    "re": ", (.+?) percent quality",
+    "to": "，$1% 品质"
+  },
+  {
+    "id": "client.stationMarket.orderCreated",
+    "re": "Buy order created\\.",
+    "to": "买单已创建。"
+  },
+  {
+    "id": "client.stationMarket.orderCreated",
+    "re": "buy order created\\.",
+    "to": "买单已创建。"
+  },
+  {
+    "id": "client.stationMarket.cancelOrderFor",
+    "re": "Cancel (.+?) order for (.+?)",
+    "to": "取消 $1 订单，标的为 $2"
+  },
+  {
+    "id": "client.coordinatePopover.openInformation",
+    "re": "Open (.+?) information",
+    "to": "打开 $1 的信息"
+  },
+  {
+    "id": "client.stationMarket.createOrder",
+    "re": "CREATE SELL ORDER",
+    "to": "创建卖单"
+  },
+  {
+    "id": "client.stationMarket.createOrder",
+    "re": "CREATE Sell ORDER",
+    "to": "创建卖单"
+  },
+  {
+    "id": "shared.notificationCopy.at",
+    "re": "Veyra project at (\\([^()]*\\))",
+    "to": "维拉项目，位于 $1"
+  },
+  {
+    "id": "shared.notificationCopy.projectComplete",
+    "re": "(.+?) Project Complete",
+    "to": "$1 项目完成"
+  },
+  {
+    "id": "shared.notificationCopy.newProject",
+    "re": "New Veyra Project",
+    "to": "新的维拉项目"
+  },
+  {
+    "id": "shared.ships.tCargoExpansion",
+    "re": "T(.+?) Cargo Expansion",
+    "to": "T$1 货舱扩容"
+  },
+  {
+    "id": "banners.purchaseRequirement",
+    "re": "Unlock: (.+?) credits",
+    "to": "解锁：$1 信用点"
+  },
+  {
+    "id": "deliveryDrones.departing",
+    "re": "Departing to (.+?) · (.+?)",
+    "to": "正前往 $1 · $2"
+  },
+  {
+    "id": "client.talents.pointTotals",
+    "re": "(.+?) earned · (.+?) spent",
+    "to": "已获得 $1 · 已消耗 $2"
+  },
+  {
+    "id": "client.asteroidSummary.mQuality",
+    "re": "(.+?): (.+?) m³, (.+?)% quality",
+    "to": "$1：$2 m³，$3% 品质"
+  },
+  {
+    "id": "client.mapView.mapCenteredOn",
+    "re": "Map centered on (.+?)",
+    "to": "地图已居中于 $1"
+  },
+  {
+    "id": "client.stationMarket.createOrder",
+    "re": "CREATE BUY ORDER",
+    "to": "创建买单"
+  },
+  {
+    "id": "client.stationMarket.createOrder",
+    "re": "CREATE Buy ORDER",
+    "to": "创建买单"
+  },
+  {
+    "id": "client.stationPages.newContractIn",
+    "re": "New contract in (.+?)",
+    "to": "新合同发布倒计时：$1"
+  },
+  {
+    "id": "client.stationsDirectory.showOnMap",
+    "re": "Show (.+) at (.+?) on map",
+    "to": "在地图上显示位于 $2 的 $1"
+  },
+  {
+    "id": "client.stationMarket.editOrderFor",
+    "re": "Edit (.+?) order for (.+?)",
+    "to": "编辑 $1 订单，标的为 $2"
+  },
+  {
+    "id": "shared.ships.tDrone",
+    "re": "T(.+?) Capacity Drone",
+    "to": "T$1 容量型无人机"
+  },
+  {
+    "id": "boomerang.marker",
+    "re": "(.+?) - (.+?) · Boomerang",
+    "to": "$1 - $2 · 回旋镖"
+  },
+  {
+    "id": "deliveryDrones.flight",
+    "re": "En route to (.+?) · (.+?)",
+    "to": "正在前往 $1 · $2"
+  },
+  {
+    "id": "dailyTasks.streakDay",
+    "re": "Day (.+?), completed",
+    "to": "第 $1 天，已完成"
+  },
+  {
+    "id": "client.communalProjects.mAvailable",
+    "re": "(.+?): (.+?) m³ available",
+    "to": "$1：$2 m³ 可用"
+  },
+  {
+    "id": "client.communalProjects.mRemaining",
+    "re": "(.+?): (.+?) m³ remaining",
+    "to": "$1：$2 m³ 剩余"
+  },
+  {
+    "id": "client.inventorySlots.cubicMeters",
+    "re": ", (.+?) cubic meters",
+    "to": "，$1 立方米"
+  },
+  {
+    "id": "client.shipOperations.droneBaySlot",
+    "re": "Drone Bay slot (.+?)",
+    "to": "无人机舱槽位 $1"
+  },
+  {
+    "id": "client.stationMarket.orderCreated",
+    "re": "(.+?) order created\\.",
+    "to": "$1 订单已创建。"
+  },
+  {
+    "id": "lore.leaderboardTitle",
+    "re": "(.+?) · Leaderboard",
+    "to": "$1 · 排行榜"
+  },
+  {
+    "id": "projects.labels.factionHeading",
+    "re": "VEYRA PROJECTS",
+    "to": "维拉项目"
+  },
+  {
+    "id": "dailyTasks.completedMessage",
+    "re": "(.+?) · \\+5 standing",
+    "to": "$1 · +5 声望"
+  },
+  {
+    "id": "client.talents.plannedCost",
+    "re": "· Planned: (.+?) TP",
+    "to": "· 计划：$1 TP"
+  },
+  {
+    "id": "client.shipOperations.droneCargo",
+    "re": "Drone (.+?) cargo: (.+?)",
+    "to": "无人机 $1 货舱：$2"
+  },
+  {
+    "id": "shared.poweredMining.cartridges",
+    "re": "([0-9][0-9,.]*) / ([0-9][0-9,.]*) cartridges",
+    "to": "$1 / $2 个燃料罐"
+  },
+  {
+    "id": "pro.through",
+    "re": "Pro through (.+?)\\.",
+    "to": "Pro 有效期至 $1。"
+  },
+  {
+    "id": "dailyTasks.streakDay",
+    "re": "Day (.+?), pending",
+    "to": "第 $1 天，待完成"
+  },
+  {
+    "id": "client.talents.freeRespec",
+    "re": "Free respec: (.+?)",
+    "to": "免费洗点：$1"
+  },
+  {
+    "id": "client.inventorySlots.sDistance",
+    "re": "(.+?) s / distance",
+    "to": "$1 秒/距离"
+  },
+  {
+    "id": "client.shipOperations.dispatch",
+    "re": "Dispatch \\((.+?)m³\\)",
+    "to": "派遣（$1 m³）"
+  },
+  {
+    "id": "client.stationJobs.itemOutput",
+    "re": "(.+?) items output",
+    "to": "产出 $1 件物品"
+  },
+  {
+    "id": "client.stationMarket.createOrder",
+    "re": "CREATE (.+?) ORDER",
+    "to": "创建 $1 订单"
+  },
+  {
+    "id": "client.stationsDirectory.results",
+    "re": "(.+?) of (.+?) stations",
+    "to": "$1 / $2 座空间站"
+  },
+  {
+    "id": "shared.ships.tDrone",
+    "re": "T(.+?) Speed Drone",
+    "to": "T$1 速度型无人机"
+  },
+  {
+    "id": "shared.ships.miningLaser",
+    "re": "(.+?) Mining Laser",
+    "to": "$1 采矿激光器"
+  },
+  {
+    "id": "banners.totalLevelRequirement",
+    "re": "Total level (.+?)",
+    "to": "总等级 $1"
+  },
+  {
+    "id": "porter.marker",
+    "re": "(.+?) - (.+?) · Porter",
+    "to": "$1 - $2 · 搬运者"
+  },
+  {
+    "id": "boomerang.marker",
+    "re": "(.+?) · Boomerang",
+    "to": "$1 · 回旋镖"
+  },
+  {
+    "id": "deliveryDrones.arriving",
+    "re": "Arriving in (.+?)",
+    "to": "抵达还需 $1"
+  },
+  {
+    "id": "dailyTasks.descriptions.mine",
+    "re": "Mine (.+?) m³ of (.+?)",
+    "to": "开采 $1 m³ 的 $2"
+  },
+  {
+    "id": "client.communalProjects.specialty",
+    "re": "· (.+?) specialty",
+    "to": "· $1 专精"
+  },
+  {
+    "id": "client.stationJobs.itemOutput",
+    "re": "(.+?) item output",
+    "to": "产出 $1 件物品"
+  },
+  {
+    "id": "client.stationMarket.myOrders",
+    "re": "My Orders \\((.+?)\\)",
+    "to": "我的订单（$1）"
+  },
+  {
+    "id": "shared.notificationCopy.quality",
+    "re": "(.+?) \\((.+?)% quality\\)",
+    "to": "$1（$2% 品质）"
+  },
+  {
+    "id": "shared.notificationCopy.newProject",
+    "re": "New (.+?) Project",
+    "to": "新的 $1 项目"
+  },
+  {
+    "id": "shared.ships.tDroneBay",
+    "re": "T(.+?) Drone Bay (.+?)",
+    "to": "T$1 无人机舱 $2"
+  },
+  {
+    "id": "client.main.coordinate",
+    "re": "Coordinate (.+?)",
+    "to": "坐标 $1"
+  },
+  {
+    "id": "client.main.miningLocationTitle",
+    "re": "ASTEROID · (.+?)",
+    "to": "小行星 · $1"
+  },
+  {
+    "id": "client.main.miningLocationTitle",
+    "re": "DERELICT · (.+?)",
+    "to": "遗弃飞船 · $1"
+  },
+  {
+    "id": "client.mapHover.claimedBy",
+    "re": "Claimed by (.+?)",
+    "to": "认领者：$1"
+  },
+  {
+    "id": "client.mapView.inTransit",
+    "re": "(.+?) in transit",
+    "to": "$1 运输中"
+  },
+  {
+    "id": "client.stationJobs.inputAmountM",
+    "re": "(.+?) INPUT · m³",
+    "to": "$1 投入 · m³"
+  },
+  {
+    "id": "client.inventoryDirectory.distance",
+    "re": "(.+?) tiles away",
+    "to": "相距 $1 格"
+  },
+  {
+    "id": "client.stationsDirectory.open",
+    "re": "Open (.+?) ships",
+    "to": "打开 $1 的飞船页面"
+  },
+  {
+    "id": "client.inventorySlots.shipSlot",
+    "re": "Ship (.+?) slot",
+    "to": "飞船槽位 $1"
+  },
+  {
+    "id": "client.stationMarket.quality",
+    "re": "· (.+?) quality",
+    "to": "· $1 品质"
+  },
+  {
+    "id": "banners.lockedOption",
+    "re": "(.+?) \\(Locked\\)",
+    "to": "$1（未解锁）"
+  },
+  {
+    "id": "banners.xpRequirement",
+    "re": "(.+?) total XP",
+    "to": "$1 点总经验值（XP）"
+  },
+  {
+    "id": "banners.standingRequirement",
+    "re": "(.+?) standing",
+    "to": "$1 声望"
+  },
+  {
+    "id": "porter.marker",
+    "re": "(.+?) · Porter",
+    "to": "$1 · 搬运者"
+  },
+  {
+    "id": "client.talents.apply",
+    "re": "Apply (.+?) TP",
+    "to": "分配 $1 TP"
+  },
+  {
+    "id": "client.communalProjects.favoriteProject",
+    "re": "Favorite (.+?)",
+    "to": "收藏 $1"
+  },
+  {
+    "id": "client.main.openAt",
+    "re": "Open (.+) at (.+?)",
+    "to": "打开位于 $2 的 $1"
+  },
+  {
+    "id": "client.marketProductPicker.products",
+    "re": "([0-9][0-9,.]*) products",
+    "to": "$1 件产品"
+  },
+  {
+    "id": "client.playerStats.skillXp",
+    "re": "(.+?) total XP",
+    "to": "$1 点总经验值（XP）"
+  },
+  {
+    "id": "client.stationJobStatus.readyIn",
+    "re": "READY IN (.+?)",
+    "to": "就绪倒计时 $1"
+  },
+  {
+    "id": "client.stationMarket.minimum",
+    "re": "(.+?)% minimum",
+    "to": "$1% 及以上"
+  },
+  {
+    "id": "client.stationPages.getContractReward",
+    "re": "Get (.+?) for (.+?)",
+    "to": "交付 $2，获得 $1"
+  },
+  {
+    "id": "client.stationsDirectory.favoriteStation",
+    "re": "Favorite (.+?)",
+    "to": "收藏 $1"
+  },
+  {
+    "id": "shared.ships.tEngine",
+    "re": "T(.+?) Engine (.+?)",
+    "to": "T$1 引擎 $2"
+  },
+  {
+    "id": "settings.unblockPlayer",
+    "re": "Unblock (.+?)",
+    "to": "取消屏蔽 $1"
+  },
+  {
+    "id": "stations.outpost",
+    "re": "(.+?) outpost",
+    "to": "$1 前哨站"
+  },
+  {
+    "id": "client.currency.credits",
+    "re": "([0-9][0-9,.]*) credits",
+    "to": "$1 信用点"
+  },
+  {
+    "id": "client.inventorySlots.mines",
+    "re": ", mines (.+?)",
+    "to": "，开采 $1"
+  },
+  {
+    "id": "client.inventorySlots.mS",
+    "re": "(.+?) m³/s · (.+?)",
+    "to": "$1 m³/s · $2"
+  },
+  {
+    "id": "client.requestTracking.request",
+    "re": "(.+?) request",
+    "to": "$1 需求"
+  },
+  {
+    "id": "client.resourceRequirement.of",
+    "re": "items of",
+    "to": "件"
+  },
+  {
+    "id": "client.stationJobs.recipes",
+    "re": "(.+?) recipes",
+    "to": "$1 份配方"
+  },
+  {
+    "id": "client.stationMarket.collect",
+    "re": "Collect (.+?)",
+    "to": "收取 $1"
+  },
+  {
+    "id": "client.inventoryDirectory.item",
+    "re": "(.+?): (.+?) items",
+    "to": "$1：$2 件"
+  },
+  {
+    "id": "shared.poweredMining.charge",
+    "re": "([0-9][0-9,.]*)% charge",
+    "to": "$1% 电量"
+  },
+  {
+    "id": "shared.ships.tDrone",
+    "re": "T(.+?) (.+?) Drone",
+    "to": "T$1 $2 无人机"
+  },
+  {
+    "id": "shared.stationEquipment.refiner",
+    "re": "(.+?) Refiner",
+    "to": "$1 精炼炉"
+  },
+  {
+    "id": "client.mapView.dismiss",
+    "re": "Dismiss (.+?)",
+    "to": "关闭 $1"
+  },
+  {
+    "id": "pro.reportPlayer",
+    "re": "Report (.+?)",
+    "to": "举报 $1"
+  },
+  {
+    "id": "banners.skillRequirement",
+    "re": "(.+?) level (.+?)",
+    "to": "$1 等级 $2"
+  },
+  {
+    "id": "client.asteroidDetails.spawnedHoursAgo",
+    "re": "([0-9][0-9,.]*)h ([0-9][0-9,.]*)m ago",
+    "to": "$1 小时 $2 分钟前"
+  },
+  {
+    "id": "client.inventorySlots.drones",
+    "re": "([0-9][0-9,.]*) drones",
+    "to": "$1 架无人机"
+  },
+  {
+    "id": "client.resourceRequirement.of",
+    "re": "item of",
+    "to": "件"
+  },
+  {
+    "id": "client.shipOperations.aboardShip",
+    "re": "Aboard (.+?)",
+    "to": "在 $1 上"
+  },
+  {
+    "id": "client.inventoryDirectory.item",
+    "re": "(.+?): (.+?) item",
+    "to": "$1：$2 件"
+  },
+  {
+    "id": "mining.laserNumber",
+    "re": "Laser (.+?)",
+    "to": "激光 $1"
+  },
+  {
+    "id": "client.dialog.close",
+    "re": "Close (.+?)",
+    "to": "关闭 $1"
+  },
+  {
+    "id": "client.inventorySlots.mines2",
+    "re": "Mines (.+?)",
+    "to": "开采 $1"
+  },
+  {
+    "id": "client.shipOperations.drone",
+    "re": "DRONE (.+?)",
+    "to": "无人机 $1"
+  },
+  {
+    "id": "client.stationMarket.m",
+    "re": "(.+?) · (.+?) m³",
+    "to": "$1 · $2 m³"
+  },
+  {
+    "id": "client.stationsDirectory.shipCount",
+    "re": "([0-9][0-9,.]*) ships",
+    "to": "$1 艘飞船"
+  },
+  {
+    "id": "client.stationsDirectory.open",
+    "re": "Open (.+) (.+?)",
+    "to": "打开 $1 的 $2"
+  },
+  {
+    "id": "client.talents.rank",
+    "re": "Rank (.+?)",
+    "to": "等级 $1"
+  },
+  {
+    "id": "client.talents.upgrade",
+    "re": "\\((.+?) TP\\)",
+    "to": "（$1 TP）"
+  },
+  {
+    "id": "client.asteroidDetails.spawnedMinutesAgo",
+    "re": "([0-9][0-9,.]*)m ago",
+    "to": "$1 分钟前"
+  },
+  {
+    "id": "client.coordinatePopover.eta",
+    "re": "ETA: (.+?)",
+    "to": "预计到达时间：$1"
+  },
+  {
+    "id": "client.display.hMS",
+    "re": "([0-9][0-9,.]*)h ([0-9][0-9,.]*)m ([0-9][0-9,.]*)s",
+    "to": "$1 小时 $2 分 $3 秒"
+  },
+  {
+    "id": "client.inventoryDirectory.item",
+    "re": "(.+?): (.+?) m³",
+    "to": "$1：$2 m³"
+  },
+  {
+    "id": "client.stationsDirectory.jobCount",
+    "re": "([0-9][0-9,.]*) jobs",
+    "to": "$1 个作业"
+  },
+  {
+    "id": "client.stationsDirectory.shipCount",
+    "re": "([0-9][0-9,.]*) ship",
+    "to": "$1 艘飞船"
+  },
+  {
+    "id": "client.tierBadge.tier",
+    "re": "Tier ([0-9][0-9,.]*)",
+    "to": "等级 $1"
+  },
+  {
+    "id": "client.mapView.your",
+    "re": "Your (.+?)",
+    "to": "你的 $1"
+  },
+  {
+    "id": "materials.ore",
+    "re": "(.+?) ore",
+    "to": "$1 矿石"
+  },
+  {
+    "id": "client.playerStats.xp",
+    "re": "(.+?)/(.+?) XP",
+    "to": "$1/$2 点 XP"
+  },
+  {
+    "id": "client.stationsDirectory.jobCount",
+    "re": "([0-9][0-9,.]*) job",
+    "to": "$1 个作业"
+  },
+  {
+    "id": "shared.notificationCopy.at",
+    "re": "(.+?) at (\\([^()]*\\))",
+    "to": "$1，位于 $2"
+  },
+  {
+    "id": "client.requestTracking.m2",
+    "re": "(.+?) m³ (.+?)",
+    "to": "$1 m³ $2"
+  },
+  {
+    "id": "client.display.mS",
+    "re": "([0-9][0-9,.]*)m ([0-9][0-9,.]*)s",
+    "to": "$1 分 $2 秒"
+  },
+  {
+    "id": "client.stationJobs.m2",
+    "re": "([0-9][0-9,.]*) m³",
+    "to": "$1 m³"
+  },
+  {
+    "id": "client.display.s2",
+    "re": "([0-9][0-9,.]*)s",
+    "to": "$1 秒"
+  },
+  {
+    "id": "shared.ships.t",
+    "re": "T([0-9]+)",
+    "to": "T$1"
+  }
+]

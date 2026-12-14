@@ -1,0 +1,8 @@
+import { chromium } from 'playwright-core'; import fs from 'node:fs';
+const session=JSON.parse(fs.readFileSync('recon/private/session.json','utf8'));
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--no-sandbox']}); const context=await browser.newContext({viewport:{width:1600,height:1000},locale:'zh-CN'});
+await context.addInitScript(s=>localStorage.setItem('infinite-space-mmo-guest',s),JSON.stringify(session)); const page=await context.newPage();
+page.on('pageerror',e=>console.log('PAGEERR',String(e).slice(0,300))); page.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.log('CONSOLE',m.type(),m.text().slice(0,260))}); page.on('response',r=>{if(r.status()>=400)console.log('HTTP',r.status(),r.url())});
+await page.goto('http://127.0.0.1:8787/',{waitUntil:'domcontentloaded',timeout:60000}); await page.waitForTimeout(6000);
+console.log('TITLE',await page.title(),'LANG',await page.evaluate(()=>document.documentElement.lang)); console.log('API',await page.evaluate(()=>({v:window.__orefarerZH?.version,lang:window.__orefarerZH?.language,stats:window.__orefarerZH?.getStats(),len:document.body.innerText.length}))); console.log('BODY\n'+(await page.locator('body').innerText()).slice(0,2400));
+fs.mkdirSync('recon/local',{recursive:true}); await page.screenshot({path:'recon/local/smoke.png'}); fs.writeFileSync('recon/local/smoke.txt',await page.locator('body').innerText()); await browser.close();

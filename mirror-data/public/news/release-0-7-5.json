@@ -1,0 +1,7 @@
+{
+  "id": "release-0-7-5",
+  "title": "0.7.5 Release Notes",
+  "publishedAt": 1796024342000,
+  "previewHtml": "<h1>0.7.5 Release Notes</h1>\n<p>This patch adds skill training manuals and lets you collect finished refining and printing jobs in batches.</p>",
+  "html": "<h1>0.7.5 Release Notes</h1>\n<p>This patch adds skill training manuals and lets you collect finished refining and printing jobs in batches.</p>\n<ul><li>Full stations now sell Printer Manuals for 5,000 credits and Fabricator Manuals for 10,000 credits. You can also trade them on the market. This is HALF PRICE compared to 0.8 relase. This is to prepare you for tier restrictions where you need lvl 10/20/30 fabrication and printing for T2/T3/T4 fabrications/prints.</li><li>Queue a manual in Printing or Fabricating, then dock and collect it after three hours to earn 300 XP in the matching skill. You can travel while training. Each pilot can train with one manual at a time per station.</li><li>When a finished refining or printing job exceeds your available station storage, you can collect what fits and pick up the rest later. You earn the job rewards on the final pickup.</li><li>You can now choose Buy or Sell before selecting a market product.</li><li>Slingshots now wait for you to choose a destination.</li><li>Fixed tutorial steps that could get stuck while refining, tracking the Copper Mining Laser recipe, or queuing a Structural Frame.</li></ul>"
+}

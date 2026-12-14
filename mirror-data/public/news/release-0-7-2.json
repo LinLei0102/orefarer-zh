@@ -1,0 +1,7 @@
+{
+  "id": "release-0-7-2",
+  "title": "0.7.2 Patch Notes",
+  "publishedAt": 1795553280000,
+  "previewHtml": "<h1>0.7.2 Patch Notes</h1>\n<p>Patch version 0.7.2 was released with several changes, see the changelog here</p>",
+  "html": "<h1>0.7.2 Patch Notes</h1>\n<p>Patch version 0.7.2 was released with several changes, see the changelog here</p>\n<ul><li>The map now has three zoom levels.</li><li>Reworked the Ships page.</li><li>Reworked the Stations page.</li><li>Clicking a station or outpost icon on the map now opens its details beside the icon.</li><li>The Fabrication page now has a tier filter and a category dropdown.</li><li>Clicking an item in the top navigation opens its window. Click it again to close it.</li><li>Fixed two potential crashes when the Atlas had multiple utility slots filled.</li><li>The Slingshot window now shows nearby stations.</li><li>You can now remove individual items from a tracked recipe.</li><li>Hauler Drones can now use Nearest Station as their destination.</li><li>Ships now fly under stations on the map so you can click a station even when a ship overlaps it.</li><li>When you refuel a Porter or Boomerang, the refuelling control now defaults to the maximum amount.</li><li>If a Boomerang or Porter has too little fuel for the return trip, it now refuels automatically when you deploy it.</li></ul>"
+}

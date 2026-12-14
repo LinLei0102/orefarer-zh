@@ -1,0 +1,2 @@
+import fs from 'node:fs';const s=fs.readFileSync('recon/index-CimZglF5.js','utf8');
+for(const q of ['Wallet: ','Silver Coins.','% recovery',' capacity']){let i=-1,n=0;while((i=s.indexOf(q,i+1))>=0&&n<8){console.log('\n###',q,i,'\n',s.slice(Math.max(0,i-220),i+260));n++;}}

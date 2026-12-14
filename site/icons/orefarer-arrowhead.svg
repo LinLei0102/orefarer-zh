@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="220" viewBox="0 0 344 220" role="img" aria-labelledby="title desc">
+  <title id="title">Arrowhead ship marker</title>
+  <desc id="desc">A right-facing ship with a narrow central fuselage, long swept wings and a pointed bow, matching the existing Orefarer marker canvas.</desc>
+  <path fill="#d7eee0" fill-rule="evenodd" d="
+    M0 91 12 80h8v60h-8L0 129Z
+    M28 70h44v80H40l-12-12Z
+    M80 78h108v64H80Z
+    M88 0h21l95 66h-32L123 34v34H88Z
+    M88 152h35v34l49-32h32L109 220H88Z
+    M196 78l25-18h34l89 50-89 50h-34l-25-18Z
+    M104 89h43v8h-43Z
+    M104 123h43v8h-43Z
+    M228 78h21l28 16h-49Z
+    M228 126h49l-28 16h-21Z
+    M307 105l9 5-9 5Z
+  "/>
+</svg>

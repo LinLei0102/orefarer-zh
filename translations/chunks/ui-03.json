@@ -1,0 +1,1690 @@
+[
+  {
+    "source": "% of one full Nuclear Fuel Cartridge per distance per Bee, drawn from the carrier’s Fuel slots. Mining uses no fuel.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% quality",
+    "hints": [
+      "dict:client.stationMarket.quality2"
+    ]
+  },
+  {
+    "source": "% quality)",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% recovery",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "% speed; power shared by ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% total charge",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "%). Alloy quality is lower when either deposit’s yield differs from its expected percentage.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "%). Secondary material: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "+ lane",
+    "hints": [
+      "dict:client.stationJobs.addLane"
+    ]
+  },
+  {
+    "source": "+1 percentage point of ship scrapping recovery per rank, from 30% up to 75%. The recovery percentage is also the chance to recover its blueprint.",
+    "hints": [
+      "dict:shared.talents.scrapHandler.description"
+    ]
+  },
+  {
+    "source": "+1 personal contract slot per rank.",
+    "hints": [
+      "dict:shared.talents.contractSpecialist.description"
+    ]
+  },
+  {
+    "source": "+100% base Fuel capacity · +10% travel time",
+    "hints": [
+      "dict:client.inventorySlots.auxiliaryFuelTankStats"
+    ]
+  },
+  {
+    "source": "+2 capacity in your wallet per rank.",
+    "hints": [
+      "dict:shared.talents.walletCapacity.description"
+    ]
+  },
+  {
+    "source": "+2.5% drone flying speed per rank.",
+    "hints": [
+      "dict:shared.talents.droneOperator.description"
+    ]
+  },
+  {
+    "source": "+2.5% ship flying speed per rank.",
+    "hints": [
+      "dict:shared.talents.piloting.description"
+    ]
+  },
+  {
+    "source": "+2% blueprint copying, specialization and next-tier blueprint processing speed per rank.",
+    "hints": [
+      "dict:shared.talents.blueprintEngineer.description"
+    ]
+  },
+  {
+    "source": "+2% Carbon mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.carbonMiner.description"
+    ]
+  },
+  {
+    "source": "+2% component printing processing speed per rank.",
+    "hints": [
+      "dict:shared.talents.printer.description"
+    ]
+  },
+  {
+    "source": "+2% Copper mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.copperMiner.description"
+    ]
+  },
+  {
+    "source": "+2% fabrication processing speed per rank.",
+    "hints": [
+      "dict:shared.talents.fabricator.description"
+    ]
+  },
+  {
+    "source": "+2% Gold mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.goldMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Iron mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.ironMiner.description"
+    ]
+  },
+  {
+    "source": "+2% mining output per second per rank for Steel, Titanium Steel, Bronze, Cupronickel, Invar and Silicarb.",
+    "hints": [
+      "dict:shared.talents.veyranAlloyMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Nickel mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.nickelMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Porter and Boomerang cargo capacity per rank.",
+    "hints": [
+      "dict:shared.talents.shuttlePacking.description"
+    ]
+  },
+  {
+    "source": "+2% refining processing speed per rank.",
+    "hints": [
+      "dict:shared.talents.refiner.description"
+    ]
+  },
+  {
+    "source": "+2% shipyard construction and scrapping processing speed per rank.",
+    "hints": [
+      "dict:shared.talents.shipwright.description"
+    ]
+  },
+  {
+    "source": "+2% Silicon mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.siliconMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Silver mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.silverMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Tin mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.tinMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Titanium mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.titaniumMiner.description"
+    ]
+  },
+  {
+    "source": "+2% Uranium mining output per second per rank.",
+    "hints": [
+      "dict:shared.talents.uraniumMiner.description"
+    ]
+  },
+  {
+    "source": "+4% drone carrying capacity per rank.",
+    "hints": [
+      "dict:shared.talents.droneLogistics.description"
+    ]
+  },
+  {
+    "source": "+5 open market orders per station per rank.",
+    "hints": [
+      "dict:shared.talents.marketeer.description"
+    ]
+  },
+  {
+    "source": "+5% capacity in each private station-storage slot per rank.",
+    "hints": [
+      "dict:shared.talents.tetrisMaster.description"
+    ]
+  },
+  {
+    "source": "+5% contract credit and product rewards per rank.",
+    "hints": [
+      "dict:shared.talents.contractNegotiator.description"
+    ]
+  },
+  {
+    "source": "+5% ship cargo capacity per rank.",
+    "hints": [
+      "dict:shared.talents.cargoManagement.description"
+    ]
+  },
+  {
+    "source": "</h1><p>Model: ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "</h3><div class=\"wiki-recipe-table\"><table><thead><tr><th scope=\"col\">Output</th><th scope=\"col\">Full recipe</th></tr></thead><tbody>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "</h3><ul class=\"wiki-index\">",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<a href=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "<a href=\"#",
+    "hints": [
+      "bundle:99,99"
+    ]
+  },
+  {
+    "source": "<button type=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "<div class=\"news-table-scroll\" role=\"region\" aria-label=\"",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "<h1 id=\"",
+    "hints": [
+      "bundle:99,99"
+    ]
+  },
+  {
+    "source": "<h2>Recipe</h2><div class=\"wiki-recipe-table\"><table><thead><tr><th scope=\"col\">Item</th><th scope=\"col\">Quantity</th></tr></thead><tbody>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<hr />",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "<img src=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "<p>Alternatively, choose Create next-tier blueprint from ship",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Build at a Shipyard",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Choose Specialize blueprint under Shipyard → Blueprints",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Integrated drive · ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>NPCs do not sell this blueprint. Check the Market for player offers or make it at a Shipyard.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>NPCs sell this blueprint through the Market at Shipyards that build this model. Player offers may also be available.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Pilots with storage access can operate up to four Porters, Boomerangs and Tenders combined here. Docked craft, incoming relocations and craft due back count. Recovering the station diverts them to the nearest NPC station.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>The Make a blueprint guide explains copying, specialization and next-tier blueprint creation.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Under Shipyard → Blueprints, choose Create blueprint from ship, shuttle or deployable",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Use a ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<p>Use an Ice-compatible mining laser on a discovered derelict to collect scrap at your Ice mining rate. The supply is unlimited for 24 hours after discovery.</p><h2>Refining</h2><p>Take the scrap to a regular refinery to recover a mix of raw ores at 50% quality. Common ores make up a larger share. Each ore’s yield rounds down to the nearest 0.1 m³, so a small batch may yield only the most common ores. The refinery previews the amounts before you queue the job.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<strong>Blueprint specialization</strong> · ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<strong>Powers</strong> · ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<th scope=\"",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "<tr><th scope=\"row\">",
+    "hints": [
+      "bundle:99,99"
+    ]
+  },
+  {
+    "source": "<ul class=\"wiki-index\">",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "<ul class=\"wiki-recipe-inputs\">",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "=; Max-Age=0",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "1 deployable output",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "1 hour",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "1 ship output",
+    "hints": [
+      "dict:client.shipOperations.label1ShipOutput"
+    ]
+  },
+  {
+    "source": "10 free lane activations",
+    "hints": [
+      "dict:pro.perkCards.5.title"
+    ]
+  },
+  {
+    "source": "100 bonus standing + 2 Silver Coins",
+    "hints": [
+      "dict:dailyTasks.boardReward"
+    ]
+  },
+  {
+    "source": "2 girls 1 cup",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "2× cargo depth · +50% travel time",
+    "hints": [
+      "dict:client.inventorySlots.label2CargoDepth50TravelTime"
+    ]
+  },
+  {
+    "source": "24 hours",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "30 days",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "3D PRINTERS",
+    "hints": [
+      "dict:client.stationFacilityButtons.label3dPrinters"
+    ]
+  },
+  {
+    "source": "5 highest quality",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "50 m³ cargo · 5 m³ Liquid Hydrogen or Methane · 60s per distance · 0.05 m³ per distance",
+    "hints": [
+      "dict:deliveryDrones.summary"
+    ]
+  },
+  {
+    "source": "7 days",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "7-day streak",
+    "hints": [
+      "dict:dailyTasks.streak"
+    ]
+  },
+  {
+    "source": "A ban change is already in progress for this account.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "A basic mining ship that can equip one mining laser of your choice.",
+    "hints": [
+      "dict:shared.ships.delverDescription"
+    ]
+  },
+  {
+    "source": "A bill is open. This activity builds toward the following bill.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "A cargo hauler with double-depth cargo slots for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "A cargo hauler with three utility slots. Fit Cargo Expansions to carry more in each cargo slot.",
+    "hints": [
+      "dict:shared.ships.atlasDescription"
+    ]
+  },
+  {
+    "source": "A contract may offer a material you need as a reward. Unfinished offers rotate on schedule while you’re away. Delivered slots refill at the next half-hour. Check the **Market** too. You may find refined material ready to use, or ore you can refine yourself.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "A fueled Claim Anchor reserves this asteroid’s mining access for you and invited players.",
+    "hints": [
+      "dict:client.claimControls.aFueledClaimAnchorReservesThisAsteroid"
+    ]
+  },
+  {
+    "source": "A heavy transport for building and expanding player bases. Its dedicated cradle carries one module at a time. Deploy a station to establish a base, then bring additional modules to expand it.",
+    "hints": [
+      "dict:shared.ships.pioneerDescription"
+    ]
+  },
+  {
+    "source": "A light mining ship with an integrated engine, one 50 m³ cargo slot and one mining laser mount. The Dart can be packaged.",
+    "hints": [
+      "dict:shared.ships.dartDescription"
+    ]
+  },
+  {
+    "source": "A mining carrier with a bay for two Bees. Fabricate and install them separately, then deploy them to mine asteroids and bring ore back to your ship. Each Bee can work a different asteroid while you pilot the carrier nearby.",
+    "hints": [
+      "dict:shared.ships.swarmkeeperDescription"
+    ]
+  },
+  {
+    "source": "A mining ship with a large ore hold. Equip one mining laser of your choice. Its hold carries raw ore, ice and packaged Wayfarers.",
+    "hints": [
+      "dict:shared.ships.narwhalDescription"
+    ]
+  },
+  {
+    "source": "A mining ship with two unpowered laser mounts. Run one laser at full speed or mine two deposits at once with each laser at half speed.",
+    "hints": [
+      "dict:shared.ships.veinseekerDescription"
+    ]
+  },
+  {
+    "source": "A new ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": "A new version is required. Refresh to update.",
+    "hints": [
+      "dict:client.mapView.updateRequired"
+    ]
+  },
+  {
+    "source": "A refueling bill is open.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "A resupply bill is open. No new bill can open until it closes.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "A reusable courier shuttle that delivers up to ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "A reusable refueling shuttle. Launch it from a station to deliver up to five fuel cartridges to your active ship. It returns to the launch station with any cartridges your ship could not accept.",
+    "hints": [
+      "dict:shared.ships.tenderDescription"
+    ]
+  },
+  {
+    "source": "A reusable shuttle that carries up to ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "A single-seat ship for personal travel. Its built-in drive runs without fuel cartridges. It has no cargo hold.",
+    "hints": [
+      "dict:shared.ships.wayfarerDescription"
+    ]
+  },
+  {
+    "source": "A slot cannot hold the swapped stack.",
+    "hints": [
+      "dict:shared.transferSlots.aSlotCannotHoldTheSwappedStack"
+    ]
+  },
+  {
+    "source": "A slot changed. Drag the stack again to confirm dumping.",
+    "hints": [
+      "dict:shared.dumpSlot.aSlotChangedDragTheStackAgain"
+    ]
+  },
+  {
+    "source": "Ability to add a glow effect to your ship.",
+    "hints": [
+      "dict:pro.perkCards.2.description"
+    ]
+  },
+  {
+    "source": "Aboard ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error fullscreenChange fullscreenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "About daily tasks",
+    "hints": [
+      "dict:dailyTasks.help"
+    ]
+  },
+  {
+    "source": "about:blank",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Accepted goods",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Access",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ACCESS KEY",
+    "hints": [
+      "dict:client.main.accessKey"
+    ]
+  },
+  {
+    "source": "Access key copied. Keep it secret.",
+    "hints": [
+      "dict:client.worldPages.accessKeyCopiedKeepItSecret"
+    ]
+  },
+  {
+    "source": "Access key not recognized on this server. Check the key and try again.",
+    "hints": [
+      "dict:client.main.accessKeyNotRecognizedOnThisServer"
+    ]
+  },
+  {
+    "source": "Access to aditional banner borders.",
+    "hints": [
+      "dict:pro.perkCards.0.description"
+    ]
+  },
+  {
+    "source": "Accumulated rent due: ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Accumulating",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ACKNOWLEDGE ORDERS",
+    "hints": [
+      "dict:shared.tutorial.acknowledgeOrders"
+    ]
+  },
+  {
+    "source": "Action",
+    "hints": [
+      "dict:common.labels.action"
+    ]
+  },
+  {
+    "source": "action-progress-track cargo-slot-progress",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "action-progress-track station-job-progress",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Actions",
+    "hints": [
+      "dict:client.shipOperations.actionsColumn"
+    ]
+  },
+  {
+    "source": "Activate a token for 30 days of Pro, keep it for later, or trade it on the market.",
+    "hints": [
+      "dict:pro.tokenDetail"
+    ]
+  },
+  {
+    "source": "Activate this lane for 24 hours with Pro. ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "active",
+    "hints": [
+      "dict:stationPhases.active"
+    ]
+  },
+  {
+    "source": "Active",
+    "hints": [
+      "dict:states.active"
+    ]
+  },
+  {
+    "source": "Active players",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Active Pro membership required.",
+    "hints": [
+      "dict:pro.activeRequired"
+    ]
+  },
+  {
+    "source": "Activity",
+    "hints": [
+      "bundle:86,91,95"
+    ]
+  },
+  {
+    "source": "Actuator",
+    "hints": [
+      "dict:shared.recipes.actuator"
+    ]
+  },
+  {
+    "source": "ADD",
+    "hints": [
+      "dict:client.claimControls.add"
+    ]
+  },
+  {
+    "source": "Add another private lane for this facility for ",
+    "hints": [
+      "dict:client.stationJobs.rentalDescription"
+    ]
+  },
+  {
+    "source": "Add credits",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Add credits to ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Add email",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Add fabricating lanes",
+    "hints": [
+      "dict:shared.notificationCopy.addFabricatingLanes"
+    ]
+  },
+  {
+    "source": "ADD FABRICATION",
+    "hints": [
+      "dict:client.stationPages.addFabrication"
+    ]
+  },
+  {
+    "source": "ADD LIQUID HYDROGEN · m³",
+    "hints": [
+      "dict:client.claimControls.addFuelM"
+    ]
+  },
+  {
+    "source": "ADD NUCLEAR FUEL CARTRIDGES",
+    "hints": [
+      "dict:client.radarControls.addFuelCartridges"
+    ]
+  },
+  {
+    "source": "ADD PLAYER",
+    "hints": [
+      "dict:client.claimControls.addPlayer"
+    ]
+  },
+  {
+    "source": "ADD PRINT",
+    "hints": [
+      "dict:client.stationPages.addPrint"
+    ]
+  },
+  {
+    "source": "Add printing lanes",
+    "hints": [
+      "dict:shared.notificationCopy.addPrintingLanes"
+    ]
+  },
+  {
+    "source": "Add Pro tokens",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Add Pro tokens to ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ADD REFINING",
+    "hints": [
+      "dict:client.stationPages.addRefining"
+    ]
+  },
+  {
+    "source": "Add refining lanes",
+    "hints": [
+      "dict:shared.notificationCopy.addRefiningLanes"
+    ]
+  },
+  {
+    "source": "Add this subscription token to your wallet, then redeem it in the Pro tab for 30 days of Pro.",
+    "hints": [
+      "dict:pro.inventoryTokenHelp"
+    ]
+  },
+  {
+    "source": "Add to blueprint hold",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "Add to wallet",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "Adds 10,000 m³ of storage to your station.",
+    "hints": [
+      "dict:client.shipOperations.deployableDescriptions.deployable_storage_unit"
+    ]
+  },
+  {
+    "source": "Adds 100% extra fuel cartridge capacity (all types) and adds 10% travel time per tank. Heavy Hauler does not reduce this penalty. Requires a matching T",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Adds a dedicated ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Adds a market with player orders and Directorate standing orders.",
+    "hints": [
+      "dict:client.communalProjects.addsAMarketWithPlayerOrdersAnd"
+    ]
+  },
+  {
+    "source": "Adds a shared lane for refining mined alloy ore at half normal speed.",
+    "hints": [
+      "dict:client.shipOperations.deployableDescriptions.deployable_veyra_alloy_refinery"
+    ]
+  },
+  {
+    "source": "Adds a shared lane for standard refining recipes at half normal speed.",
+    "hints": [
+      "dict:client.shipOperations.deployableDescriptions.deployable_refinery"
+    ]
+  },
+  {
+    "source": "Adds five private slots per player.",
+    "hints": [
+      "dict:client.communalProjects.addsFivePrivateSlotsPerPlayer"
+    ]
+  },
+  {
+    "source": "Adds five shared fabrication lanes.",
+    "hints": [
+      "dict:client.communalProjects.addsFiveSharedFabricationLanes"
+    ]
+  },
+  {
+    "source": "Adds five shared printing lanes.",
+    "hints": [
+      "dict:client.communalProjects.addsFiveSharedPrintingLanes"
+    ]
+  },
+  {
+    "source": "Adds ship construction and home designation.",
+    "hints": [
+      "dict:client.communalProjects.addsAShipyardHomeDesignationAndSpare"
+    ]
+  },
+  {
+    "source": "Adds two shared processing lanes.",
+    "hints": [
+      "dict:client.communalProjects.addsTwoSharedProcessingLanes"
+    ]
+  },
+  {
+    "source": "Admin",
+    "hints": [
+      "dict:settings.keyActions.admin"
+    ]
+  },
+  {
+    "source": "Admin credit grant",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Admin pages",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Administration",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Admins cannot be blocked.",
+    "hints": [
+      "dict:settings.adminBlockProtected"
+    ]
+  },
+  {
+    "source": "Advanced components",
+    "hints": [
+      "dict:client.stationJobs.advancedComponents"
+    ]
+  },
+  {
+    "source": "Aegis",
+    "hints": [
+      "dict:server.stationNames.aegis"
+    ]
+  },
+  {
+    "source": "After seven days, any goods left here transfer to the station owner.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Airlock",
+    "hints": [
+      "dict:shared.stationEquipment.airlock"
+    ]
+  },
+  {
+    "source": "alabama hot pocket",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "alaskan pipeline",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "All",
+    "hints": [
+      "dict:client.shipOperations.allOres",
+      "dict:client.stationJobs.all",
+      "dict:client.stationJobs.allLaserFuel"
+    ]
+  },
+  {
+    "source": "All 10 tasks complete",
+    "hints": [
+      "dict:dailyTasks.bonusEarned"
+    ]
+  },
+  {
+    "source": "All articles",
+    "hints": [
+      "dict:news.back"
+    ]
+  },
+  {
+    "source": "All categories",
+    "hints": [
+      "dict:client.fleetDirectory.allCategories",
+      "dict:client.stationJobs.allCategories",
+      "dict:client.inventoryDirectory.allCategories"
+    ]
+  },
+  {
+    "source": "All discoveries",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "All factions",
+    "hints": [
+      "dict:client.stationsDirectory.allFactions"
+    ]
+  },
+  {
+    "source": "All four posts are supplied. Only Radio Receivers and Radio Transmitters accept overflow until the stage deadline.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "All materials",
+    "hints": [
+      "dict:client.mapView.allMaterials"
+    ]
+  },
+  {
+    "source": "All other browsers have been signed out.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "All products",
+    "hints": [
+      "dict:client.marketProductPicker.allProducts"
+    ]
+  },
+  {
+    "source": "All qualities",
+    "hints": [
+      "dict:client.stationMarket.allQualities"
+    ]
+  },
+  {
+    "source": "All resources delivered. Construction is underway.",
+    "hints": [
+      "dict:client.shipOperations.allResourcesDeliveredConstructionIsUnderwayAnd"
+    ]
+  },
+  {
+    "source": "All specialities",
+    "hints": [
+      "dict:client.stationsDirectory.allSpecialties"
+    ]
+  },
+  {
+    "source": "All stations",
+    "hints": [
+      "dict:client.fleetDirectory.allStations",
+      "dict:client.inventoryDirectory.allStations"
+    ]
+  },
+  {
+    "source": "All tiers",
+    "hints": [
+      "dict:client.fleetDirectory.allTiers",
+      "dict:client.stationJobs.allTiers"
+    ]
+  },
+  {
+    "source": "Allow clipboard access and try again.",
+    "hints": [
+      "dict:client.worldPages.couldNotCopySkills"
+    ]
+  },
+  {
+    "source": "Allowance (m³)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Alloy",
+    "hints": [
+      "dict:client.stationJobs.alloy"
+    ]
+  },
+  {
+    "source": "Alloys",
+    "hints": [
+      "dict:client.marketSelection.alloys"
+    ]
+  },
+  {
+    "source": "Already here.",
+    "hints": [
+      "dict:server.store.alreadyHere"
+    ]
+  },
+  {
+    "source": "Already renting this private lane. Purchase again after expiry.",
+    "hints": [
+      "dict:client.stationJobs.rentalAlreadyActive"
+    ]
+  },
+  {
+    "source": "Alt",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "Amber Dust",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Amber Flare",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Amount",
+    "hints": [
+      "dict:common.labels.amount"
+    ]
+  },
+  {
+    "source": "AMOUNT · m³",
+    "hints": [
+      "dict:client.stationJobs.amountM"
+    ]
+  },
+  {
+    "source": "AMOUNT (cartridges)",
+    "hints": [
+      "dict:shared.poweredMining.amountCartridges"
+    ]
+  },
+  {
+    "source": "AMOUNT (items)",
+    "hints": [
+      "dict:inventory.labels.amountItems"
+    ]
+  },
+  {
+    "source": "AMOUNT (m³)",
+    "hints": [
+      "dict:client.main.amountM"
+    ]
+  },
+  {
+    "source": "AMOUNT m³",
+    "hints": [
+      "dict:client.playerStations.amountM"
+    ]
+  },
+  {
+    "source": "Amount slider",
+    "hints": [
+      "dict:client.stationJobs.amountSlider"
+    ]
+  },
+  {
+    "source": "An Earth-sized world with broad oceans, rugged continents and scattered island chains. Mountain ranges divide green lowlands from dry interiors, while an elongated inland sea cuts deep into one continent. In the north, Storm Ian spirals above the open water.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Anchor",
+    "hints": [
+      "dict:server.stationNames.anchor"
+    ]
+  },
+  {
+    "source": "anchor:",
+    "hints": [
+      "bundle:147,147,147"
+    ]
+  },
+  {
+    "source": "Animation",
+    "hints": [
+      "bundle:93,93,93"
+    ]
+  },
+  {
+    "source": "AnimationEnd",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "AnimationEvent",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "AnimationIteration",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "animationIterationCount aspectRatio borderImageOutset borderImageSlice borderImageWidth boxFlex boxFlexGroup boxOrdinalGroup columnCount columns flex flexGrow flexPositive flexShrink flexNegative flexOrder gridArea gridRow gridRowEnd gridRowSpan gridRowStart gridColumn gridColumnEnd gridColumnSpan gridColumnStart fontWeight lineClamp lineHeight opacity order orphans scale tabSize widows zIndex zoom fillOpacity floodOpacity stopOpacity strokeDasharray strokeDashoffset strokeMiterlimit strokeOpacity strokeWidth MozAnimationIterationCount MozBoxFlex MozBoxFlexGroup MozLineClamp msAnimationIterationCount msFlex msZoom msFlexGrow msFlexNegative msFlexOrder msFlexPositive msFlexShrink msGridColumn msGridColumnSpan msGridRow msGridRowSpan WebkitAnimationIterationCount WebkitBoxFlex WebKitBoxFlexGroup WebkitBoxOrdinalGroup WebkitColumnCount WebkitColumns WebkitFlex WebkitFlexGrow WebkitFlexPositive WebkitFlexShrink WebkitLineClamp",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "AnimationStart",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "Another project occupies your shipyard slot at this station.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Aphelion",
+    "hints": [
+      "dict:server.stationNames.aphelion"
+    ]
+  },
+  {
+    "source": "Apply ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Applying…",
+    "hints": [
+      "dict:client.talents.applying"
+    ]
+  },
+  {
+    "source": "Apprentice",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Approaching the job limit. ",
+    "hints": [
+      "dict:client.stationJobs.approachingJobLimit"
+    ]
+  },
+  {
+    "source": "Arc",
+    "hints": [
+      "dict:server.slingshotNames.names.1",
+      "dict:server.stationNames.arc"
+    ]
+  },
+  {
+    "source": "Are you sure you want to move your home to ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Are you sure you want to sell ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Area",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Area near",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Array",
+    "hints": [
+      "dict:shared.stationNames.array"
+    ]
+  },
+  {
+    "source": "ARRIVING IN",
+    "hints": [
+      "dict:client.travelControls.arrivingIn"
+    ]
+  },
+  {
+    "source": "Arriving in ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Arrow",
+    "hints": [
+      "dict:server.slingshotNames.names.0"
+    ]
+  },
+  {
+    "source": "ArrowDown",
+    "hints": [
+      "bundle:86,86,93"
+    ]
+  },
+  {
+    "source": "Arrowhead",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "ArrowLeft",
+    "hints": [
+      "bundle:86,86,93"
+    ]
+  },
+  {
+    "source": "ArrowRight",
+    "hints": [
+      "bundle:86,86,93"
+    ]
+  },
+  {
+    "source": "ArrowUp",
+    "hints": [
+      "bundle:86,86,93"
+    ]
+  },
+  {
+    "source": "ass monkey",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "assets/canvas-line-chart-CS1R1vp4.js",
+    "hints": [
+      "bundle:1"
+    ]
+  },
+  {
+    "source": "assets/canvas-line-chart-DRl4Z0XL.css",
+    "hints": [
+      "bundle:1"
+    ]
+  },
+  {
+    "source": "assets/mobile-launch-DnThlPO1.js",
+    "hints": [
+      "bundle:1"
+    ]
+  },
+  {
+    "source": "assets/mobile-push-B5vOTH-T.js",
+    "hints": [
+      "bundle:1"
+    ]
+  },
+  {
+    "source": "Asteroid",
+    "hints": [
+      "dict:map.labels.asteroid"
+    ]
+  },
+  {
+    "source": "Asteroid claim anchor",
+    "hints": [
+      "dict:client.claimControls.asteroidClaimAnchor"
+    ]
+  },
+  {
+    "source": "ASTEROID DETAILS",
+    "hints": [
+      "dict:client.asteroidSummary.asteroidDetails"
+    ]
+  },
+  {
+    "source": "Asteroid Discoveries",
+    "hints": [
+      "dict:navigation.discoveries"
+    ]
+  },
+  {
+    "source": "Asteroid discovery purchase",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Asteroid discovery reward",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Asteroid expired · collect your anchor for reuse.",
+    "hints": [
+      "dict:client.claimControls.asteroidExpiredCollectYourAnchorForReuse"
+    ]
+  },
+  {
+    "source": "Asteroid Survey Radar",
+    "hints": [
+      "dict:shared.recipes.asteroidSurveyRadar"
+    ]
+  },
+  {
+    "source": "asteroid-material-details status",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "asteroid:",
+    "hints": [
+      "bundle:94,95,147"
+    ]
+  },
+  {
+    "source": "Asteroids discovered",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Astral",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.0",
+      "dict:server.stationNames.astral"
+    ]
+  },
+  {
+    "source": "At a station, equip a laser that can mine the ore you need. Leave room for the ore in your cargo hold.",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "At ship",
+    "hints": [
+      "dict:client.shipOperations.atShip"
+    ]
+  },
+  {
+    "source": "Atlas",
+    "hints": [
+      "dict:shared.ships.haulingShip"
+    ]
+  },
+  {
+    "source": "auto erotic",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Auto Launch",
+    "hints": [
+      "dict:client.shipOperations.autoLaunch"
+    ]
+  },
+  {
+    "source": "Auto Launch requires a T4 Drone Bay.",
+    "hints": [
+      "dict:server.storeShips.autoLaunchRequiresT4"
+    ]
+  },
+  {
+    "source": "Auto select crafting input",
+    "hints": [
+      "dict:settings.autoSelectCraftingInput"
+    ]
+  },
+  {
+    "source": "Auto-read",
+    "hints": [
+      "dict:client.notifications.autoRead"
+    ]
+  },
+  {
+    "source": "Auxiliary Fuel Tank tier must match the ship tier.",
+    "hints": [
+      "dict:shared.equipment.auxiliaryFuelTankTierMustMatch"
+    ]
+  },
+  {
+    "source": "Available",
+    "hints": [
+      "dict:common.labels.available"
+    ]
+  },
+  {
+    "source": "AVAILABLE CREDITS",
+    "hints": [
+      "dict:client.stationMarket.availableCredits"
+    ]
+  },
+  {
+    "source": "Available from the start",
+    "hints": [
+      "dict:banners.instantReason"
+    ]
+  },
+  {
+    "source": "Available project goods",
+    "hints": [
+      "dict:client.communalProjects.availableProjectGoods"
+    ]
+  },
+  {
+    "source": "Available Talent Points",
+    "hints": [
+      "dict:client.talents.available"
+    ]
+  },
+  {
+    "source": "Available until the contract tutorial step is complete",
+    "hints": [
+      "dict:client.stationPages.tutorialContractExpiry"
+    ]
+  },
+  {
+    "source": "Awaiting connection",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Awaiting enough activity to qualify.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Awarded for contributing to the Strange Relic investigation",
+    "hints": [
+      "dict:banners.relicBannerRequirement"
+    ]
+  },
+  {
+    "source": "Awarded for contributing to the Veyra Slingshot",
+    "hints": [
+      "dict:banners.veyraBannerLabels.slingshot_contribution.reason"
+    ]
+  },
+  {
+    "source": "Awarded for contributing Veyra communication equipment",
+    "hints": [
+      "dict:banners.veyraBannerLabels.communication_contribution.reason"
+    ]
+  },
+  {
+    "source": "Awarded for contributing Veyra observation-post equipment",
+    "hints": [
+      "dict:banners.veyraBannerLabels.observation_contribution.reason"
+    ]
+  },
+  {
+    "source": "Awarded for finishing in the top 30 Veyra contributors",
+    "hints": [
+      "dict:banners.veyraBannerLabels.completion_artwork.reason"
+    ]
+  },
+  {
+    "source": "Awarded for retrieving a Veyra Data Capsule in person",
+    "hints": [
+      "dict:banners.veyraBannerLabels.capsule_retrieval.reason"
+    ]
+  },
+  {
+    "source": "b!+ch",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "b!tch",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "baby batter",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "baby juice",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Back",
+    "hints": [
+      "dict:client.pageGuide.back"
+    ]
+  },
+  {
+    "source": "Back to players",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "BACK TO QUEUE",
+    "hints": [
+      "dict:client.stationJobs.backToQueue"
+    ]
+  },
+  {
+    "source": "Back to username only",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Background Unlocked",
+    "hints": [
+      "dict:banners.backgroundUnlocked"
+    ]
+  }
+]

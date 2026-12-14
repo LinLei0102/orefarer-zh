@@ -1,0 +1,7 @@
+import fs from 'node:fs'; import { parse } from 'node-html-parser';
+const sel='p,li,h1,h2,h3,h4,strong'; const map=new Map(), conflicts=[];
+function addBlocks(origHtml,zhHtml,label){if(!zhHtml)return;const a=parse(origHtml),b=parse(zhHtml);const ae=[a,...a.querySelectorAll(sel)],be=[b,...b.querySelectorAll(sel)];for(let i=0;i<Math.min(ae.length,be.length);i++){const s=ae[i].innerHTML.replace(/\s+/g,' ').trim().replace(/\s*\/>/g,'>'),t=be[i].innerHTML.trim();if(!/[A-Za-z]{2}/.test(s)||!t)continue;if(map.has(s)&&map.get(s).t!==t)conflicts.push({label,s:s.slice(0,140),first:map.get(s).t.slice(0,100),firstLabel:map.get(s).label,next:t.slice(0,100)});else if(!map.has(s))map.set(s,{t,label});}}
+const lore=JSON.parse(fs.readFileSync('translations/source/lore.json','utf8')),lz=JSON.parse(fs.readFileSync('translations/out/lore.zh.json','utf8'));for(const p of lore)addBlocks(p.html,lz[p.id]?.html,'lore/'+p.id);
+const ev=JSON.parse(fs.readFileSync('translations/source/event.json','utf8')),ez=JSON.parse(fs.readFileSync('translations/out/event.zh.json','utf8'));addBlocks(ev.html,ez.html,'event');
+const news=JSON.parse(fs.readFileSync('recon/api-get/news-details.json','utf8')).map(x=>x.article);const nz={};for(const f of fs.readdirSync('translations/out/news').filter(x=>/zh\.json$/.test(x)))Object.assign(nz,JSON.parse(fs.readFileSync('translations/out/news/'+f,'utf8')));for(const a of news)addBlocks(a.html,nz[a.id]?.html,'news/'+a.id);
+console.log(JSON.stringify(conflicts,null,2));

@@ -1,0 +1,15 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const session = JSON.parse(fs.readFileSync('recon/private/session.json','utf8'));
+fs.mkdirSync('recon/ws',{recursive:true});
+const browser = await chromium.launch({headless:true, executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', args:['--no-sandbox']});
+const context = await browser.newContext({viewport:{width:1600,height:1000}, locale:'en-US'});
+await context.addInitScript(s=>localStorage.setItem('infinite-space-mmo-guest',s), JSON.stringify(session));
+const page = await context.newPage();
+let n=0; page.on('websocket', ws=>{ console.log('WS',ws.url()); ws.on('framesent',e=>{fs.writeFileSync(`recon/ws/sent-${n}.txt`,typeof e.payload==='string'?e.payload:Buffer.from(e.payload).toString('utf8'));n++;}); ws.on('framereceived',e=>{const p=typeof e.payload==='string'?e.payload:Buffer.from(e.payload).toString('utf8'); fs.writeFileSync(`recon/ws/recv-${n}.txt`,p); console.log('RECV',n,p.length,p.slice(0,160)); n++;}); ws.on('socketerror',e=>console.log('WSERR',e)); ws.on('close',()=>console.log('WSCLOSE')); });
+page.on('response', async r=>{ const u=new URL(r.url()); if(u.origin==='https://play.orefarer.space'&&u.pathname.startsWith('/api/')){ const ct=r.headers()['content-type']||''; let body=''; try{body=await r.text()}catch{}; console.log('API',r.status(),r.request().method(),u.pathname+u.search,'len',body.length); fs.mkdirSync('recon/api',{recursive:true}); const name=(u.pathname.slice(5).replace(/[^a-z0-9]+/gi,'_')||'root')+'_'+r.request().method()+'_'+r.status(); if(!fs.existsSync('recon/api/'+name+'.txt')) fs.writeFileSync('recon/api/'+name+'.txt',body); }});
+page.on('request', r=>{const u=new URL(r.url()); if(u.pathname.startsWith('/api/')) console.log('REQ',r.method(),u.pathname+u.search, (r.postData()||'').slice(0,300));});
+page.on('console', m=>{if(m.type()==='error')console.log('CONSOLE',m.text().slice(0,200))});
+await page.goto('https://play.orefarer.space/', {waitUntil:'domcontentloaded', timeout:60000});
+await page.waitForTimeout(7000);
+await browser.close();

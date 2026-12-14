@@ -1,0 +1,1690 @@
+[
+  {
+    "source": "Solar",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.1",
+      "dict:server.stationNames.solar"
+    ]
+  },
+  {
+    "source": "Sold",
+    "hints": [
+      "dict:shared.notificationCopy.sold"
+    ]
+  },
+  {
+    "source": "Sort",
+    "hints": [
+      "dict:inventory.actions.sort"
+    ]
+  },
+  {
+    "source": "Sort by",
+    "hints": [
+      "dict:client.stationsDirectory.sort"
+    ]
+  },
+  {
+    "source": "Sort items",
+    "hints": [
+      "dict:client.inventoryDirectory.sortItems"
+    ]
+  },
+  {
+    "source": "Sort shuttle destinations by",
+    "hints": [
+      "dict:settings.shuttleDestinationSort"
+    ]
+  },
+  {
+    "source": "Sort stations",
+    "hints": [
+      "dict:client.inventoryDirectory.sortStations"
+    ]
+  },
+  {
+    "source": "Source in hangar",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "South",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Space",
+    "hints": [
+      "dict:client.fleetDirectory.space"
+    ]
+  },
+  {
+    "source": "Space station",
+    "hints": [
+      "dict:client.coordinateInfo.spaceStation"
+    ]
+  },
+  {
+    "source": "Space Station",
+    "hints": [
+      "dict:stations.labels.spaceStation"
+    ]
+  },
+  {
+    "source": "space.orefarer.play",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Sparkle Night",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Spawned",
+    "hints": [
+      "dict:client.asteroidDetails.spawned"
+    ]
+  },
+  {
+    "source": "Speciality",
+    "hints": [
+      "dict:client.stationsDirectory.specialty"
+    ]
+  },
+  {
+    "source": "Specialization",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "Specialize blueprint",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Specialized outposts only support specialty refining.",
+    "hints": [
+      "dict:shared.communalProjects.specializedOutpostsOnlySupportSpecialtyRefining"
+    ]
+  },
+  {
+    "source": "Speed",
+    "hints": [
+      "dict:droneVariants.speed"
+    ]
+  },
+  {
+    "source": "Spend 1 free respec to recover ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Spire",
+    "hints": [
+      "dict:server.stationNames.spire"
+    ]
+  },
+  {
+    "source": "Split Stack",
+    "hints": [
+      "dict:inventory.actions.splitStack"
+    ]
+  },
+  {
+    "source": "Split stack while moving",
+    "hints": [
+      "dict:settings.keyActions.splitStack"
+    ]
+  },
+  {
+    "source": "splooge moose",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "spread legs",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "St",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Stack actions",
+    "hints": [
+      "dict:inventory.actions.stackActions"
+    ]
+  },
+  {
+    "source": "Stage ends in ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Standing",
+    "hints": [
+      "dict:settings.keyActions.standing",
+      "dict:client.main.standing"
+    ]
+  },
+  {
+    "source": "Standing leaderboard",
+    "hints": [
+      "dict:shared.tutorial.outperformTheOtherReplicants"
+    ]
+  },
+  {
+    "source": "Standing period",
+    "hints": [
+      "dict:client.communalProjects.standingPeriod"
+    ]
+  },
+  {
+    "source": "standing-dialog lore-leaderboard-dialog",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Atlas I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Delver I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Narwhal I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Outpost",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Porter",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Slingshot",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Station",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Veinseeker I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starlit Wayfarer",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Starry Night",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Start",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Start ",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "START ",
+    "hints": [
+      "dict:client.shipOperations.start"
+    ]
+  },
+  {
+    "source": "Start a bill for the current demand now, without waiting for automatic thresholds or the scheduled opening.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Start observation-post resupply",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Start specialization · ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Starting credits",
+    "hints": [
+      "dict:client.creditHistory.startingCredits"
+    ]
+  },
+  {
+    "source": "Starting…",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Station",
+    "hints": [
+      "dict:stations.labels.station",
+      "dict:client.fleetDirectory.station",
+      "dict:client.stationJobs.station"
+    ]
+  },
+  {
+    "source": "Station / deleted player",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Station Control Unit",
+    "hints": [
+      "dict:shared.stationEquipment.stationControlUnit"
+    ]
+  },
+  {
+    "source": "Station emergency repair",
+    "hints": [
+      "dict:client.creditHistory.stationEmergencyRepair"
+    ]
+  },
+  {
+    "source": "Station equipment",
+    "hints": [
+      "dict:client.stationJobs.stationEquipment"
+    ]
+  },
+  {
+    "source": "Station equipment delivered to local maintenance projects. Packed volume: 100 m³.",
+    "hints": [
+      "dict:shared.stationEquipment.maintenanceDescription"
+    ]
+  },
+  {
+    "source": "Station facilities",
+    "hints": [
+      "dict:client.stationFacilityButtons.stationFacilities"
+    ]
+  },
+  {
+    "source": "STATION FEE",
+    "hints": [
+      "dict:client.stationJobs.stationFee"
+    ]
+  },
+  {
+    "source": "STATION FINANCES · ADMIN",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Station fleet",
+    "hints": [
+      "dict:client.shipOperations.stationFleet"
+    ]
+  },
+  {
+    "source": "Station Hull Section",
+    "hints": [
+      "dict:shared.stationEquipment.stationHullSection"
+    ]
+  },
+  {
+    "source": "Station index",
+    "hints": [
+      "dict:client.stationsDirectory.stationIndex"
+    ]
+  },
+  {
+    "source": "Station inventory",
+    "hints": [
+      "dict:deliveryDrones.station"
+    ]
+  },
+  {
+    "source": "Station is outside your discovered area.",
+    "hints": [
+      "dict:client.playerStations.stationIsOutsideYourDiscoveredArea"
+    ]
+  },
+  {
+    "source": "Station Job Complete",
+    "hints": [
+      "dict:shared.notificationCopy.stationJobComplete"
+    ]
+  },
+  {
+    "source": "Station job options",
+    "hints": [
+      "dict:client.stationJobs.stationJobOptions"
+    ]
+  },
+  {
+    "source": "Station jobs",
+    "hints": [
+      "dict:shared.notificationCategories.stationJobs"
+    ]
+  },
+  {
+    "source": "Station Market",
+    "hints": [
+      "dict:shared.stationEquipment.stationMarket"
+    ]
+  },
+  {
+    "source": "Station market settlement is unavailable.",
+    "hints": [
+      "dict:server.market.stationMarketSettlementIsUnavailable"
+    ]
+  },
+  {
+    "source": "Station name",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Station no longer exists",
+    "hints": [
+      "dict:server.stationProduction.stationMissing"
+    ]
+  },
+  {
+    "source": "Station pages",
+    "hints": [
+      "dict:stations.labels.pages"
+    ]
+  },
+  {
+    "source": "Station production fee",
+    "hints": [
+      "dict:client.creditHistory.stationProductionFee"
+    ]
+  },
+  {
+    "source": "Station slot",
+    "hints": [
+      "dict:client.inventorySlots.stationSlot"
+    ]
+  },
+  {
+    "source": "Station storage",
+    "hints": [
+      "dict:inventory.labels.stationStorage"
+    ]
+  },
+  {
+    "source": "Station storage has no room for equipped equipment.",
+    "hints": [
+      "dict:shared.equipment.stationStorageHasNoRoomForEquipped"
+    ]
+  },
+  {
+    "source": "Station storage has no room for the equipped laser.",
+    "hints": [
+      "dict:shared.equipment.stationStorageHasNoRoomForThe"
+    ]
+  },
+  {
+    "source": "Station storage is full. Collected ",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "Station storage needs enough Fuel for this top-up.",
+    "hints": [
+      "dict:deliveryDrones.needFuel"
+    ]
+  },
+  {
+    "source": "Station storage slot is full.",
+    "hints": [
+      "dict:shared.equipment.stationStorageSlotIsFull"
+    ]
+  },
+  {
+    "source": "Station storage slots",
+    "hints": [
+      "dict:client.inventorySlots.stationStorageSlots"
+    ]
+  },
+  {
+    "source": "Station transfer failed. Check storage capacity and docking.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Station treasury transfer",
+    "hints": [
+      "dict:client.creditHistory.stationTreasuryTransfer"
+    ]
+  },
+  {
+    "source": "station-contract station-contract-waiting",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-dialog admin-statistics-dialog",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-dialog base-controls",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-directory-badge station-directory-owned",
+    "hints": [
+      "bundle:147,147,147"
+    ]
+  },
+  {
+    "source": "station-form base-form",
+    "hints": [
+      "bundle:95,95,95"
+    ]
+  },
+  {
+    "source": "station-form base-form base-radar",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-form delivery-drone-form",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "station-form discovery-exchange-form",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-form email-auth-form",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "station-form news-compose broadcast-compose",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-form pro-support-form",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "station-form station-recipe-filters",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "station-form station-recipe-search",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-income admin-player-list",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "station-income admin-player-list admin-trades",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-income admin-player-messages",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-income admin-project-fuel",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-income admin-project-overview",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-inventory-layout project-inventory-layout",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "station-lane-summary status",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-option market-product-trigger",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-production-layout station-production-columns",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "station-production-picker market-book",
+    "hints": [
+      "bundle:95,147"
+    ]
+  },
+  {
+    "source": "station:",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "Stations",
+    "hints": [
+      "dict:settings.keyActions.stations",
+      "dict:stations.labels.stations"
+    ]
+  },
+  {
+    "source": "Stations near the selected destination",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "stations-directory-dialog inventory-directory-dialog",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "stations-directory-filters fleet-directory-filters",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "stations-directory-filters fleet-directory-filters fleet-directory-filters-local",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Statistics for ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Status",
+    "hints": [
+      "dict:navigation.status"
+    ]
+  },
+  {
+    "source": "status action-error project-notice",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "status delivery-drone-warning",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "status lore-notice",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "status project-status-intro",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "status project-top-contributors",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "status ship-engine-name",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "status ship-type",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "StatusBar",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Steel",
+    "hints": [
+      "dict:materials.steel"
+    ]
+  },
+  {
+    "source": "Steel Frame",
+    "hints": [
+      "dict:shared.recipes.steelFrame"
+    ]
+  },
+  {
+    "source": "Stellar",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.3",
+      "dict:server.stationNames.stellar"
+    ]
+  },
+  {
+    "source": "Stellar Crown",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Stop at an asteroid to dispatch a hauling drone.",
+    "hints": [
+      "dict:server.storeShips.dispatchAtAsteroid"
+    ]
+  },
+  {
+    "source": "Stop Bee",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Stop mining",
+    "hints": [
+      "dict:mining.actions.stop"
+    ]
+  },
+  {
+    "source": "Stop mining to perform this action",
+    "hints": [
+      "dict:common.errors.mustStopMining"
+    ]
+  },
+  {
+    "source": "STOP NEARBY",
+    "hints": [
+      "dict:client.infoPanel.stopNearby"
+    ]
+  },
+  {
+    "source": "Stop renting",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Stops when inventory is full.",
+    "hints": [
+      "dict:client.asteroidDetails.stopsWhenInventoryIsFull"
+    ]
+  },
+  {
+    "source": "Storage allowance in cubic metres",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Storage Container",
+    "hints": [
+      "dict:shared.stationEquipment.storageContainer"
+    ]
+  },
+  {
+    "source": "Storage outpost",
+    "hints": [
+      "dict:stations.labels.storageOutpost"
+    ]
+  },
+  {
+    "source": "Storage permissions",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "STORE AT STATION",
+    "hints": [
+      "dict:client.shipOperations.storeAtStation"
+    ]
+  },
+  {
+    "source": "Store home equipment",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "Stored",
+    "hints": [
+      "dict:client.stationJobs.stored"
+    ]
+  },
+  {
+    "source": "Stored / Required",
+    "hints": [
+      "dict:client.stationJobs.storedRequired"
+    ]
+  },
+  {
+    "source": "Stored route exceeds the server simulation speed bound.",
+    "hints": [
+      "dict:server.routeWork.storedRouteExceedsTheServerSimulationSpeed"
+    ]
+  },
+  {
+    "source": "Strange Relic",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Strange Relic Leader",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Strange Relic Participant",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "strap on",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "StrictMode",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "strip club",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Structural Frame",
+    "hints": [
+      "dict:shared.recipes.structuralFrame"
+    ]
+  },
+  {
+    "source": "style doggy",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Subcategory",
+    "hints": [
+      "dict:client.stationJobs.subcategory"
+    ]
+  },
+  {
+    "source": "Submit production dialog",
+    "hints": [
+      "dict:settings.keyActions.submitProduction"
+    ]
+  },
+  {
+    "source": "Submit the order. Compatible orders fill at the existing order’s price. Any unfilled quantity stays under **My Orders**, where you can edit or cancel it.",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Submitting market request…",
+    "hints": [
+      "dict:client.stationMarket.submitting"
+    ]
+  },
+  {
+    "source": "Subscribe · €3.99/month",
+    "hints": [
+      "dict:pro.subscription"
+    ]
+  },
+  {
+    "source": "Subscribe to pro",
+    "hints": [
+      "dict:welcome.subscribeToPro"
+    ]
+  },
+  {
+    "source": "Subscribe to radar · ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Subscribe with Google Play",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Subscription",
+    "hints": [
+      "dict:pro.category"
+    ]
+  },
+  {
+    "source": "Subscription tokens: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Subscription updated.",
+    "hints": [
+      "dict:pro.updated"
+    ]
+  },
+  {
+    "source": "suicide girls",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "sultry women",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Super",
+    "hints": [
+      "dict:settings.metaKeyNames.linux"
+    ]
+  },
+  {
+    "source": "Supplies requested",
+    "hints": [
+      "dict:client.constructionSites.suppliesRequested"
+    ]
+  },
+  {
+    "source": "Supply construction projects. Future game content will tie into this skill.",
+    "hints": [
+      "dict:client.playerStats.skillDescriptions.builder"
+    ]
+  },
+  {
+    "source": "Support Orefarer. Help fund the game and its ongoing development. Orefarer will never become Pay2win or Pay2play and the subscription is 100% optional.",
+    "hints": [
+      "dict:pro.monthlySupport"
+    ]
+  },
+  {
+    "source": "Support will receive both usernames, your description, and both players’ recent chat messages.",
+    "hints": [
+      "dict:pro.reportHistory"
+    ]
+  },
+  {
+    "source": "Supports the ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Suppress toasts",
+    "hints": [
+      "dict:client.notifications.suppressToasts"
+    ]
+  },
+  {
+    "source": "Suppress toasts keeps notifications unread. Auto-read suppresses toasts and marks notifications read automatically while connected.",
+    "hints": [
+      "dict:client.notifications.settingsHint"
+    ]
+  },
+  {
+    "source": "Surge",
+    "hints": [
+      "dict:server.slingshotNames.names.15"
+    ]
+  },
+  {
+    "source": "survey",
+    "hints": [
+      "dict:common.survey"
+    ]
+  },
+  {
+    "source": "Survey ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Survey outdated",
+    "hints": [
+      "dict:client.mapHover.surveyOutdated"
+    ]
+  },
+  {
+    "source": "Survey outdated. Return to resurvey.",
+    "hints": [
+      "dict:client.coordinateInfo.surveyOutdatedReturnToResurvey"
+    ]
+  },
+  {
+    "source": "Surveys tiles within a radius of ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Suspense",
+    "hints": [
+      "bundle:86,91"
+    ]
+  },
+  {
+    "source": "Suspense Fallback",
+    "hints": [
+      "bundle:91"
+    ]
+  },
+  {
+    "source": "SuspenseList",
+    "hints": [
+      "bundle:86,91"
+    ]
+  },
+  {
+    "source": "Swarmkeeper I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "SystemBars",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "T4 mining drone for Swarmkeeper I. Mines ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Tab",
+    "hints": [
+      "bundle:93,95"
+    ]
+  },
+  {
+    "source": "Table",
+    "hints": [
+      "dict:news.table"
+    ]
+  },
+  {
+    "source": "Tachyon",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.15",
+      "dict:server.stationNames.tachyon"
+    ]
+  },
+  {
+    "source": "tainted love",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "takes an object of state variables to update or a function which returns an object of state variables.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "Talent assignments are invalid.",
+    "hints": [
+      "dict:shared.talents.invalidRanks"
+    ]
+  },
+  {
+    "source": "Talents",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "TALENTS",
+    "hints": [
+      "dict:client.talents.tabs.talents"
+    ]
+  },
+  {
+    "source": "Target",
+    "hints": [
+      "dict:deliveryDrones.target"
+    ]
+  },
+  {
+    "source": "Target slot is full.",
+    "hints": [
+      "dict:shared.qualityMerge.targetSlotIsFull"
+    ]
+  },
+  {
+    "source": "Target stored cartridges",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "taste my",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "tea bagging",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Teleport",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Teleport ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Teleport is available while the player is connected.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Teleport moves the current ship immediately and stops travel and mining.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Teleporting…",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Tender I",
+    "hints": [
+      "bundle:94,94,95"
+    ]
+  },
+  {
+    "source": "Tender I cannot be repacked.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tender I docked",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tender I is a remote shuttle.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tender I is underway. Flying farther away will cancel the delivery and return its cargo to the departure station.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tender I requires Drone Operator level 30.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Tender I returning",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Tenders",
+    "hints": [
+      "dict:client.fleetDirectory.tenders"
+    ]
+  },
+  {
+    "source": "Terminal",
+    "hints": [
+      "dict:shared.stationNames.terminal"
+    ]
+  },
+  {
+    "source": "Tetris Master",
+    "hints": [
+      "dict:shared.talents.tetrisMaster.name"
+    ]
+  },
+  {
+    "source": "TextEvent",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "Thanks",
+    "hints": [
+      "dict:shared.tutorial.beginService"
+    ]
+  },
+  {
+    "source": "Thanks to your deliveries, ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "That amount exceeds the available goods or its cargo capacity.",
+    "hints": [
+      "dict:deliveryDrones.exceedsCapacity"
+    ]
+  },
+  {
+    "source": "That name is reserved for a ship model. Choose another name.",
+    "hints": [
+      "dict:shared.ships.reservedShipName"
+    ]
+  },
+  {
+    "source": "The argument must be a React element, but you passed ",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "The basic game flow",
+    "hints": [
+      "dict:shared.tutorial.overviewTitle"
+    ]
+  },
+  {
+    "source": "The billing environment has changed.",
+    "hints": [
+      "dict:pro.changedEnvironment"
+    ]
+  },
+  {
+    "source": "The chart could not be loaded.",
+    "hints": [
+      "dict:client.lineChart.unavailable"
+    ]
+  },
+  {
+    "source": "The configured Stripe price does not match this purchase.",
+    "hints": [
+      "dict:pro.invalidPrice"
+    ]
+  },
+  {
+    "source": "The crew has closed its request for repair supplies.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "the Directorate",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "The Directorate",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "The Directorate has chosen not to pursue ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "The Directorate has withdrawn approval for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "The extra lane expires when the countdown ends. Active jobs finish after expiry. You can rent again after expiry.",
+    "hints": [
+      "dict:client.stationJobs.rentalHover"
+    ]
+  },
+  {
+    "source": "The list option is deprecated, please use includes instead.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "The list shows what this project still needs. You can contribute to any project.\n\nContributing is optional. Click CONTINUE to proceed.",
+    "hints": [
+      "dict:shared.tutorial.projectRequirementsText"
+    ]
+  },
+  {
+    "source": "The observation post at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "The placeHolder option is deprecated, please use replacement instead.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "The regex option is deprecated, please use preSanitize instead.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "The repair window for the Broken Ship at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "The request expired.",
+    "hints": [
+      "dict:pro.expired"
+    ]
+  },
+  {
+    "source": "The resupply project at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "The ship Fuel slot is full.",
+    "hints": [
+      "dict:shared.poweredMining.full"
+    ]
+  },
+  {
+    "source": "The Stripe environment does not match.",
+    "hints": [
+      "dict:pro.invalidEnvironment"
+    ]
+  },
+  {
+    "source": "These are the components needed to fabricate the Copper Mining Laser.\n\nCost shows the required amount. Stored shows what you already have. Choose TRACK to pin the recipe and move on, or choose Continue.",
+    "hints": [
+      "dict:shared.tutorial.usePrintingToMakeTheComponentsListed"
+    ]
+  },
+  {
+    "source": "These are the materials needed to print {componentName}.\n\nCost shows the required amount. Stored shows what you already have. Choose Continue or queue the print.",
+    "hints": [
+      "dict:shared.tutorial.requiredPrintingMaterialsText"
+    ]
+  },
+  {
+    "source": "This ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "This account is banned.",
+    "hints": [
+      "dict:common.errors.accountBanned"
+    ]
+  },
+  {
+    "source": "This allows you to rent the extra production lane 10 times per month, for 24 hours each time, without paying credits.",
+    "hints": [
+      "dict:pro.perkCards.5.description"
+    ]
+  },
+  {
+    "source": "This banner has not been unlocked.",
+    "hints": [
+      "dict:banners.locked"
+    ]
+  },
+  {
+    "source": "This border has not been unlocked.",
+    "hints": [
+      "dict:banners.lockedBorder"
+    ]
+  },
+  {
+    "source": "This communal project is no longer open.",
+    "hints": [
+      "dict:server.communalProjects.thisCommunalProjectIsNoLongerOpen"
+    ]
+  },
+  {
+    "source": "This construction site has no private storage yet.",
+    "hints": [
+      "dict:server.communalProjects.thisConstructionSiteHasNoPrivateStorage"
+    ]
+  },
+  {
+    "source": "This contract is no longer available.",
+    "hints": [
+      "dict:server.contracts.thisContractIsNoLongerAvailable"
+    ]
+  },
+  {
+    "source": "This craft holds one cargo stack. Unload it before changing goods. Raw ore qualities are averaged when loaded.",
+    "hints": [
+      "dict:deliveryDrones.oneStack"
+    ]
+  },
+  {
+    "source": "This deposit is depleted.",
+    "hints": [
+      "dict:client.asteroidDetails.thisDepositIsDepleted"
+    ]
+  },
+  {
+    "source": "This disconnects the player and blocks account access for the selected duration.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "This hull and engine cannot use the selected route.",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "This Iron deposit is depleted.\nSelect ({x}, {y}).\nClick TRAVEL HERE to reach another Iron deposit.",
+    "hints": [
+      "dict:shared.tutorial.ifIronHereIsExhaustedOrInaccessible"
+    ]
+  },
+  {
+    "source": "This Iron deposit is depleted. Searching for another nearby Iron deposit.",
+    "hints": [
+      "dict:shared.tutorial.ifYouNeedAnotherDepositTheDirectorate"
+    ]
+  },
+  {
+    "source": "This market delivery is no longer available.",
+    "hints": [
+      "dict:server.market.thisMarketDeliveryIsNoLongerAvailable"
+    ]
+  },
+  {
+    "source": "This market has no matching order at your price.",
+    "hints": [
+      "dict:server.market.thisMarketHasNoMatchingOrderAt"
+    ]
+  },
+  {
+    "source": "This market order has changed. Refresh it before editing.",
+    "hints": [
+      "dict:server.market.orderChangedBeforeEdit"
+    ]
+  },
+  {
+    "source": "This market order is no longer open.",
+    "hints": [
+      "dict:server.market.thisMarketOrderIsNoLongerOpen"
+    ]
+  },
+  {
+    "source": "This market request has expired. Choose a new request.",
+    "hints": [
+      "dict:server.market.thisMarketRequestHasExpiredChooseA"
+    ]
+  },
+  {
+    "source": "This order matches too many offers. Choose a smaller quantity.",
+    "hints": [
+      "dict:server.market.thisOrderMatchesTooManyOffersChoose"
+    ]
+  },
+  {
+    "source": "This permanently closes this project without refunds. Existing credit and standing awards are retained. Everyone will receive a Directorate notification.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "This player is no longer online.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "This restores access to the account.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "This sale is instant because there is a matching buy order.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "This ship cannot use that Slingshot acceleration.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "This ship cannot use that Slingshot route.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "This ship has no fuel slot and only accepts unpowered mining lasers.",
+    "hints": [
+      "dict:shared.ships.unpoweredLasersOnly"
+    ]
+  },
+  {
+    "source": "This ship has no matching equipment slot.",
+    "hints": [
+      "dict:shared.ships.unsupportedEquipmentSlot"
+    ]
+  },
+  {
+    "source": "This ship project is no longer accepting resources.",
+    "hints": [
+      "dict:shared.shipConstruction.thisShipProjectIsNoLongerAccepting"
+    ]
+  },
+  {
+    "source": "This station has no processing lanes for this facility.",
+    "hints": [
+      "dict:shared.communalStations.thisStationHasNoProcessingLanesFor"
+    ]
+  },
+  {
+    "source": "This station is already home.",
+    "hints": [
+      "dict:server.storeShips.thisStationIsAlreadyHome"
+    ]
+  },
+  {
+    "source": "This title has not been unlocked.",
+    "hints": [
+      "dict:banners.lockedTitle"
+    ]
+  },
+  {
+    "source": "This tutorial explains the basic flow of the game: find an asteroid, mine ore, refine it, and deliver resources for contracts.",
+    "hints": [
+      "dict:shared.tutorial.overviewText"
+    ]
+  },
+  {
+    "source": "Threshold",
+    "hints": [
+      "dict:server.stationNames.threshold"
+    ]
+  },
+  {
+    "source": "Throttled",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "Thrust",
+    "hints": [
+      "dict:server.slingshotNames.names.16"
+    ]
+  },
+  {
+    "source": "Tidal Blue",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "tied up",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Tier",
+    "hints": [
+      "dict:client.fleetDirectory.tier",
+      "dict:client.stationJobs.tier"
+    ]
+  },
+  {
+    "source": "Tier ",
+    "hints": [
+      "bundle:2,99"
+    ]
+  }
+]

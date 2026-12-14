@@ -1,0 +1,7 @@
+{
+  "id": "release-0-8-7",
+  "title": "0.8.7 Release Notes",
+  "publishedAt": 1797077875000,
+  "previewHtml": "<h1>0.8.7 Release Notes</h1>\n<p>Version 0.8.7 is a hotfix based on your feedback! Keep it coming</p>",
+  "html": "<h1>0.8.7 Release Notes</h1>\n<p>Version 0.8.7 is a hotfix based on your feedback! Keep it coming</p>\n<h2>Design packages rebalance</h2>\n<ul><li>The base printing time for a T4 Station Design Package drops from 50 minutes to 15 minutes.</li><li>Fueled Engine Design Packages print in half the time at every tier, at 30 seconds per m³ of input before talent bonuses.</li><li>The Deployable Refinery, Deployable Veyra Alloy Refinery, Deployable Storage Unit and Deployable Radar each require 100 T4 Station Design Packages, down from 150.</li></ul>\n<h2>Christmas production</h2>\n<p>Printing Christmas Baubles and fabricating Decorated Christmas Trees or Wrapped Lumps of Coal no longer add to station maintenance demand. </p>\n<h2>Mobile tutorial</h2>\n<p>Fixed a tutorial mobile issue where it wouldn&#39;t point to the right menu item</p>"
+}

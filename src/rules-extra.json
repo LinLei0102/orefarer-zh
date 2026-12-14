@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "extra.deployableBlueprint",
+    "re": "(Deployable (?:Veyra Alloy )?(?:Station|Refinery|Storage Unit|Radar)) Blueprint",
+    "to": "$1 蓝图",
+    "tr": [
+      1
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.shipBlueprintBase",
+    "re": "((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper) (?:I{1,3}|IV)) Blueprint",
+    "to": "$1 蓝图",
+    "tr": [
+      1
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.shipBlueprintSpec",
+    "re": "((?:Titanium Steel|Liquid Hydrogen|Veyran|Nuclear|Methane|Fuelless|Iron|Copper|Silicon|Carbon|Tin|Nickel|Titanium|Silver|Gold|Uranium|Bronze|Cupronickel|Invar|Steel|Silicarb|Water|Ice)(?: Fuelless)?) ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper) (?:I{1,3}|IV)) Blueprint",
+    "to": "$1$2 蓝图",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.specializedShipModel",
+    "re": "((?:Titanium Steel|Liquid Hydrogen|Veyran|Nuclear|Methane|Fuelless|Iron|Copper|Silicon|Carbon|Tin|Nickel|Titanium|Silver|Gold|Uranium|Bronze|Cupronickel|Invar|Steel|Silicarb|Water|Ice)(?: Fuelless)?) ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper) (?:I{1,3}|IV))",
+    "to": "$1$2",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.title1",
+    "re": "(Apprentice|Licensed|Veteran|Master) Miner",
+    "to": "$1矿工",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title2",
+    "re": "(Apprentice|Licensed|Veteran|Master) Refiner",
+    "to": "$1精炼师",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title3",
+    "re": "(Apprentice|Licensed|Veteran|Master) Printer",
+    "to": "$1打印师",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title4",
+    "re": "(Apprentice|Licensed|Veteran|Master) Fabricator",
+    "to": "$1制造师",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title5",
+    "re": "(Apprentice|Licensed|Veteran|Master) Builder",
+    "to": "$1建造者",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title6",
+    "re": "(Apprentice|Licensed|Veteran|Master) Shipwright",
+    "to": "$1船匠",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title7",
+    "re": "(Apprentice|Licensed|Veteran|Master) Trader",
+    "to": "$1商人",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title8",
+    "re": "(Apprentice|Licensed|Veteran|Master) Drone Pilot",
+    "to": "$1无人机飞行员",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title9",
+    "re": "(Apprentice|Licensed|Veteran|Master) Captain",
+    "to": "$1舰长",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title10",
+    "re": "(Apprentice|Licensed|Veteran|Master) Explorer",
+    "to": "$1探索者",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.title11",
+    "re": "(Apprentice|Licensed|Veteran|Master) Voyager",
+    "to": "$1航行者",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.mInputMOutput",
+    "re": "([\\d,.]+) m³ input → ([\\d,.]+) m³ output",
+    "to": "$1 m³ 投入 → $2 m³ 产出"
+  },
+  {
+    "id": "extra.durationHM",
+    "re": "^(\\d+)h (\\d+)m$",
+    "to": "$1 小时 $2 分",
+    "flags": "i"
+  },
+  {
+    "id": "extra.durationH",
+    "re": "^(\\d+)h$",
+    "to": "$1 小时",
+    "flags": "i"
+  },
+  {
+    "id": "extra.durationM",
+    "re": "^(\\d+)m$",
+    "to": "$1 分钟",
+    "flags": "i"
+  },
+  {
+    "id": "extra.durationHMS",
+    "re": "^(\\d+)h (\\d+)m (\\d+)s$",
+    "to": "$1 小时 $2 分 $3 秒",
+    "flags": "i"
+  },
+  {
+    "id": "extra.durationMS",
+    "re": "^(\\d+)m (\\d+)s$",
+    "to": "$1 分 $2 秒",
+    "flags": "i"
+  },
+  {
+    "id": "extra.durationS",
+    "re": "^(\\d+)s$",
+    "to": "$1 秒",
+    "flags": "i"
+  },
+  {
+    "id": "extra.returnToNamedPeriod",
+    "re": "^Return to ([^.]+)\\.$",
+    "to": "返回 $1。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.returnToNamed",
+    "re": "^Return to ([^.]+)$",
+    "to": "返回 $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.fuellessShuttleDesc",
+    "re": "Carries up to ([\\d,.]+) m³\\. Flies without fuel up to (.+?) distance per leg at ([\\d,.]+)s per distance\\.",
+    "to": "最多可运载 $1 m³。每段航程可在不耗燃料的情况下飞行 $2 距离，每单位距离耗时 $3 秒。"
+  },
+  {
+    "id": "extra.specializedShuttleDescWithFlight",
+    "re": "Carries up to ([\\d,.]+) m³ of (.+?) only\\. Flies without fuel up to (.+?) distance per leg\\. ([\\d,.]+)s per distance\\.",
+    "to": "最多仅可运载 $1 m³ 的$2。每段航程可在不耗燃料的情况下飞行 $3 距离，每单位距离耗时 $4 秒。",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.specializedShuttleDescShort",
+    "re": "Carries up to ([\\d,.]+) m³ of (.+?) only\\. ([\\d,.]+)s per distance\\.",
+    "to": "最多仅可运载 $1 m³ 的$2。每单位距离耗时 $3 秒。",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.commendContributors",
+    "re": "^(The Directorate|Veyra) commends its leading contributors: ([^.]+?)\\.$",
+    "to": "$1表彰其杰出的贡献者们：$2。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.commendContributor",
+    "re": "^(The Directorate|Veyra) commends its leading contributor: ([^.]+?)\\.$",
+    "to": "$1表彰其杰出的贡献者：$2。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.miningEndsHM",
+    "re": "Mining ends in (\\d+)h (\\d+)m",
+    "to": "采矿将在 $1 小时 $2 分钟后结束"
+  },
+  {
+    "id": "extra.miningEndsH",
+    "re": "Mining ends in (\\d+)h",
+    "to": "采矿将在 $1 小时后结束"
+  },
+  {
+    "id": "extra.miningEndsM",
+    "re": "Mining ends in (\\d+)m",
+    "to": "采矿将在 $1 分钟后结束"
+  },
+  {
+    "id": "extra.fuelessFlightClause",
+    "re": "Flies without fuel up to (.+?) distance per leg\\.",
+    "to": "每段航程可在不耗燃料的情况下飞行 $1 距离。"
+  },
+  {
+    "id": "extra.oreOrRefined",
+    "re": "(.+) ore or (.+)",
+    "to": "$1矿石或$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.permanentMiningLaser",
+    "re": "Its permanently equipped (.+) mines at ([\\d,.]+) m³/s\\.",
+    "to": "其永久装备的$1以 $2 m³/s 的速度开采。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.pilotingRequirements",
+    "re": "Piloting requires Drone Operator level 20 and Captain level (\\d+)\\.",
+    "to": "驾驶需要无人机操作员等级 20 和舰长等级 $1。"
+  },
+  {
+    "id": "extra.operatingDroneReq",
+    "re": "Operating requires Drone Operator level (\\d+)\\.",
+    "to": "操作需要无人机操作员等级 $1。"
+  },
+  {
+    "id": "extra.specializedOnly",
+    "re": "(.+) only accepts its specialized refined material and packaged ships\\.",
+    "to": "$1仅接受其专精精炼材料与打包飞船。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.tierMismatchReduction",
+    "re": "([\\d,.]+)% (mining speed|speed) reduction due to mismatched tier",
+    "to": "$1% $2惩罚（等级不匹配）",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.observationPostNorth",
+    "re": "Veyra North Observation Post",
+    "to": "维拉北部观测站"
+  },
+  {
+    "id": "extra.observationPostEast",
+    "re": "Veyra East Observation Post",
+    "to": "维拉东部观测站"
+  },
+  {
+    "id": "extra.observationPostSouth",
+    "re": "Veyra South Observation Post",
+    "to": "维拉南部观测站"
+  },
+  {
+    "id": "extra.observationPostWest",
+    "re": "Veyra West Observation Post",
+    "to": "维拉西部观测站"
+  },
+  {
+    "id": "extra.observationPost",
+    "re": "Veyra (.+?) Observation Post",
+    "to": "维拉$1观测站",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.slingshotTierCost",
+    "re": "([\\d,.]+) silver coins? - ([\\d,.]+)x acceleration",
+    "to": "$1 银币 - $2 倍加速度"
+  },
+  {
+    "id": "extra.usesCartridgeCharge",
+    "re": "uses ([\\d,.]+)% cartridge charge",
+    "to": "消耗 $1% 的燃料罐充能"
+  },
+  {
+    "id": "extra.resendSeconds",
+    "re": "Resend in (\\d+)s",
+    "to": "$1 秒后重发"
+  },
+  {
+    "id": "extra.manualLegacySummary",
+    "re": "Legacy manual: cannot be traded\\. Queue in (Printing|Fabricating) at a full station\\. After ([\\d,.]+) hours, collect to consume the manual and gain ([\\d,.]+) (Printer|Fabricator) XP\\. Each pilot can have one manual at a time per station, across both skills\\.",
+    "to": "旧版手册：不可交易。可在完整空间站排队$1。经过 $2 小时后收取，消耗手册并获得 $3 点$4经验。每名飞行员在同一空间站同一时间只能持有一本手册，两项技能通用。",
+    "tr": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "extra.manualSummary",
+    "re": "Queue in (Printing|Fabricating) at a full station\\. After ([\\d,.]+) hours, collect to consume the manual and gain ([\\d,.]+) (Printer|Fabricator) XP\\. Each pilot can have one manual at a time per station, across both skills\\.",
+    "to": "可在完整空间站排队$1。经过 $2 小时后收取，消耗手册并获得 $3 点$4经验。每名飞行员在同一空间站同一时间只能持有一本手册，两项技能通用。",
+    "tr": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "extra.walletGeneric",
+    "re": "(.+?): ([\\d,]+) / ([\\d,]+) Silver Coins\\.",
+    "to": "$1：$2 / $3 银币。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.buildNamed",
+    "re": "Build (.+)",
+    "to": "建造$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.dockedAtNamed",
+    "re": "Docked (.+)",
+    "to": "已停靠$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.projectItemsAvailable",
+    "re": "(.+?): ([\\d,.]+) items available",
+    "to": "$1：可用 $2 件",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.projectUnlimited",
+    "re": "(.+?): unlimited acceptance",
+    "to": "$1：无限接收",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.projectItemsRemaining",
+    "re": "(.+?): ([\\d,.]+) items remaining",
+    "to": "$1：剩余 $2 件",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.repairsEnded",
+    "re": "Repairs ended (.+)",
+    "to": "修理已结束：$1"
+  },
+  {
+    "id": "extra.closesAt",
+    "re": "Closes (.+)",
+    "to": "截止：$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.cartridgesRemaining",
+    "re": "([\\d,.]+) cartridges remaining",
+    "to": "剩余 $1 个燃料罐"
+  },
+  {
+    "id": "extra.radioOnlyOverflow",
+    "re": "Radio-only overflow · closes (.+)",
+    "to": "仅限无线电溢出 · 截止 $1"
+  },
+  {
+    "id": "extra.unlimitedDeliveries",
+    "re": "Unlimited deliveries · closes (.+)",
+    "to": "无限次交付 · 截止 $1"
+  },
+  {
+    "id": "extra.miningEndsIn",
+    "re": "Mining ends in (.+)",
+    "to": "采矿将在 $1 后结束"
+  },
+  {
+    "id": "extra.miningEnded",
+    "re": "Mining ended",
+    "to": "采矿已结束"
+  },
+  {
+    "id": "extra.startProjectLower",
+    "re": "Start (.+) project",
+    "to": "启动$1项目",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.salvageEnded",
+    "re": "Salvage operations at the derelict at (\\([^)]+\\)) have ended\\.",
+    "to": "位于 $1 的遗弃舰回收作业已结束。"
+  },
+  {
+    "id": "extra.brokenShipRepairEnded",
+    "re": "The repair window for the Broken Ship at (\\([^)]+\\)) has ended\\.",
+    "to": "位于 $1 的受损飞船修理窗口已结束。"
+  },
+  {
+    "id": "extra.brokenShipReported",
+    "re": "(.+) reports a Broken Ship at (\\([^)]+\\))\\. Deliver repair supplies for six hours after discovery\\.",
+    "to": "$1 报告在 $2 发现了一艘受损飞船。发现后六小时内可交付修理物资。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.derelictReported",
+    "re": "(.+) reports a derelict at (\\([^)]+\\))\\. Derelict Scrap can be mined there for 24 hours after discovery\\.",
+    "to": "$1 报告在 $2 发现了一艘遗弃舰。发现后 24 小时内可在那里开采残骸废料。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.scrappedNotice",
+    "re": "(.+) has been scrapped\\. Collect the recovered materials at (.+?)\\.",
+    "to": "$1 已拆解。请在 $2 收集回收的材料。",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.cartridgesDeliveredReturn",
+    "re": "Delivered (.+) cartridges\\. Returning to the departure station\\.",
+    "to": "已交付 $1 个燃料罐，正在返回出发空间站。"
+  },
+  {
+    "id": "extra.obsResuppliedWith",
+    "re": "The observation post at (.+) is resupplied\\. (.+)",
+    "to": "$1 的观测站已完成补给。$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.obsResupplied",
+    "re": "The observation post at (.+) is resupplied\\.",
+    "to": "$1 的观测站已完成补给。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.resupplyClosed",
+    "re": "The resupply project at (.+) has closed\\.",
+    "to": "$1 的补给项目已关闭。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.radioSupplyGoal",
+    "re": "Deliver Radio Transmitters and Radio Receivers to the observation post at (.+) to earn Veyra standing\\.",
+    "to": "向 $1 的观测站交付无线电发射机与无线电接收机，以获得维拉声望。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.userShipSpecInTransitCount",
+    "re": "(.+?) \\((\\d+)\\) · ((?:Titanium Steel|Liquid Hydrogen|Veyran|Fuelless|Iron|Copper|Silicon|Carbon|Tin|Nickel|Titanium|Silver|Gold|Uranium|Bronze|Cupronickel|Invar|Steel|Silicarb|Nuclear)) ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?) in transit",
+    "to": "$1（$2）· $3$4航行中",
+    "tr": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "extra.userShipSpecInTransit",
+    "re": "(.+?) · ((?:Titanium Steel|Liquid Hydrogen|Veyran|Fuelless|Iron|Copper|Silicon|Carbon|Tin|Nickel|Titanium|Silver|Gold|Uranium|Bronze|Cupronickel|Invar|Steel|Silicarb|Nuclear)) ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?) in transit",
+    "to": "$1 · $2$3航行中",
+    "tr": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "extra.userShipSpec",
+    "re": "(.+?) · ((?:Titanium Steel|Liquid Hydrogen|Veyran|Fuelless|Iron|Copper|Silicon|Carbon|Tin|Nickel|Titanium|Silver|Gold|Uranium|Bronze|Cupronickel|Invar|Steel|Silicarb|Nuclear)) ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?)",
+    "to": "$1 · $2$3",
+    "tr": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "extra.walletAria",
+    "re": "Wallet: ([\\d,]+) / ([\\d,]+) Silver Coins\\.",
+    "to": "钱包：$1 / $2 银币。"
+  },
+  {
+    "id": "extra.proCoinWalletAria",
+    "re": "Pro coin slot: ([\\d,]+) / ([\\d,]+) Silver Coins\\.",
+    "to": "Pro 银币槽：$1 / $2 银币。"
+  },
+  {
+    "id": "extra.talentRecovery",
+    "re": "(-?[\\d,.]+)% recovery",
+    "to": "$1% 回收率"
+  },
+  {
+    "id": "extra.talentCapacity",
+    "re": "\\+([\\d,.]+) capacity",
+    "to": "+$1 容量"
+  },
+  {
+    "id": "extra.userShipFuellessInTransit",
+    "re": "(.+?) · Fuelless (Porter|Boomerang|Tender) in transit",
+    "to": "$1 · 无燃料$2航行中",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.userShipFuelless",
+    "re": "(.+?) · Fuelless (Porter|Boomerang|Tender)",
+    "to": "$1 · 无燃料$2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.doneItem",
+    "re": "(.+): DONE",
+    "to": "$1：已完成",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.outputWithInputs",
+    "re": "Output: (.+?), (\\d+)% inputs available",
+    "to": "产出：$1，$2% 原料可用",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.outputWithCharge",
+    "re": "Output: (.+?) · (\\d+)% charge, (\\d+)% inputs available",
+    "to": "产出：$1 · $2% 充能，$3% 原料可用",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.output",
+    "re": "Output: (.+)",
+    "to": "产出：$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.itemRequirement",
+    "re": "(.+?), Tier (\\d+), (.+?) requires (.+?) (?:level|等级) (\\d+)\\.",
+    "to": "$1，等级 $2，$3需要$4等级 $5。",
+    "tr": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "extra.itemInputs",
+    "re": "(.+?), Tier (\\d+), (\\d+)% inputs available",
+    "to": "$1，等级 $2，$3% 原料可用",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.itemTier",
+    "re": "(.+?), Tier (\\d+)",
+    "to": "$1，等级 $2",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.startProject",
+    "re": "START (.+?) PROJECT",
+    "to": "启动$1项目",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.laserFueledAlloy",
+    "re": "(T[1-4] )?Liquid Hydrogen Veyran (.+?) Laser",
+    "to": "$1液氢动力维拉$2激光器",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.laserFueled",
+    "re": "(T[1-4] )?Liquid Hydrogen (.+?) Mining Laser",
+    "to": "$1液氢动力$2采矿激光器",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.laserAlloy",
+    "re": "(T[1-4] )?Veyran (.+?) Laser",
+    "to": "$1维拉$2激光器",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.laserMining",
+    "re": "(T[1-4] )?(.+?) Mining Laser",
+    "to": "$1$2采矿激光器",
+    "tr": [
+      1,
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.designPackage",
+    "re": "T([1-4]) (Station|Ship|Shuttle|Fueled Laser|Fueled Engine) Design Package",
+    "to": "T$1 $2设计包",
+    "tr": [
+      2
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.deliveriesCount",
+    "re": "([\\d,.]+) deliveries?",
+    "to": "$1 次交付"
+  },
+  {
+    "id": "extra.dismissDialog",
+    "re": "Dismiss (.+)",
+    "to": "关闭$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.openDirectorateHQ",
+    "re": "Open Directorate HQ at (\\([^)]+\\))",
+    "to": "打开位于 $1 的管理局总部"
+  },
+  {
+    "id": "extra.openTraverseOutpost",
+    "re": "Open Traverse Refining Outpost at (\\([^)]+\\))",
+    "to": "打开位于 $1 的特拉弗斯精炼前哨站"
+  },
+  {
+    "id": "extra.openAsteroidAt",
+    "re": "Open Asteroid at (\\([^)]+\\))",
+    "to": "打开位于 $1 的小行星"
+  },
+  {
+    "id": "extra.arrowSlingshotAt",
+    "re": "Arrow Slingshot at (\\([^)]+\\))",
+    "to": "位于 $1 的引力弹弓"
+  },
+  {
+    "id": "extra.openAt",
+    "re": "Open (.+) at (\\(-?\\d+, -?\\d+\\))",
+    "to": "打开位于 $2 的$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.arrowAt",
+    "re": "Arrow (.+) at (\\(-?\\d+, -?\\d+\\))",
+    "to": "位于 $2 的$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.messageWithSurvey",
+    "re": "(.+?) (Survey results within ten distance have been issued to every contributor\\. (?:The Directorate|Veyra) approves of your curiosity now that it has been authorized\\.)",
+    "to": "$1$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.combinedCommend",
+    "re": "(.+?) ((?:The Directorate|Veyra) commends its leading .+?\\. Their service sets the required standard\\.)",
+    "to": "$1$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.shipModelTier",
+    "re": "(Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper) (I{1,3}|IV)",
+    "to": "$1 $2",
+    "tr": [
+      1
+    ],
+    "flags": "i"
+  },
+  {
+    "id": "extra.tutorialFoundBefore",
+    "re": "Travel to an asteroid with Iron so you can start mining\\.\\s*Iron found at",
+    "to": "前往一颗含铁的小行星，即可开始采矿。\n\n已在"
+  },
+  {
+    "id": "extra.tutorialFoundAfter",
+    "re": "\\.\\s*Select the coordinate\\.\\s*Click TRAVEL HERE\\.",
+    "to": "。\n选择该坐标。\n点击“前往此处”。"
+  },
+  {
+    "id": "extra.tutorialDepletedBefore",
+    "re": "This Iron deposit is depleted\\.\\s*Select",
+    "to": "此处铁矿藏已枯竭。\n选择"
+  },
+  {
+    "id": "extra.tutorialDepletedAfter",
+    "re": "\\.\\s*Click TRAVEL HERE to reach another Iron deposit\\.",
+    "to": "。\n点击“前往此处”，抵达另一处铁矿藏。"
+  },
+  {
+    "id": "extra.tutorialReturnBefore",
+    "re": "Return to your home station with the Iron ore in your cargo\\.\\s*Close the asteroid window\\.\\s*Select",
+    "to": "带着货舱中的铁矿石返回你的母港。\n\n关闭小行星窗口。\n选择"
+  },
+  {
+    "id": "extra.tutorialReturnAfter",
+    "re": "(?:\\.\\s*)?Click TRAVEL HERE to return to ([^.]+)\\.?",
+    "to": "点击“前往此处”返回 $1。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.projectAt",
+    "re": "(.+?) at (\\([^)]+\\))",
+    "to": "位于 $2 的$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.refreshHM",
+    "re": "Refreshes in (\\d+)h (\\d+)m",
+    "to": "$1 小时 $2 分钟后刷新"
+  },
+  {
+    "id": "extra.refreshH",
+    "re": "Refreshes in (\\d+)h",
+    "to": "$1 小时后刷新"
+  },
+  {
+    "id": "extra.refreshMS",
+    "re": "Refreshes in (\\d+)m (\\d+)s",
+    "to": "$1 分 $2 秒后刷新"
+  },
+  {
+    "id": "extra.refreshM",
+    "re": "Refreshes in (\\d+)m",
+    "to": "$1 分钟后刷新"
+  },
+  {
+    "id": "extra.shipEngineSlot",
+    "re": "Ship (.+?) slot: (.+)",
+    "to": "飞船 $1 槽位：$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.christmasWest",
+    "re": "Christmas deliveries · (West|East|South|North)",
+    "to": "圣诞物资运送 · $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.christmas",
+    "re": "Christmas deliveries",
+    "to": "圣诞物资运送"
+  },
+  {
+    "id": "extra.veyraResupply",
+    "re": "Veyra North Observation Post resupply",
+    "to": "维拉北部观测站补给"
+  },
+  {
+    "id": "extra.veyraHQ",
+    "re": "Veyra HQ",
+    "to": "维拉总部"
+  },
+  {
+    "id": "extra.refiningOutpost",
+    "re": "(.+?) Refining Outpost( II| III| IV)?",
+    "to": "$1精炼前哨站$2",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.storageOutpost",
+    "re": "(.+?) Storage Outpost( II| III| IV)?",
+    "to": "$1仓储前哨站$2",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.resourceOutpost",
+    "re": "(.+?) (Iron|Copper|Carbon|Silicon|Silver|Titanium|Gold|Tin|Nickel|Uranium|Steel|Bronze) Outpost( II| III| IV)?",
+    "to": "$1$2前哨站$3",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.specialtyBullet",
+    "re": "· (.+?) specialty",
+    "to": "· $1专长",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.specialty",
+    "re": "(.+) specialty",
+    "to": "$1专长",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.favoriteCoord",
+    "re": "Favorite (.+) · (\\([^)]+\\))",
+    "to": "收藏 $1 · $2",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.favorite",
+    "re": "Favorite (.+)",
+    "to": "收藏 $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.showOnMap",
+    "re": "Show (.+) at (\\([^)]+\\)) on map",
+    "to": "在地图上显示位于 $2 的$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.resize",
+    "re": "Resize (.+) \\(drag or use arrow keys\\)",
+    "to": "调整 $1 的大小（拖动或使用方向键）",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.myOrders",
+    "re": "My Orders \\((\\d+)\\)",
+    "to": "我的订单（$1）"
+  },
+  {
+    "id": "extra.refreshesIn",
+    "re": "Refreshes in (.+)",
+    "to": "$1 后刷新"
+  },
+  {
+    "id": "extra.productsCount",
+    "re": "(\\d+) products?",
+    "to": "$1 种产品"
+  },
+  {
+    "id": "extra.tier",
+    "re": "Tier (\\d+)",
+    "to": "等级 $1"
+  },
+  {
+    "id": "extra.getFor",
+    "re": "Get (.+) for (.+)",
+    "to": "交付 $2，获得 $1",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.reward",
+    "re": "Reward (.+)",
+    "to": "奖励 $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.qtyM3",
+    "re": "([\\d,.]+) m³ (?!input\\b)(.+)",
+    "to": "$1 m³ $2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.storedRequired",
+    "re": "(.+) · Stored / Required (.+) / (.+) m³ · Needed",
+    "to": "$1 · 已存 / 需要 $2 / $3 m³ · 短缺",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.storedRequiredNoUnit",
+    "re": "(.+) · Stored / Required (.+) / (.+) · Needed",
+    "to": "$1 · 已存 / 需要 $2 / $3 · 短缺",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.deliveredM3",
+    "re": "([\\d,.]+) / ([\\d,.]+) m³ delivered",
+    "to": "已交付 $1 / $2 m³"
+  },
+  {
+    "id": "extra.deliveredComponents",
+    "re": "([\\d,.]+) / ([\\d,.]+) components? delivered",
+    "to": "已交付 $1 / $2 个组件"
+  },
+  {
+    "id": "extra.deliveredItems",
+    "re": "([\\d,.]+) / ([\\d,.]+) items? delivered",
+    "to": "已交付 $1 / $2 件物品"
+  },
+  {
+    "id": "extra.itemsRemaining",
+    "re": "(.+?):? ([\\d,]+) items? remaining",
+    "to": "$1：剩余 $2 件",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.slotEmpty",
+    "re": "Slot (\\d+): empty · (\\d+)/(\\d+) m³",
+    "to": "槽位 $1：空 · $2/$3 m³"
+  },
+  {
+    "id": "extra.batchLimits",
+    "re": "m³ or (\\d+) printed items each",
+    "to": "每项 m³ 或 $1 个打印组件"
+  },
+  {
+    "id": "extra.coordinateDetails",
+    "re": "Coordinate (\\([^)]+\\)), (.+)",
+    "to": "坐标 $1，$2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.openChatUnread",
+    "re": "Open global chat, (\\d+) unread messages?",
+    "to": "打开全球聊天，$1 条未读消息"
+  },
+  {
+    "id": "extra.userShipInTransit",
+    "re": "(.+?) \\((\\d+)\\) · ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?) in transit",
+    "to": "$1（$2）· $3",
+    "tr": [
+      3
+    ]
+  },
+  {
+    "id": "extra.userShipInTransit2",
+    "re": "(.+?) · ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?)",
+    "to": "$1 · $2 航行中",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.userShipType",
+    "re": "(.+?) · ((?:Porter|Boomerang|Tender|Delver|Atlas|Narwhal|Veinseeker|Wayfarer|Dart|Pioneer|Swarmkeeper)(?: I{1,3}| IV)?)",
+    "to": "$1 · $2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.coordinate",
+    "re": "Coordinate \\((-?\\d+(?:\\.\\d+)?), (-?\\d+(?:\\.\\d+)?)\\)",
+    "to": "坐标 ($1, $2)"
+  },
+  {
+    "id": "extra.mapCentered",
+    "re": "Map centered on \\(([^)]+)\\)",
+    "to": "地图居中于 ($1)"
+  },
+  {
+    "id": "extra.openSelectedCoordinate",
+    "re": "Open selected coordinate (\\([^)]+\\)) information",
+    "to": "打开所选坐标 $1 的信息"
+  },
+  {
+    "id": "extra.openCoordinateInfo",
+    "re": "Open (\\([^)]*\\)) information",
+    "to": "打开 $1 的信息"
+  },
+  {
+    "id": "extra.shortcutLetter",
+    "re": "(.+?) \\(([A-Za-z])\\)",
+    "to": "$1（$2）",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.credits",
+    "re": "([\\d,.]+) credits?",
+    "to": "$1 信用点"
+  },
+  {
+    "id": "extra.collapseItem",
+    "re": "Collapse (.+?) · (\\([^)]+\\)) · Drag to reorder",
+    "to": "折叠 $1 · $2 · 拖动排序",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.closeDialog",
+    "re": "Close (.+)",
+    "to": "关闭$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.openWelcome",
+    "re": "Open welcome screen",
+    "to": "打开欢迎界面"
+  },
+  {
+    "id": "extra.toggleHeaderMenu",
+    "re": "Toggle header menu",
+    "to": "切换顶部菜单"
+  },
+  {
+    "id": "extra.openNews",
+    "re": "Open news",
+    "to": "打开新闻"
+  },
+  {
+    "id": "extra.openWiki",
+    "re": "Open Wiki",
+    "to": "打开百科"
+  },
+  {
+    "id": "extra.openGlobalChat",
+    "re": "Open global chat",
+    "to": "打开全球聊天"
+  },
+  {
+    "id": "extra.showNotifications",
+    "re": "Show notifications, (\\d+) unread",
+    "to": "显示通知，$1 条未读"
+  },
+  {
+    "id": "extra.dailyUnfinished",
+    "re": "Daily tasks \\((\\d+) unfinished\\)",
+    "to": "每日任务（$1 项未完成）"
+  },
+  {
+    "id": "extra.showStanding",
+    "re": "Show faction standing leaderboard",
+    "to": "显示阵营声望排行榜"
+  },
+  {
+    "id": "extra.showCreditsHistory",
+    "re": "Show transaction history",
+    "to": "显示交易记录"
+  }
+]

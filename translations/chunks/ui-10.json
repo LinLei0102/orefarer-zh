@@ -1,0 +1,1691 @@
+[
+  {
+    "source": "Previous stage",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "PRICE (credits / ",
+    "hints": [
+      "dict:client.stationMarket.priceCredits"
+    ]
+  },
+  {
+    "source": "Price / ",
+    "hints": [
+      "dict:client.marketOrderBook.price"
+    ]
+  },
+  {
+    "source": "Price / acceleration",
+    "hints": [
+      "bundle:147,147"
+    ]
+  },
+  {
+    "source": "Price / unit",
+    "hints": [
+      "dict:client.stationMarket.priceUnit"
+    ]
+  },
+  {
+    "source": "Price selected.",
+    "hints": [
+      "dict:client.stationMarket.priceSelected"
+    ]
+  },
+  {
+    "source": "primary coordinate-travel",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "primary text-uppercase",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Prime",
+    "hints": [
+      "dict:shared.stationNames.prime"
+    ]
+  },
+  {
+    "source": "prince albert piercing",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Print",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "Print and collect ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Print components",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "Print goods. Unlocks a new tier every 10 levels.",
+    "hints": [
+      "dict:client.playerStats.skillDescriptions.printer"
+    ]
+  },
+  {
+    "source": "Printed",
+    "hints": [
+      "dict:client.inventorySlots.printed"
+    ]
+  },
+  {
+    "source": "Printed components",
+    "hints": [
+      "dict:client.marketSelection.printedComponents"
+    ]
+  },
+  {
+    "source": "printed items",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Printed items",
+    "hints": [
+      "bundle:95,99"
+    ]
+  },
+  {
+    "source": "printed:",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Printer",
+    "hints": [
+      "dict:skillNames.printer",
+      "dict:shared.talents.printer.name"
+    ]
+  },
+  {
+    "source": "Printer Manual",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Printing",
+    "hints": [
+      "dict:navigation.printing"
+    ]
+  },
+  {
+    "source": "Printing Assembly",
+    "hints": [
+      "dict:shared.stationEquipment.printingAssembly"
+    ]
+  },
+  {
+    "source": "Printing makes the components needed for fabrication.\n\nClose the recipe dialog.\nSelect PRINTING at {stationName}.",
+    "hints": [
+      "dict:shared.tutorial.openPrintingText"
+    ]
+  },
+  {
+    "source": "PRINTING QUEUE",
+    "hints": [
+      "dict:client.stationPages.printingQueue"
+    ]
+  },
+  {
+    "source": "Printing turns refined materials into components. Hover over a tile to see the ingredients, time and fee, including what you’re missing.",
+    "hints": [
+      "dict:client.pageGuide.printing.0.text"
+    ]
+  },
+  {
+    "source": "Private lane rental",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Private lane rentals",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "PRIVATE STORAGE",
+    "hints": [
+      "dict:client.stationCard.privateStorage"
+    ]
+  },
+  {
+    "source": "Private storage ",
+    "hints": [
+      "dict:client.stationPages.privateStorage"
+    ]
+  },
+  {
+    "source": "private:",
+    "hints": [
+      "dict:client.stationJobs.privateLane"
+    ]
+  },
+  {
+    "source": "Pro",
+    "hints": [
+      "dict:pro.icon"
+    ]
+  },
+  {
+    "source": "PRO",
+    "hints": [
+      "dict:client.playerProfile.proBadge"
+    ]
+  },
+  {
+    "source": "Pro activates automatically and renews each month.",
+    "hints": [
+      "dict:pro.monthlyDetail"
+    ]
+  },
+  {
+    "source": "Pro coin slot",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Pro membership",
+    "hints": [
+      "dict:banners.proMembership"
+    ]
+  },
+  {
+    "source": "Pro perks",
+    "hints": [
+      "dict:pro.perks"
+    ]
+  },
+  {
+    "source": "Pro required",
+    "hints": [
+      "dict:pro.proUnlock"
+    ]
+  },
+  {
+    "source": "Pro through ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Pro tokens",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Pro tokens added.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Pro tokens to add",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "pro-chat-name pro-tint-",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "pro-color-sample pro-tint-",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "pro-smoke pro-trail-sample",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "pro-token",
+    "hints": [
+      "dict:pro.perkCards.0.icon"
+    ]
+  },
+  {
+    "source": "pro-wallet station-form",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Produce and collect ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": "Produces",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "product",
+    "hints": [
+      "dict:client.marketProductPicker.product2"
+    ]
+  },
+  {
+    "source": "Product",
+    "hints": [
+      "dict:inventory.labels.product"
+    ]
+  },
+  {
+    "source": "Production",
+    "hints": [
+      "dict:shared.talentCategories.production"
+    ]
+  },
+  {
+    "source": "Production fees",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Production order could not be verified by the server. Apologies, please try again.",
+    "hints": [
+      "dict:client.main.productionRequestFailed"
+    ]
+  },
+  {
+    "source": "products",
+    "hints": [
+      "dict:client.marketProductPicker.products3"
+    ]
+  },
+  {
+    "source": "Products",
+    "hints": [
+      "dict:client.marketProductPicker.products2"
+    ]
+  },
+  {
+    "source": "Profile customization",
+    "hints": [
+      "dict:banners.profileCustomization"
+    ]
+  },
+  {
+    "source": "Profile preview",
+    "hints": [
+      "dict:banners.preview"
+    ]
+  },
+  {
+    "source": "profile:",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "Profiler",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "Progress",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "project",
+    "hints": [
+      "dict:client.constructionSites.project2"
+    ]
+  },
+  {
+    "source": "Project",
+    "hints": [
+      "dict:projects.labels.project"
+    ]
+  },
+  {
+    "source": "Project contribution progress",
+    "hints": [
+      "dict:client.communalProjects.projectContributionProgress"
+    ]
+  },
+  {
+    "source": "Project deliveries earn standing.\n\nClose PROJECTS.\nClick STANDING in the header.",
+    "hints": [
+      "dict:shared.tutorial.reviewEachProjectSRequirementsAndLocation"
+    ]
+  },
+  {
+    "source": "Project deliveries earn standing.\n\nClose PROJECTS.\nOpen the menu and tap STANDING.",
+    "hints": [
+      "dict:shared.tutorial.standingMenuPrompt"
+    ]
+  },
+  {
+    "source": "Project deliveries return automatically and unload at the departure station when space permits. Returns with excess cargo. Station relocation requires empty cargo.",
+    "hints": [
+      "dict:boomerang.retained"
+    ]
+  },
+  {
+    "source": "Project launched.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Project requirements",
+    "hints": [
+      "dict:projects.labels.requirements",
+      "dict:shared.tutorial.projectRequirementsTitle"
+    ]
+  },
+  {
+    "source": "Project requirements per player",
+    "hints": [
+      "dict:projects.labels.requirementsPerPlayer"
+    ]
+  },
+  {
+    "source": "Project rewards",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Project status",
+    "hints": [
+      "dict:client.communalProjects.projectStatus"
+    ]
+  },
+  {
+    "source": "Project views",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "project-material project-material-",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "project-reward project-reward-line",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "project:",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "projects",
+    "hints": [
+      "dict:client.constructionSites.projects"
+    ]
+  },
+  {
+    "source": "Projects",
+    "hints": [
+      "dict:settings.keyActions.projects",
+      "dict:client.main.projects"
+    ]
+  },
+  {
+    "source": "PROJECTS",
+    "hints": [
+      "dict:projects.labels.heading"
+    ]
+  },
+  {
+    "source": "Projects are shared construction goals that players supply together.\n\nClose the current window.\nClick PROJECTS in the header to see the available projects.",
+    "hints": [
+      "dict:shared.tutorial.yourFirstContractIsCompleteReplicantYour"
+    ]
+  },
+  {
+    "source": "Projects are shared construction goals that players supply together.\n\nClose the current window.\nOpen the menu and tap PROJECTS.",
+    "hints": [
+      "dict:shared.tutorial.projectsMenuPrompt"
+    ]
+  },
+  {
+    "source": "Projects under advisement",
+    "hints": [
+      "dict:client.communalProjects.projectsUnderAdvisement"
+    ]
+  },
+  {
+    "source": "projects:",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Proton",
+    "hints": [
+      "dict:server.stationNames.proton"
+    ]
+  },
+  {
+    "source": "Public Drone and Shuttle Color",
+    "hints": [
+      "dict:shipAppearance.droneColor"
+    ]
+  },
+  {
+    "source": "Public refueling project",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Pulsar",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.6",
+      "dict:server.stationNames.pulsar"
+    ]
+  },
+  {
+    "source": "Purchase",
+    "hints": [
+      "dict:banners.purchase"
+    ]
+  },
+  {
+    "source": "Purchased discoveries",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Purchased for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Put the refined materials in station storage, print and collect the parts, then fabricate the laser. Collect it and fit it to your ship.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "px - var(--coordinate-toggle-size)), calc(100% - var(--coordinate-toggle-size) - 8px))",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "px, 0) translate(-50%, -50%)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "px, calc(100% - var(--coordinate-toggle-size) - 8px))",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Quality",
+    "hints": [
+      "dict:inventory.labels.quality"
+    ]
+  },
+  {
+    "source": "Quantity",
+    "hints": [
+      "dict:client.stationMarket.editQuantity"
+    ]
+  },
+  {
+    "source": "QUANTITY",
+    "hints": [
+      "dict:client.stationJobs.quantity"
+    ]
+  },
+  {
+    "source": "QUANTITY (",
+    "hints": [
+      "dict:client.stationMarket.quantity"
+    ]
+  },
+  {
+    "source": "Quantity (highest first)",
+    "hints": [
+      "dict:client.inventoryDirectory.quantity"
+    ]
+  },
+  {
+    "source": "Quantum",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.9",
+      "dict:server.stationNames.quantum"
+    ]
+  },
+  {
+    "source": "Quasar",
+    "hints": [
+      "dict:server.slingshotNames.prefixes.7",
+      "dict:server.stationNames.quasar"
+    ]
+  },
+  {
+    "source": "QUEUE FABRICATION",
+    "hints": [
+      "dict:client.stationJobs.queueFabrication"
+    ]
+  },
+  {
+    "source": "Queue in ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Queue position",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Queue position ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "QUEUE PRINT",
+    "hints": [
+      "dict:client.stationJobs.queuePrint"
+    ]
+  },
+  {
+    "source": "QUEUE REFINING",
+    "hints": [
+      "dict:client.stationPages.queueRefining"
+    ]
+  },
+  {
+    "source": "Queue the job. When processing finishes, collect the refined material into station storage. If only part fits, make room and collect the remainder.",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "Queue time",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Queued for opening",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Quick guide",
+    "hints": [
+      "dict:client.pageGuide.label"
+    ]
+  },
+  {
+    "source": "Quiet Blue",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Radar",
+    "hints": [
+      "dict:shared.recipes.radar"
+    ]
+  },
+  {
+    "source": "Radar Assembly",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "radar:",
+    "hints": [
+      "bundle:147,147,147"
+    ]
+  },
+  {
+    "source": "Radars cannot be deployed at stations.",
+    "hints": [
+      "dict:shared.radar.errors.cannotDeployAtStation"
+    ]
+  },
+  {
+    "source": "Radiation Shield",
+    "hints": [
+      "dict:shared.recipes.radiationShield"
+    ]
+  },
+  {
+    "source": "Radio Receiver",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Radio Transmitter",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Radio-only overflow · closes ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "raging boner",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Rank ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Raw ore output · 50% quality",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Raw ore output wanted (m³)",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "raw:",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "raw:iron",
+    "hints": [
+      "bundle:95,95,95"
+    ]
+  },
+  {
+    "source": "Reach",
+    "hints": [
+      "dict:server.stationNames.reach"
+    ]
+  },
+  {
+    "source": "react.activity",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "React.Children.only expected to receive a single React element child.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.client.reference",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.consumer",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.context",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.element",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.forward_ref",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.fragment",
+    "hints": [
+      "bundle:2,86,86"
+    ]
+  },
+  {
+    "source": "react.lazy",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.legacy_hidden",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.memo",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.memo_cache_sentinel",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.optimistic_key",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.portal",
+    "hints": [
+      "bundle:86,86,86"
+    ]
+  },
+  {
+    "source": "react.profiler",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.recoverable",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.strict_mode",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.suspense",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "react.suspense_list",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "react.transitional.element",
+    "hints": [
+      "bundle:2,86,86"
+    ]
+  },
+  {
+    "source": "react.view_transition",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "Read article and comments",
+    "hints": [
+      "dict:news.readArticle"
+    ]
+  },
+  {
+    "source": "Ready",
+    "hints": [
+      "dict:client.stationJobs.resourceReady"
+    ]
+  },
+  {
+    "source": "Ready for commissioning",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "READY IN ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Ready to collect",
+    "hints": [
+      "dict:common.labels.readyToCollect"
+    ]
+  },
+  {
+    "source": "Ready to collect (",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Ready to deliver",
+    "hints": [
+      "dict:client.stationPages.readyToDeliver"
+    ]
+  },
+  {
+    "source": "Reason",
+    "hints": [
+      "dict:client.creditHistory.reason"
+    ]
+  },
+  {
+    "source": "RECALL",
+    "hints": [
+      "dict:client.shipOperations.recall"
+    ]
+  },
+  {
+    "source": "Recall all drones before swapping ships.",
+    "hints": [
+      "dict:shared.ships.recallAllDronesBeforeSwappingShips"
+    ]
+  },
+  {
+    "source": "Recall this drone first.",
+    "hints": [
+      "dict:server.storeShips.recallThisDroneFirst"
+    ]
+  },
+  {
+    "source": "Receive mobile push notification",
+    "hints": [
+      "dict:client.notifications.mobilePush"
+    ]
+  },
+  {
+    "source": "Recent IPv4 (newest first)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recent IPv6 (newest first)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Reconnecting",
+    "hints": [
+      "dict:client.main.reconnecting"
+    ]
+  },
+  {
+    "source": "Reconnecting chat…",
+    "hints": [
+      "dict:client.chat.reconnectingChat"
+    ]
+  },
+  {
+    "source": "Reconnecting…",
+    "hints": [
+      "dict:client.chat.reconnecting"
+    ]
+  },
+  {
+    "source": "Recorded activity",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recover ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recover mixed raw ore at 50% quality",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recover to Pioneer",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recovered items",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recovered items wait for collection. You can collect what fits and return for the rest.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping takes half the blueprint's copying time, with Shipwright bonuses.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "Recovery: ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Red",
+    "hints": [
+      "dict:pro.colors.red"
+    ]
+  },
+  {
+    "source": "Red Present",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Redeem 1 token · 30 days",
+    "hints": [
+      "dict:pro.redeem"
+    ]
+  },
+  {
+    "source": "Redeem blueprint",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Redeem copy",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Reduces fuel consumption for hauling drones and Bees by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.droneFuelEfficiency.description"
+    ]
+  },
+  {
+    "source": "Reduces listing and market fees by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.marketNegotiator.description"
+    ]
+  },
+  {
+    "source": "Reduces Porter, Boomerang and Tender fuel consumption by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.shuttleFuelEfficiency.description"
+    ]
+  },
+  {
+    "source": "Reduces powered engine fuel consumption by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.engineEfficiency.description"
+    ]
+  },
+  {
+    "source": "Reduces powered mining laser fuel consumption by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.miningFuelEfficiency.description"
+    ]
+  },
+  {
+    "source": "Reduces refining, printing and fabrication service fees by 2% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.industrialist.description"
+    ]
+  },
+  {
+    "source": "Reduces the remaining cargo-expansion travel penalty by 5% per rank, compounded.",
+    "hints": [
+      "dict:shared.talents.heavyHauler.description"
+    ]
+  },
+  {
+    "source": "References",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Refine ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Refine Derelict Scrap into raw ore",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Refine Iron",
+    "hints": [
+      "dict:shared.tutorial.commissionRefining"
+    ]
+  },
+  {
+    "source": "Refine ore",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "Refine raw materials. Level 20 unlocks refining Veyran Alloys.",
+    "hints": [
+      "dict:client.playerStats.skillDescriptions.refining"
+    ]
+  },
+  {
+    "source": "Refined",
+    "hints": [
+      "dict:inventory.labels.refined"
+    ]
+  },
+  {
+    "source": "Refined materials",
+    "hints": [
+      "dict:client.marketSelection.refinedMaterials"
+    ]
+  },
+  {
+    "source": "Refined output wanted (m³)",
+    "hints": [
+      "dict:client.stationJobs.refinedOutputAmount"
+    ]
+  },
+  {
+    "source": "Refined_",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "Refiner",
+    "hints": [
+      "dict:skillNames.refiner",
+      "dict:shared.talents.refiner.name"
+    ]
+  },
+  {
+    "source": "REFINERS",
+    "hints": [
+      "dict:client.stationFacilityButtons.refiners"
+    ]
+  },
+  {
+    "source": "Refinery Core",
+    "hints": [
+      "dict:shared.stationEquipment.refineryCore"
+    ]
+  },
+  {
+    "source": "Refining",
+    "hints": [
+      "dict:navigation.refining"
+    ]
+  },
+  {
+    "source": "Refining outpost",
+    "hints": [
+      "dict:stations.labels.refiningOutpost"
+    ]
+  },
+  {
+    "source": "REFINING QUEUE",
+    "hints": [
+      "dict:client.stationPages.refiningQueue"
+    ]
+  },
+  {
+    "source": "Refining rates per m³ of output",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Refining turns Iron ore into Iron.\n\nOpen the station dialog at {stationName}.\nSelect REFINERS.\nSelect IRON.\nClick MAX and check the output preview.\nClick QUEUE REFINING.",
+    "hints": [
+      "dict:shared.tutorial.openRefiningAtDirectorateHqSelectRefined"
+    ]
+  },
+  {
+    "source": "Refining turns ore into usable materials. Hover over a material tile to see its requirements, output and fee. Inputs come from this station’s storage.",
+    "hints": [
+      "dict:client.pageGuide.refining.0.text"
+    ]
+  },
+  {
+    "source": "Refresh",
+    "hints": [
+      "dict:common.actions.refresh"
+    ]
+  },
+  {
+    "source": "Refreshes in ",
+    "hints": [
+      "dict:common.fragments.refreshesIn"
+    ]
+  },
+  {
+    "source": "Refuel",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "REFUEL ANCHOR",
+    "hints": [
+      "dict:client.claimControls.refuelAnchor"
+    ]
+  },
+  {
+    "source": "Refuel claim anchors.",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": "REFUEL RADAR",
+    "hints": [
+      "dict:client.radarControls.refuelRadar"
+    ]
+  },
+  {
+    "source": "Refueling",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Refueling project",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Refueling project delivery",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Refueling project reward reserve",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Region near",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Regular",
+    "hints": [
+      "dict:client.stationJobs.regular"
+    ]
+  },
+  {
+    "source": "Relay",
+    "hints": [
+      "dict:server.stationNames.relay"
+    ]
+  },
+  {
+    "source": "Reload game",
+    "hints": [
+      "dict:client.lineChart.reload"
+    ]
+  },
+  {
+    "source": "Relocate to favorites",
+    "hints": [
+      "dict:client.stationsDirectory.relocateToFavorites"
+    ]
+  },
+  {
+    "source": "Relocate to others",
+    "hints": [
+      "dict:client.stationsDirectory.relocateToOthers"
+    ]
+  },
+  {
+    "source": "Relocate to: ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Remaining",
+    "hints": [
+      "dict:client.marketOrderBook.remaining"
+    ]
+  },
+  {
+    "source": "Remaining / ordered",
+    "hints": [
+      "dict:client.stationMarket.remainingOrdered"
+    ]
+  },
+  {
+    "source": "REMAINING MASS",
+    "hints": [
+      "dict:mining.labels.remainingMass"
+    ]
+  },
+  {
+    "source": "remaining.",
+    "hints": [
+      "dict:client.worldPages.remaining"
+    ]
+  },
+  {
+    "source": "REMOVE",
+    "hints": [
+      "dict:client.claimControls.remove"
+    ]
+  },
+  {
+    "source": "Remove ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": "Remove all drones from the Drone Bay before removing or swapping it.",
+    "hints": [
+      "dict:shared.equipment.removeDronesBeforeChangingBay"
+    ]
+  },
+  {
+    "source": "Remove control characters from your message.",
+    "hints": [
+      "dict:shared.chat.removeControlCharactersFromYourMessage"
+    ]
+  },
+  {
+    "source": "Rename",
+    "hints": [
+      "dict:client.playerRename.rename2",
+      "dict:client.shipOperations.renameShipAction"
+    ]
+  },
+  {
+    "source": "Rename ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Rename · ",
+    "hints": [
+      "dict:client.playerRename.rename"
+    ]
+  },
+  {
+    "source": "Rename fees",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Rename player",
+    "hints": [
+      "dict:client.playerRename.renamePlayer"
+    ]
+  },
+  {
+    "source": "Rename ship",
+    "hints": [
+      "dict:client.shipOperations.renameShip"
+    ]
+  },
+  {
+    "source": "Rename to “",
+    "hints": [
+      "dict:client.playerRename.renameTo"
+    ]
+  },
+  {
+    "source": "Renaming…",
+    "hints": [
+      "dict:client.playerRename.renaming"
+    ]
+  },
+  {
+    "source": "Rent extra lane",
+    "hints": [
+      "dict:client.stationJobs.rentLane"
+    ]
+  },
+  {
+    "source": "Rent guest storage",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Repairs ended ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Replenishes Slingshot Nuclear Fuel Cartridges.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Replenishes station Uranium.",
+    "hints": [
+      "dict:client.communalProjects.replenishesStationUranium"
+    ]
+  },
+  {
+    "source": "Report",
+    "hints": [
+      "dict:pro.report"
+    ]
+  },
+  {
+    "source": "Report ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Request failed.",
+    "hints": [
+      "dict:common.errors.requestFailed"
+    ]
+  },
+  {
+    "source": "Request is too large.",
+    "hints": [
+      "dict:server.index.requestIsTooLarge"
+    ]
+  },
+  {
+    "source": "Request limit exceeded",
+    "hints": [
+      "dict:server.index.requestLimitExceeded"
+    ]
+  },
+  {
+    "source": "Required components",
+    "hints": [
+      "dict:shared.tutorial.printComponentsThenFabricate"
+    ]
+  },
+  {
+    "source": "Required printing materials",
+    "hints": [
+      "dict:shared.tutorial.requiredPrintingMaterials"
+    ]
+  },
+  {
+    "source": "Requires ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Requires at least one whole maintenance module or positive fuel usage.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Requires Captain level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Requires Mining level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Requires positive fuel usage",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Requires: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Reroll this task",
+    "hints": [
+      "dict:dailyTasks.reroll"
+    ]
+  },
+  {
+    "source": "Resend code",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Resend in ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "RESERVED IN BUY ORDERS",
+    "hints": [
+      "dict:client.stationMarket.reservedInBuyOrders"
+    ]
+  },
+  {
+    "source": "Reset all talent ranks",
+    "hints": [
+      "dict:client.talents.resetRanks"
+    ]
+  },
+  {
+    "source": "Reset all talent ranks?",
+    "hints": [
+      "dict:client.talents.confirmRespec"
+    ]
+  },
+  {
+    "source": "Reset filters",
+    "hints": [
+      "dict:client.stationsDirectory.reset"
+    ]
+  },
+  {
+    "source": "Resize ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Resize ship and station inventory panes",
+    "hints": [
+      "dict:client.stationInventory.resizeInventories"
+    ]
+  },
+  {
+    "source": "Resolve the pending renewal before redeeming a token.",
+    "hints": [
+      "dict:pro.pendingRenewal"
+    ]
+  },
+  {
+    "source": "Resources delivered to your ship project.",
+    "hints": [
+      "dict:client.communalProjects.resourcesDeliveredToYourShipProject"
+    ]
+  },
+  {
+    "source": "Restore default keys",
+    "hints": [
+      "dict:settings.resetKeybindings"
+    ]
+  },
+  {
+    "source": "Resupply",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Resupply this observation post with Radio Transmitters and Radio Receivers to earn Veyra standing.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Retrieve a Data Capsule in person; awarded at stage end",
+    "hints": [
+      "dict:banners.veyraBannerLabels.capsule_retrieval.requirement"
+    ]
+  },
+  {
+    "source": "Retry",
+    "hints": [
+      "dict:banners.retry",
+      "dict:client.playerProfile.retry"
+    ]
+  },
+  {
+    "source": "RETRY",
+    "hints": [
+      "dict:shared.tutorial.retryTransmission"
+    ]
+  },
+  {
+    "source": "Retry loading favorites",
+    "hints": [
+      "dict:client.stationsDirectory.retryFavorites"
+    ]
+  },
+  {
+    "source": "Retry loading orders",
+    "hints": [
+      "dict:client.playerStations.retryOrders"
+    ]
+  },
+  {
+    "source": "Retry loading tasks",
+    "hints": [
+      "dict:dailyTasks.retry"
+    ]
+  },
+  {
+    "source": "Retry marking as read",
+    "hints": [
+      "dict:news.retryRead"
+    ]
+  },
+  {
+    "source": "Return",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Return for submit on production dialogs",
+    "hints": [
+      "dict:settings.returnForProduction"
+    ]
+  },
+  {
+    "source": "Return to {stationName}",
+    "hints": [
+      "dict:shared.tutorial.reportToDirectorateHq"
+    ]
+  },
+  {
+    "source": "Return to your home station with the Iron ore in your cargo.\n\nClose the asteroid window.\nSelect ({homeX}, {homeY}).\nClick TRAVEL HERE to return to {stationName}.",
+    "hints": [
+      "dict:shared.tutorial.yourInitialQuotaIsSecuredCloseThe"
+    ]
+  }
+]

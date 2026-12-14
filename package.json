@@ -1,0 +1,19 @@
+{
+  "name": "orefarer-zh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "星矿远航（Orefarer）本地汉化镜像与简体中文覆盖层",
+  "scripts": {
+    "start": "node local-server.mjs",
+    "build": "node tools/build_runtime.mjs",
+    "validate": "node tools/validate_narrative.mjs && node tools/qa_translations.mjs",
+    "audit": "node tools/audit_local.mjs"
+  },
+  "dependencies": {
+    "acorn": "^8.19.2",
+    "esbuild": "^0.28.2",
+    "node-html-parser": "^9.0.22",
+    "playwright-core": "^1.66.0",
+    "ws": "^8.23.2"
+  }
+}

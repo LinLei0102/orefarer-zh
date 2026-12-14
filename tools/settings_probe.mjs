@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core'; import fs from 'node:fs';
+const session=JSON.parse(fs.readFileSync('recon/private/session.json','utf8'));
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--no-sandbox']});
+const context=await browser.newContext({viewport:{width:1600,height:1000},locale:'en-US'}); await context.addInitScript(s=>localStorage.setItem('infinite-space-mmo-guest',s),JSON.stringify(session));
+const page=await context.newPage(); await page.goto('https://play.orefarer.space/',{waitUntil:'domcontentloaded'}); await page.waitForTimeout(5000);
+await page.locator('button[title="Settings"]').click(); await page.waitForTimeout(1000);
+const html=await page.evaluate(()=>[...document.querySelectorAll('dialog,[role=dialog],.modal,.window,[class*=dialog]')].map(e=>e.outerHTML).join('\n')); fs.mkdirSync('recon/ui',{recursive:true}); fs.writeFileSync('recon/ui/settings.html',html); fs.writeFileSync('recon/ui/settings.txt',await page.locator('body').innerText()); await page.screenshot({path:'recon/ui/settings.png'});
+console.log('dialogs',html.length); console.log((await page.locator('body').innerText()).slice(-1800));
+const interesting=await page.evaluate(()=>[...document.querySelectorAll('button')].map(b=>({t:b.innerText.trim().slice(0,40),a:b.getAttribute('aria-label'),ti:b.getAttribute('title')})).filter(x=>x.t||x.a||x.ti)); fs.writeFileSync('recon/ui/settings-buttons.json',JSON.stringify(interesting,null,2)); console.log(interesting.slice(0,55).map(x=>JSON.stringify(x)).join('\n'));
+await browser.close();

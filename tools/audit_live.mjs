@@ -1,0 +1,9 @@
+import { chromium } from 'playwright-core'; import fs from 'node:fs';
+const session=JSON.parse(fs.readFileSync('recon/private/session.json','utf8')); fs.mkdirSync('recon/audit',{recursive:true});
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--no-sandbox']});
+const context=await browser.newContext({viewport:{width:1600,height:1000},locale:'zh-CN'});
+await context.addInitScript(s=>{localStorage.setItem('infinite-space-mmo-guest',s);localStorage.setItem('orefarer-zh-lang','zh');},JSON.stringify(session));
+await context.addInitScript({path:'dist/orefarer-zh.user.js'});
+const page=await context.newPage(); const errs=[]; page.on('pageerror',e=>errs.push(String(e).slice(0,300))); page.on('console',m=>{if(m.type()==='error')errs.push('console:'+m.text().slice(0,240))});
+await page.goto('https://play.orefarer.space/',{waitUntil:'domcontentloaded',timeout:60000}); await page.waitForTimeout(7000);
+const info=await page.evaluate(()=>({title:document.title,lang:document.documentElement.lang,api:window.__orefarerZH?{version:window.__orefarerZH.version,language:window.__orefarerZH.language,stats:window.__orefarerZH.getStats()}:null,text:document.body.innerText.slice(0,1600)})); console.log('errors',errs.length,errs.slice(0,6)); console.log(JSON.stringify(info.stats||info.api||info,null,1).slice(0,1600)); console.log('TEXT\n'+info.text); await page.screenshot({path:'recon/audit/live-userscript.png'}); fs.writeFileSync('recon/audit/live-body.txt',await page.locator('body').innerText()); await browser.close();

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="construction">
+      <path d="M50 50V110H110V-10H-10V15.359Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#construction)" fill="#e7bd65">
+    <path fill-rule="evenodd" d="M50 4a42 42 0 1 1 0 84 42 42 0 0 1 0-84Zm0 10a32 32 0 1 0 0 64 32 32 0 0 0 0-64Z"/>
+    <path d="M46 10h8v28h-8ZM42 48l4 7-24 15-4-7ZM58 48l24 15-4 7-24-15Z"/>
+    <path d="m50 33 12 7v14l-12 7-12-7V40ZM43 80h14v16H43Z"/>
+  </g>
+</svg>

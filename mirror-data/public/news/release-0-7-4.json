@@ -1,0 +1,7 @@
+{
+  "id": "release-0-7-4",
+  "title": "0.7.4 Release Notes",
+  "publishedAt": 1795795500000,
+  "previewHtml": "<h1>0.7.4 Release Notes</h1>\n<p>Patch version 0.7.4 was released with several changes, see the changelog here</p>",
+  "html": "<h1>0.7.4 Release Notes</h1>\n<p>Patch version 0.7.4 was released with several changes, see the changelog here</p>\n<ul><li>Fixed drone recall and traveling ship to not calculate rendevouz point correctly</li><li>Fixed storage/slots indicator in the sidebar</li><li>Minor textual changes for upcoming event stage</li></ul>"
+}

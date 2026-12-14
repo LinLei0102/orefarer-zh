@@ -1,0 +1,2 @@
+import fs from 'node:fs'; const s=fs.readFileSync('recon/index-CimZglF5.js','utf8');
+for(const q of ['Core Breach','Licensed Drone Pilot','BLUEPRINT','Blueprint','blueprintName','shipBlueprint','blueprint']){let i=-1,n=0;while((i=s.indexOf(q,i+1))>=0&&n<10){const ctx=s.slice(Math.max(0,i-250),i+330);if(q!=='blueprint'||/name:|title:|Blueprint`|Blueprint"|BLUEPRINT|[Bb]lueprint:/.test(ctx)){console.log('\n###',q,i,'\n',ctx);}n++;}}

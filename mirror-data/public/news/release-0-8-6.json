@@ -1,0 +1,7 @@
+{
+  "id": "release-0-8-6",
+  "title": "0.8.6 Release Notes",
+  "publishedAt": 1796980636000,
+  "previewHtml": "<h1>0.8.6 Release Notes</h1>\n<p>This release contains some minor QoL improvements and mobile preparation code</p>",
+  "html": "<h1>0.8.6 Release Notes</h1>\n<p>This release contains some minor QoL improvements and mobile preparation code</p>\n<h2>Map visibility</h2>\n<ul><li>In Settings, you can turn other players’ ship glow and trails on or off independently.</li><li>Ship trails appear only at normal zoom.</li><li>At medium zoom, explored tiles keep their shading and outdated surveys show a dotted outline, even on empty tiles.</li></ul>\n<h2>Other</h2>\n<ul><li>The tutorial could let the beginner 0.5m3 Iron Contract expire, now it will stay around.</li><li>You can now enter amounts in production dialogs when not docked</li><li>When typing a number higher than 100 in the printing/fabrication dialog, it reverts to 100</li><li>You can now type formula&#39;s into refinery/printing/fabrication dialog input numbers</li></ul>\n<h2>Mobile preparation</h2>\n<p>This release contains a few changes that allow iOS and Android mobile apps to communicate with the game.</p>"
+}

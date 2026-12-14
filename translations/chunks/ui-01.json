@@ -1,0 +1,1682 @@
+[
+  {
+    "source": "\nError generating stack: ",
+    "hints": [
+      "bundle:91"
+    ]
+  },
+  {
+    "source": "\nOpen **Asteroid Discoveries** at a station or outpost. Choose a material or alloy from the dropdown to see how many local asteroids are available to you. Your ship, drones and radars automatically share their finds with every station or outpost within ",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "\nOpen your profile and select **Edit profile** on your banner. In **Banner** or **Borders**, each locked option shows what you need to do to unlock it or how many credits it costs. Select an available option to preview it, then choose **Save**.\n\n## Skill titles\n\nReach level 20, 40, 60 or 80 in any skill to earn its Apprentice, Licensed, Veteran or Master title. Each unlock appears in your notifications.\n\nOpen **Edit profile → Title** and select an earned title under **Skill Titles**. Save to display it on your banner.\n\n## Ship appearance\n\nOpen **Edit profile → Ship** to choose a map icon for each ship class. Pick one color for all your ships and a separate color for your shuttles and delivery drones. Select **Save** to show your choices on the map.\n",
+    "hints": [
+      "bundle:102"
+    ]
+  },
+  {
+    "source": "\nSome blueprints are sold by NPCs and are always available through the **Market** at Shipyards that build those models. Other blueprints may be available from other players on the Market. You can also make your own at a Shipyard using one of these three methods.\n\n## Copy a ship, shuttle or deployable\n\n1. Park the ship or shuttle you want to copy at a Shipyard that builds its model, or have the finished deployable ready there. If you’re flying the source ship, switch to another ship first.\n2. Open **Shipyard → Blueprints** and choose **Create blueprint from ship, shuttle or deployable**. Select the model and its **Source in hangar**, then choose **Create blueprint** to pay the fee. Deliver five matching-tier Ship Design Packages for a piloted ship, or two matching-tier Shuttle Design Packages for a Porter, Boomerang or Tender, to start the timer. Fuelless copies also need their listed cartridges. Deployable copies start immediately without design packages.\n3. The source stays unavailable during copying. When the timer ends, choose **Redeem copy** to release it and place the blueprint in station storage.\n\n## Specialize a blueprint\n\n1. Open **Shipyard → Blueprints** and choose **Specialize blueprint**. Select the model and the **Blueprint specialization** you want.\n2. Check the required blueprint and materials, then choose **Start specialization** to pay the fee. Deliver the listed items to the project. Specialization consumes the input blueprint and materials.\n3. When the timer ends, choose **Redeem blueprint** to place the specialized blueprint in station storage.\n\n## Make a next-tier blueprint\n\n1. Park a ship of the preceding tier at a Shipyard that builds the target model. If you’re flying it, switch to another ship first.\n2. Open **Shipyard → Blueprints** and choose **Create next-tier blueprint from ship**. Select the model upgrade and its **Source in hangar**.\n3. Choose **Create next-tier blueprint** to pay the fee, then deliver 25 target-tier Ship Design Packages, or Shuttle Design Packages for a Porter or Boomerang, to start copying. Print these packages from refined materials. The source ship stays unavailable until redemption.\n4. When the timer ends, choose **Redeem copy** to release the original ship and place the next-tier blueprint in station storage.\n",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": " · +5 standing",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " · AMOUNT m³",
+    "hints": [
+      "dict:client.communalProjects.amountM"
+    ]
+  },
+  {
+    "source": " · Base",
+    "hints": [
+      "bundle:95,147"
+    ]
+  },
+  {
+    "source": " · capacity:",
+    "hints": [
+      "dict:client.radarControls.capacity"
+    ]
+  },
+  {
+    "source": " · cartridges",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · components",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · Disposable Delivery Drone",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " · Drag to reorder",
+    "hints": [
+      "dict:client.sidebarPanel.dragToReorder"
+    ]
+  },
+  {
+    "source": " · items",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · Leaderboard",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " · Maximum ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · Mining Bees",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " · modules",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · moving",
+    "hints": [
+      "dict:client.coordinateInfo.moving"
+    ]
+  },
+  {
+    "source": " · no discovery XP.",
+    "hints": [
+      "dict:client.radarControls.noDiscoveryXp"
+    ]
+  },
+  {
+    "source": " · OFF SCREEN",
+    "hints": [
+      "dict:client.coordinatePopover.offScreen"
+    ]
+  },
+  {
+    "source": " · payment overdue",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " · Planned: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " · Ready",
+    "hints": [
+      "dict:client.stationPages.ready"
+    ]
+  },
+  {
+    "source": " · Short",
+    "hints": [
+      "dict:client.stationPages.short"
+    ]
+  },
+  {
+    "source": " · Site to be selected",
+    "hints": [
+      "dict:client.communalProjects.siteToBeSelected"
+    ]
+  },
+  {
+    "source": " · Station size: ",
+    "hints": [
+      "dict:client.stationCard.stationSize"
+    ]
+  },
+  {
+    "source": " · Tender I",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " · UTC",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " (drag or use arrow keys)",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " (off screen)",
+    "hints": [
+      "dict:client.coordinatePopover.offScreen2"
+    ]
+  },
+  {
+    "source": " acknowledges this satisfactory execution of its plans.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " active hauling drones. Recall a drone and wait for it to dock, or gain 10 skill levels for another slot.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " and ",
+    "hints": [
+      "dict:common.fragments.and"
+    ]
+  },
+  {
+    "source": " and collect the output.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " and packaged ships.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " and refine it at a station with a compatible refinery.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " and select a ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " and starts a 7-day cooldown.",
+    "hints": [
+      "dict:client.playerRename.andStartsA7DayCooldown"
+    ]
+  },
+  {
+    "source": " and unloaded ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " approves of your curiosity now that it has been authorized.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " as the source. Copying costs ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " ASTEROID",
+    "hints": [
+      "dict:client.mapView.asteroid"
+    ]
+  },
+  {
+    "source": " asteroids you have not age-scanned before",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " at (",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": " at a ",
+    "hints": [
+      "bundle:99,99,99"
+    ]
+  },
+  {
+    "source": " at a full station. After ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " at a Shipyard",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " at a Veyra station or a player station with a Veyra Alloy Refinery.",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " at new ",
+    "hints": [
+      "bundle:91"
+    ]
+  },
+  {
+    "source": " Auxiliary Fuel Tank",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " blueprint.</p><h2>Uses</h2><p>Consumed when building 1 × ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " bonus Silver Coins",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " bonus Silver Coins.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " calls upon your tireless dedication: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " can sign in again.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " Cargo Expansion",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Cargo Expansion · Fits one Utility Slot on a matching-tier ship. Each fitted expansion adds 100% of base cargo slot depth and 50% of base travel time.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Cargo remains aboard; use Unload after making room.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Cargo remains aboard; use Unload.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Cargo remains aboard.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " cargo slots · ",
+    "hints": [
+      "dict:client.shipOperations.cargoSlots"
+    ]
+  },
+  {
+    "source": " cargo: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " cartridge slots occupied · ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " cartridges · 48 hours each.",
+    "hints": [
+      "dict:client.radarControls.cartridges48HoursEach"
+    ]
+  },
+  {
+    "source": " cartridges delivered",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " cartridges remaining",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " cartridges. Returning to the departure station.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " characters.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Codes expire after 10 minutes.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " combined faction standing",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " combined faction standing.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " commends its leading ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " complete: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " complete. Resources have been converted into progress, as instructed.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " components delivered",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " confirms completion of ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " confirms completion: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " confirms that ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " connected player",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " cr · ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " cr · 24h base",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " credits and ",
+    "hints": [
+      "bundle:2,2,2"
+    ]
+  },
+  {
+    "source": " credits available to pay the station fee.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " credits per 24 hours",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " credits per slot per 24h",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " credits per unit.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " credits, half this model’s same-tier copying fee.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " credits?",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " credits.",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " credits. Paid when queued.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " credits. Pay all dues to recover your goods.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " cubic meters",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " Current destination: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " days construction",
+    "hints": [
+      "dict:client.shipOperations.daysConstruction"
+    ]
+  },
+  {
+    "source": " days in a row to earn ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Deliver the listed inputs to start the timer.",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " Design Package",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " different asteroids",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " different stations",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Directorate + ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " Directorate contract",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " distance per leg at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " distance per leg. ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " distance while fueled. Holds ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " docked at ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " Drone Bay ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " drone bay · Holds ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " DRONES AND SHUTTLES",
+    "hints": [
+      "dict:client.mapView.drone"
+    ]
+  },
+  {
+    "source": " earned · ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " engine · Moves your ship at ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " equipment ·",
+    "hints": [
+      "dict:client.shipOperations.equipment"
+    ]
+  },
+  {
+    "source": " for 24 hours.",
+    "hints": [
+      "dict:client.stationJobs.rentalDuration"
+    ]
+  },
+  {
+    "source": " for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": " free activations remaining.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " from mining access",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " from tracked recipe",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Fuel Powered Engine",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Fuel: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " gifts or trees",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " has approved ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has approved another opportunity to serve: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has arrived. Thank you for helping out. The odds turned out to be quite reasonable.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has been scrapped. Collect the recovered materials at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " has closed.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " has ended.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " has finished work on ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has found a purpose for your surplus resources: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has opened ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has ordered you to contribute to a new project: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " hauling drone",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " hauling drone · Automatically delivers full loads of raw ore or Ice from your ship to a station and returns. Cargo ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " hauling drones.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " have ended.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " hours base construction.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " hours construction",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " hours construction · 100 m³ packaged",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " hours, collect to consume the manual and gain ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " hours. One deployed Radar per player; cannot be recovered.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " in transit",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " in your station inventory.",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " in your wallet to depart. Open Profile → Wallet to add coins.",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": " INPUT · m³",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " inputs available",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " into your storage.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is banned.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " is complete. ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is complete. No planet-sized weapons were required.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is complete. Your collective compliance has been recorded.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is no longer available.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is not the nearest station. Are you sure you want to launch hauling drones there?",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is now available in Edit profile.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is pleased to report that ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " is required.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " is resupplied.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " is reviewing station reserves. Further requisitions will be posted after the next supply assessment.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " items available",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " items delivered",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " items remaining",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " jobs at this station. The limit combines your queued, processing and completed jobs across refining, printing and fabrication.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " lasers).",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " leaderboard · Points",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " lifetime standing.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Liquid Hydrogen Cartridges · Can load: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " loading=\"lazy\" />",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " location.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ · Base travel time ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ · tank capacity:",
+    "hints": [
+      "dict:client.claimControls.mTankCapacity"
+    ]
+  },
+  {
+    "source": " m³ · Uses ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " m³ available",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ delivered",
+    "hints": [
+      "dict:client.communalProjects.mDelivered"
+    ]
+  },
+  {
+    "source": " m³ each · T",
+    "hints": [
+      "dict:client.shipOperations.mEachT"
+    ]
+  },
+  {
+    "source": " m³ for round trip",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ Fuel · ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ Fuel / distance",
+    "hints": [
+      "dict:client.shipOperations.mFuelTile"
+    ]
+  },
+  {
+    "source": " m³ Fuel per distance. Requires a T",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ Fuel/hour. One deployed Anchor per player; can be recovered and reused.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ input → ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ needed",
+    "hints": [
+      "dict:client.communalProjects.mNeeded"
+    ]
+  },
+  {
+    "source": " m³ of ",
+    "hints": [
+      "bundle:2,2,2"
+    ]
+  },
+  {
+    "source": " m³ of any materials to communal projects in person at the project site",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of cargo between stations. Remotely operated, not flyable. Holds 5 Liquid Hydrogen Cartridges and uses 1% cartridge charge per distance. Travel time: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of goods to a project using a Boomerang",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of goods with a Porter or Boomerang",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of ore",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of ore to station storage using drones",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of refined materials",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ of refined materials to a project, then returns to its launch station. Remotely operated, not flyable. Holds 5 Nuclear Fuel Cartridges and uses 1% cartridge charge per distance. Travel time: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ or ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ output",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ per slot.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " m³ remaining",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³ slots",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " m³. Flies without fuel up to ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " m³/s and returns to the carrier to unload. Base cargo ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " m³/s using two deposits on the same asteroid. Requires Mining level ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " m³/s. Requires a T",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " mines at ",
+    "hints": [
+      "bundle:94,99"
+    ]
+  },
+  {
+    "source": " Mining Laser",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " mining laser · Mines ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " mining laser. Mines ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " must contain only type.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " needs a boolean hiddenUntilUnlocked.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " needs a local ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " needs a name.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " needs a structured unlock condition.",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": " needs more empty inventory slots for this equipment.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " needs supplies for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " network.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " new or outdated coordinates",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " No eligible station found.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Nuclear Fuel Cartridges · Can load: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Nuclear Fuel Cartridges · Each powers it for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Nuclear Powered Engine",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Observation Post",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " of",
+    "hints": [
+      "dict:common.fragments.of"
+    ]
+  },
+  {
+    "source": " of 10 free lane activations remaining this period.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " of 4 used",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " of 50",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " on an asteroid containing both ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " on completion.",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": " on map",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " only accepts its specialized refined material and packaged ships.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " only. ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " open ",
+    "hints": [
+      "dict:client.constructionSites.open"
+    ]
+  },
+  {
+    "source": " or higher drone bay and ship.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " or higher ship and accepts drones up to the bay’s tier.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " or higher ship.",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " order created.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " order for ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " orders.",
+    "hints": [
+      "dict:client.marketOrderBook.orders"
+    ]
+  },
+  {
+    "source": " ore or ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " other player",
+    "hints": [
+      "dict:client.mapHover.otherPlayer"
+    ]
+  },
+  {
+    "source": " OUTPOST",
+    "hints": [
+      "dict:client.mapView.outpost"
+    ]
+  },
+  {
+    "source": " outpost-icon outpost-construction-icon",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " per distance: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " per minute · capacity 50 · private stock",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " percent quality",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " permanently for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " PLAYER",
+    "hints": [
+      "dict:client.mapView.player"
+    ]
+  },
+  {
+    "source": " printed items each",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " pro-glow pro-tint-",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " processing facility for faster refining.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " production progress",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " progress to next level",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " PROJECT",
+    "hints": [
+      "dict:client.shipOperations.project"
+    ]
+  },
+  {
+    "source": " Project Complete",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " project complete: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " project is ready: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " project requires your resources: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " projects.",
+    "hints": [
+      "dict:client.communalProjects.projects"
+    ]
+  },
+  {
+    "source": " RADAR",
+    "hints": [
+      "dict:client.mapView.radar"
+    ]
+  },
+  {
+    "source": " ready to collect at ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " reduction due to mismatched tier",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " Refining Outpost",
+    "hints": [
+      "dict:shared.communalProjects.refiningOutpost"
+    ]
+  },
+  {
+    "source": " refueling project",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " remain ready to collect.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": " remaining.",
+    "hints": [
+      "dict:client.claimControls.remaining"
+    ]
+  },
+  {
+    "source": " rented slots",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": " reports a Broken Ship at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " reports a derelict at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " reports the final delivery for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " requests deliveries for ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Requires Refining level ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " requires your contribution: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " reserved in your wallet. Departure continues while offline.",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": " s / distance",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " s/distance fueled, ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " s/distance without fuel. Slows down when fuel runs out.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " seconds between messages.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": " seconds per distance · Fuel tank ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " seconds per distance before talents",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " seconds per distance before talents. No fuel cartridges required.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " seconds per distance. Flight uses ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " seconds per distance. Requires a T",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " seconds remaining",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " ship with Fuel and Utility Slots. Designed by Droppy",
+    "hints": [
+      "bundle:2"
+    ]
+  }
+]

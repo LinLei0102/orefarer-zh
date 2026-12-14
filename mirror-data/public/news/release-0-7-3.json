@@ -1,0 +1,7 @@
+{
+  "id": "release-0-7-3",
+  "title": "0.7.3 Release Notes",
+  "publishedAt": 1795727760000,
+  "previewHtml": "<h1>0.7.3 Release Notes</h1>\n<p>Patch version 0.7.3 was released with several changes, see the changelog here</p>",
+  "html": "<h1>0.7.3 Release Notes</h1>\n<p>Patch version 0.7.3 was released with several changes, see the changelog here</p>\n<ul><li>You can now have up to 25 market orders open at each station.</li><li>Each rank of the Marketeer talent lets you place five more orders per station.</li><li>Each rank of Market Negotiator reduces your remaining market fee by 2%. The reductions compound.</li><li>Matching market orders now merge when you place or edit an order.</li><li>Slingshots now offer slower ships a faster trip for a higher fare.</li><li>The Ships and Stations pages now remember your filters.</li><li>Fixed an issue with the Drone Bay’s Nearest Station destination.</li><li>You can now view previous stages in the Veyra Event window.</li><li>Activity banners and borders now unlock as soon as you reach the milestone, and you get a notification right away.</li><li>Directorate project announcements now use a wider variety of messages.</li><li>Corrected the cargo expansion description.</li><li>Reworked the Drone Bay screen.</li><li>Project requirements now have highlighting.</li><li>You can now unlock a material for contracts by receiving it from a contract or by refining more than 100 m³ of that material in total.</li></ul>"
+}

@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const log=[];
+const uiFiles=fs.readdirSync('translations/out').filter(f=>/^ui-\d+\.zh\.json$/.test(f));
+const replacements=[
+ ['非玩家角色','NPC'],['链接 Wiki 物品','链接百科条目'],['执业','持证'],['市场专家','市场商人'],['拆解工','废料处理员'],['维拉合金精炼厂','维拉合金精炼炉'],['精炼厂','精炼炉'],['铜制采矿激光器','铜采矿激光器'],['金制激光头','金激光头'],['铁制激光头','铁激光头'],['银制激光头','银激光头'],['燃料罐电量','燃料罐充能'],['燃料罐能量','燃料罐充能'],['% 电量','% 充能'],['燃料单元电量','燃料单元充能'],['内置驱动','集成驱动器'],['集成驱动会显示','集成驱动器会显示'],['家园','母港'],['主空间站','母港空间站'],['主船坞','母港船坞'],['驻地设备','母港设备'],['通用组件','常用组件'],['公开市场订单','未成交市场订单'],['全部专长','全部专精方向'],['无专长','无专精方向'],['专用前哨站','专精前哨站'],['专精前哨站仅支持专长精炼。','专精前哨站仅支持对应专精的精炼配方。'],['空间站仓库','空间站库存']
+];
+const allowStorageInventory=['in your station inventory.','Unfilled goods returned to station inventory.','Move to Station Inventory','Load from station inventory ('];
+for(const f of uiFiles){const p='translations/out/'+f;const o=JSON.parse(fs.readFileSync(p,'utf8'));let changed=0;for(const [k,v] of Object.entries(o)){let nv=v;for(const [a,b] of replacements){if(a==='空间站仓库'){if(!allowStorageInventory.includes(k))continue;if(/station storage/i.test(k))continue;} if(nv.includes(a))nv=nv.split(a).join(b);}if(k==='Speciality'&&nv==='专长')nv='专精方向';if(k==='Equip a mining laser that supports '&&nv.trim()==='请装备可支持')nv='请装备一台能开采该材料的采矿激光器： ';if(k==='Scan the ages of '&&nv.trim()==='扫描')nv='扫描以下对象的年龄： ';if(nv!==v){o[k]=nv;changed++;log.push({file:f,key:k,from:v,to:nv});}}if(changed)fs.writeFileSync(p,JSON.stringify(o,null,2));}
+// 动态模板值的术语同步
+if(fs.existsSync('translations/out/templates.json')){const t=JSON.parse(fs.readFileSync('translations/out/templates.json','utf8'));for(const r of t){let nv=r.to;nv=nv.replace(/市场专家/g,'市场商人').replace(/燃料罐电量/g,'燃料罐充能').replace(/燃料罐能量/g,'燃料罐充能').replace(/燃料单元电量/g,'燃料单元充能').replace(/集成驱动会显示/g,'集成驱动器会显示').replace(/内置驱动/g,'集成驱动器');if(nv!==r.to){log.push({file:'templates.json',key:r.id,from:r.to,to:nv});r.to=nv;}}fs.writeFileSync('translations/out/templates.json',JSON.stringify(t,null,2));}
+// 叙事内容（只改值，不改 id/键）
+const narRepl=[['非玩家角色','NPC'],['家园空间站','母港空间站'],['家园','母港'],['专业前哨站','专精前哨站'],['铜制采矿激光器','铜采矿激光器'],['黄金激光器','金激光器'],['维拉合金精炼厂','维拉合金精炼炉'],['精炼厂','精炼炉'],['（认证）','（持证）'],['（老手）','（资深）'],['引擎改动','底层改动'],['Wiki','百科']];
+function walk(v,file,keyPath){if(typeof v==='string'){let nv=v;for(const [a,b] of narRepl)nv=nv.split(a).join(b);if(nv!==v){log.push({file,key:keyPath,from:v.slice(0,100)+'...',to:nv.slice(0,100)+'...'});return nv;}return v;}if(Array.isArray(v))return v.map((x,i)=>walk(x,file,keyPath+'['+i+']'));if(v&&typeof v==='object'){const o={};for(const [k,x] of Object.entries(v))o[k]=walk(x,file,keyPath+'.'+k);return o;}return v;}
+function processFile(p){if(!fs.existsSync(p))return;const o=JSON.parse(fs.readFileSync(p,'utf8'));const n=walk(o,p,'');fs.writeFileSync(p,JSON.stringify(n,null,2));}
+processFile('translations/out/lore.zh.json');processFile('translations/out/event.zh.json');for(const f of fs.readdirSync('translations/out/news').filter(x=>x.endsWith('.zh.json')))processFile('translations/out/news/'+f);
+fs.mkdirSync('recon/audit',{recursive:true});fs.writeFileSync('recon/audit/review-fixes-applied.json',JSON.stringify(log,null,2));console.log('changes',log.length);const counts={};for(const x of log){const k=x.file;counts[k]=(counts[k]||0)+1;}console.log(counts);

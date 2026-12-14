@@ -1,0 +1,1692 @@
+[
+  {
+    "source": "Returning to ship",
+    "hints": [
+      "dict:client.shipOperations.returningToShip"
+    ]
+  },
+  {
+    "source": "reverse cowgirl",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Review the order",
+    "hints": [
+      "dict:client.pageGuide.market.2.title"
+    ]
+  },
+  {
+    "source": "Revoke access",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Revoke access for ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Reward",
+    "hints": [
+      "dict:client.stationPages.reward"
+    ]
+  },
+  {
+    "source": "Reward per cartridge (credits)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Reward:",
+    "hints": [
+      "dict:client.requestTracking.reward"
+    ]
+  },
+  {
+    "source": "Ring station",
+    "hints": [
+      "dict:client.stationPages.ringStation"
+    ]
+  },
+  {
+    "source": "rocket-thruster",
+    "hints": [
+      "dict:pro.perkCards.3.icon"
+    ]
+  },
+  {
+    "source": "Rolling 168 hourly buckets (7 days), including the current partial hour. Times are UTC.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Rolling 24 hourly buckets, including the current partial hour. Times are UTC. Production counts on completion.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Rosewater Drift",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "rosy palm",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "rosy palm and her 5 sisters",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "rotate(-90 14 14)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "round-trip cell charge",
+    "hints": [
+      "dict:boomerang.roundTripFuel"
+    ]
+  },
+  {
+    "source": "Rounded Amber",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Rounded Blue",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Rounded Mint",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Rounded Red",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Route exceeds fuel tank range",
+    "hints": [
+      "dict:client.shipOperations.routeExceedsFuelTankRange"
+    ]
+  },
+  {
+    "source": "rusty trombone",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "s / distance",
+    "hints": [
+      "dict:units.secondsPerDistance"
+    ]
+  },
+  {
+    "source": "s hit",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "s per distance.",
+    "hints": [
+      "bundle:2,2,94"
+    ]
+  },
+  {
+    "source": "Salvage Clamp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Salvage Gantry",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Salvage operations at the derelict at ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Save",
+    "hints": [
+      "dict:banners.saveProfile",
+      "dict:client.shipOperations.saveShipName",
+      "dict:client.stationMarket.save"
+    ]
+  },
+  {
+    "source": "Save guest settings",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Save name",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Save permanent allowance",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Save radar settings",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Save refining rates",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Save refueling settings",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Saving…",
+    "hints": [
+      "dict:banners.saving"
+    ]
+  },
+  {
+    "source": "Scan the ages of ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Scans for asteroids within ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Scans for asteroids within 4 tiles of your station while powered and enabled. Other pilots can visit the station to subscribe to scan updates at your posted rate per 24 hours.",
+    "hints": [
+      "dict:client.shipOperations.deployableDescriptions.deployable_radar"
+    ]
+  },
+  {
+    "source": "Scheduled",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Scrap",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Scrap a docked ship to recover its construction materials. Empty its cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Scrap a ship",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "Scrap Handler",
+    "hints": [
+      "dict:shared.talents.scrapHandler.name"
+    ]
+  },
+  {
+    "source": "Scrap ship",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Scrapping",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "Scrapping · ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Scrapping permanently destroys ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ScrollLock",
+    "hints": [
+      "bundle:93,93"
+    ]
+  },
+  {
+    "source": "Search by output name",
+    "hints": [
+      "dict:client.stationJobs.searchByOutputName"
+    ]
+  },
+  {
+    "source": "Search by player name",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Search inventory",
+    "hints": [
+      "dict:client.inventoryDirectory.search"
+    ]
+  },
+  {
+    "source": "Search materials, parts, or equipment",
+    "hints": [
+      "dict:client.marketProductPicker.searchMaterialsPartsOrEquipment"
+    ]
+  },
+  {
+    "source": "SEARCH PRODUCTS",
+    "hints": [
+      "dict:client.marketProductPicker.searchProducts"
+    ]
+  },
+  {
+    "source": "SEARCH RECIPES",
+    "hints": [
+      "dict:client.stationJobs.searchRecipes"
+    ]
+  },
+  {
+    "source": "Search results",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Search stations",
+    "hints": [
+      "dict:client.stationsDirectory.search"
+    ]
+  },
+  {
+    "source": "Searching players…",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "SEARCHING…",
+    "hints": [
+      "dict:client.playerStations.searching"
+    ]
+  },
+  {
+    "source": "secondary admin-player-back",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary admin-players-toggle",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary chat-delete",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary chat-settings-button",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary chat-toggle",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary coordinate-popover-toggle",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary daily-reroll",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary daily-task-help",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary dialog-close",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary dialog-resize",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary discord-link",
+    "hints": [
+      "bundle:94,147"
+    ]
+  },
+  {
+    "source": "secondary drone-help-button",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary dump-stack-confirm",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary entry-link",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "secondary error-dismiss",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary event-menu-button",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary full",
+    "hints": [
+      "bundle:94,94,95"
+    ]
+  },
+  {
+    "source": "secondary full station-unload",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary header-credits",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary header-pro",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary inventory-stack-trigger",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary mobile-info-close",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary mobile-menu-toggle header-menu-toggle",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary mobile-menu-toggle station-menu-toggle",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary page-guide-trigger",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary player-name",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary profile-edit-button",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary profile-option",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary profile-option profile-title-option",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary profile-option ship-appearance-choice",
+    "hints": [
+      "bundle:95,95,95"
+    ]
+  },
+  {
+    "source": "secondary ship-module-heading",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary square-button",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary station-directory-filter-toggle",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary station-favorite-button",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "secondary station-favorite-button project-favorite-button",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary station-make-home",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "secondary station-option",
+    "hints": [
+      "bundle:95,95,95"
+    ]
+  },
+  {
+    "source": "secondary tracked-requirement-remove",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "secondary tutorial-toggle",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "Select ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Select **Build**, choose a specialization and confirm. Generalized ships need the base blueprint for that model and tier. Specialized ships need the matching specialized blueprint.",
+    "hints": [
+      "bundle:114"
+    ]
+  },
+  {
+    "source": "Select a component and type a count between the minus and plus buttons. Inputs and fees are reserved for one batch job; all copies finish together.",
+    "hints": [
+      "dict:client.pageGuide.printing.1.text"
+    ]
+  },
+  {
+    "source": "Select a hauling ore",
+    "hints": [
+      "dict:client.shipOperations.selectAHaulingOre"
+    ]
+  },
+  {
+    "source": "Select a hauling ore first.",
+    "hints": [
+      "dict:server.storeShips.selectAHaulingOreFirst"
+    ]
+  },
+  {
+    "source": "Select a product with both buy and sell orders to continue. Skip ends this guide.",
+    "hints": [
+      "dict:client.pageGuide.waiting"
+    ]
+  },
+  {
+    "source": "Select an unloading station first.",
+    "hints": [
+      "dict:server.storeShips.selectAnUnloadingStationFirst"
+    ]
+  },
+  {
+    "source": "Select available Christmas Trees",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Select available Data Capsules",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Select cargo",
+    "hints": [
+      "dict:deliveryDrones.selectCargo"
+    ]
+  },
+  {
+    "source": "Select Cargo",
+    "hints": [
+      "dict:deliveryDrones.source"
+    ]
+  },
+  {
+    "source": "Select destination",
+    "hints": [
+      "dict:deliveryDrones.selectTarget"
+    ]
+  },
+  {
+    "source": "Select equipment and choose a quantity for one batch job. Inputs and fees are reserved upfront; all copies finish together. Collect finished equipment while docked.",
+    "hints": [
+      "dict:client.pageGuide.fabricating.2.text"
+    ]
+  },
+  {
+    "source": "Select ore",
+    "hints": [
+      "dict:client.shipOperations.selectOre"
+    ]
+  },
+  {
+    "source": "Select station",
+    "hints": [
+      "dict:client.shipOperations.selectStation"
+    ]
+  },
+  {
+    "source": "Select stored Bee",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Select stored drone",
+    "hints": [
+      "dict:client.shipOperations.selectStoredDrone"
+    ]
+  },
+  {
+    "source": "Select target",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Selected coordinate ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Selected coordinate information",
+    "hints": [
+      "dict:settings.keyActions.coordinate"
+    ]
+  },
+  {
+    "source": "Selects the nearest station when mining starts or a drone launches.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Sell",
+    "hints": [
+      "dict:marketSides.sell"
+    ]
+  },
+  {
+    "source": "SELL ORDERS",
+    "hints": [
+      "dict:client.marketOrderBook.sellOrders"
+    ]
+  },
+  {
+    "source": "Sell some Iron",
+    "hints": [
+      "dict:shared.tutorial.sellSomeIron"
+    ]
+  },
+  {
+    "source": "Seller",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Send",
+    "hints": [
+      "dict:client.chat.send"
+    ]
+  },
+  {
+    "source": "Send a broadcast",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Send a chat message",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Send broadcast",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Send message",
+    "hints": [
+      "dict:pro.supportSend"
+    ]
+  },
+  {
+    "source": "Send report",
+    "hints": [
+      "dict:pro.reportSend"
+    ]
+  },
+  {
+    "source": "Send verification code",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Sending…",
+    "hints": [
+      "dict:pro.supportSending"
+    ]
+  },
+  {
+    "source": "Sensor Array",
+    "hints": [
+      "dict:shared.recipes.sensorArray"
+    ]
+  },
+  {
+    "source": "Sent (UTC)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Sentinel",
+    "hints": [
+      "dict:server.stationNames.sentinel"
+    ]
+  },
+  {
+    "source": "Serenity",
+    "hints": [
+      "dict:server.slingshotNames.names.14"
+    ]
+  },
+  {
+    "source": "Server error.",
+    "hints": [
+      "dict:server.index.serverError"
+    ]
+  },
+  {
+    "source": "Server is busy. Try again shortly.",
+    "hints": [
+      "dict:server.requestSecurity.serverIsBusyTryAgainShortly"
+    ]
+  },
+  {
+    "source": "Services",
+    "hints": [
+      "dict:client.stationsDirectory.services"
+    ]
+  },
+  {
+    "source": "Session expired.",
+    "hints": [
+      "dict:common.errors.sessionExpired"
+    ]
+  },
+  {
+    "source": "Session expired. Choose a name.",
+    "hints": [
+      "dict:client.main.sessionExpiredChooseAName"
+    ]
+  },
+  {
+    "source": "Set sign-in email",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Set sign-in email for ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Set the number of copies. Compare **Cost** and **Stored**, then put any missing refined materials into your private storage at this station.",
+    "hints": [
+      "bundle:135"
+    ]
+  },
+  {
+    "source": "Set up a job",
+    "hints": [
+      "dict:client.pageGuide.refining.1.title"
+    ]
+  },
+  {
+    "source": "Settings",
+    "hints": [
+      "dict:settings.title",
+      "dict:settings.keyActions.settings"
+    ]
+  },
+  {
+    "source": "sh!+",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "sh!t",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "sh!t*",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "shared:",
+    "hints": [
+      "dict:client.stationJobs.sharedLanes"
+    ]
+  },
+  {
+    "source": "shaved beaver",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "shaved pussy",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Sheets of wrapping paper",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shift",
+    "hints": [
+      "dict:common.labels.shiftKey"
+    ]
+  },
+  {
+    "source": "Ship",
+    "hints": [
+      "dict:banners.editorTabs.ship",
+      "dict:navigation.ship",
+      "dict:client.shipOperations.shipColumn",
+      "dict:client.stationJobs.ship"
+    ]
+  },
+  {
+    "source": "Ship ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": "Ship / drone type",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Ship Blueprints",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "Ship cargo",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "SHIP CARGO",
+    "hints": [
+      "dict:inventory.labels.shipCargoHeading"
+    ]
+  },
+  {
+    "source": "Ship cargo inventory filled while mining",
+    "hints": [
+      "dict:client.infoPanel.shipCargoInventoryFilledWhileMining"
+    ]
+  },
+  {
+    "source": "Ship cargo is empty.",
+    "hints": [
+      "dict:inventory.errors.emptyShipCargo"
+    ]
+  },
+  {
+    "source": "Ship cargo needs a Claim Anchor.",
+    "hints": [
+      "dict:server.storeClaims.shipCargoNeedsAClaimAnchor"
+    ]
+  },
+  {
+    "source": "Ship cargo needs a Radar.",
+    "hints": [
+      "dict:server.storeRadar.shipCargoNeedsARadar"
+    ]
+  },
+  {
+    "source": "Ship cargo slots",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Ship cargo used",
+    "hints": [
+      "dict:client.worldPages.shipCargoUsed"
+    ]
+  },
+  {
+    "source": "Ship color",
+    "hints": [
+      "dict:shipAppearance.color"
+    ]
+  },
+  {
+    "source": "Ship construction",
+    "hints": [
+      "dict:shared.notificationCopy.shipConstruction"
+    ]
+  },
+  {
+    "source": "SHIP CONSTRUCTION PROJECT",
+    "hints": [
+      "dict:client.shipOperations.shipConstructionProject"
+    ]
+  },
+  {
+    "source": "Ship Constructor",
+    "hints": [
+      "dict:banners.unlockSkills.ship_constructor",
+      "dict:skillNames.shipConstructor"
+    ]
+  },
+  {
+    "source": "Ship details",
+    "hints": [
+      "dict:settings.keyActions.ship"
+    ]
+  },
+  {
+    "source": "SHIP DETAILS",
+    "hints": [
+      "dict:client.infoPanel.shipDetails"
+    ]
+  },
+  {
+    "source": "Ship Engine",
+    "hints": [
+      "dict:client.worldPages.shipEngine"
+    ]
+  },
+  {
+    "source": "Ship Equipment",
+    "hints": [
+      "dict:inventory.labels.shipEquipment"
+    ]
+  },
+  {
+    "source": "Ship glow",
+    "hints": [
+      "dict:pro.perkCards.2.title",
+      "dict:pro.colorLabels.shipHue"
+    ]
+  },
+  {
+    "source": "Ship has no mining laser equipped.",
+    "hints": [
+      "dict:server.store.shipHasNoMiningLaserEquipped"
+    ]
+  },
+  {
+    "source": "Ship interfaces",
+    "hints": [
+      "dict:inventory.labels.shipInterfaces"
+    ]
+  },
+  {
+    "source": "Ship inventory",
+    "hints": [
+      "dict:settings.keyActions.inventory"
+    ]
+  },
+  {
+    "source": "Ship Inventory",
+    "hints": [
+      "dict:client.stationInventory.shipInventory"
+    ]
+  },
+  {
+    "source": "Ship inventory slots",
+    "hints": [
+      "dict:client.inventorySlots.shipInventorySlots"
+    ]
+  },
+  {
+    "source": "Ship is not traveling.",
+    "hints": [
+      "dict:server.store.shipIsNotTraveling"
+    ]
+  },
+  {
+    "source": "Ship laser cannot mine this material.",
+    "hints": [
+      "dict:server.store.shipLaserCannotMineThisMaterial"
+    ]
+  },
+  {
+    "source": "Ship Liquid Hydrogen: ",
+    "hints": [
+      "dict:client.claimControls.shipFuel"
+    ]
+  },
+  {
+    "source": "Ship model",
+    "hints": [
+      "dict:client.playerProfile.shipModel"
+    ]
+  },
+  {
+    "source": "Ship name",
+    "hints": [
+      "dict:client.playerProfile.shipName"
+    ]
+  },
+  {
+    "source": "Ship name (public, optional)",
+    "hints": [
+      "dict:client.shipOperations.shipNamePublicOptional"
+    ]
+  },
+  {
+    "source": "Ship names may contain up to 20 characters using only A–Z, a–z, 0–9, underscores (_), dashes (-), or single spaces between words.",
+    "hints": [
+      "dict:shared.ships.shipNameAllowedCharacters"
+    ]
+  },
+  {
+    "source": "Ship Nuclear Fuel Cartridges: ",
+    "hints": [
+      "dict:client.radarControls.shipFuelCartridges"
+    ]
+  },
+  {
+    "source": "Ship scrapping complete",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Ship trail",
+    "hints": [
+      "dict:pro.perkCards.3.title",
+      "dict:pro.colorLabels.shipTrail"
+    ]
+  },
+  {
+    "source": "Ship type",
+    "hints": [
+      "dict:client.fleetDirectory.shipType"
+    ]
+  },
+  {
+    "source": "Ship type / custom name",
+    "hints": [
+      "dict:client.fleetDirectory.typeAndName"
+    ]
+  },
+  {
+    "source": "Ship views",
+    "hints": [
+      "dict:client.stationInventory.shipViews"
+    ]
+  },
+  {
+    "source": "ship-project-confirm-dialog station-home-confirm-dialog",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Ship, travel, and mining information",
+    "hints": [
+      "dict:client.infoPanel.shipTravelAndMiningInformation"
+    ]
+  },
+  {
+    "source": "ship:compact",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "ship:docked-inventory",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Ships",
+    "hints": [
+      "dict:settings.keyActions.ships",
+      "dict:navigation.ships"
+    ]
+  },
+  {
+    "source": "Ships here",
+    "hints": [
+      "dict:client.stationsDirectory.shipsHere"
+    ]
+  },
+  {
+    "source": "ships:compact",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Shipwright",
+    "hints": [
+      "dict:shared.talents.shipwright.name"
+    ]
+  },
+  {
+    "source": "Shipyard",
+    "hints": [
+      "dict:navigation.shipyard"
+    ]
+  },
+  {
+    "source": "Shipyard jobs",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Show ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "Show a dialog to all currently connected players. Players who connect later will not receive it.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Show active players",
+    "hints": [
+      "dict:client.connectionStatus.showActivePlayers"
+    ]
+  },
+  {
+    "source": "Show all",
+    "hints": [
+      "dict:client.notifications.showAll"
+    ]
+  },
+  {
+    "source": "Show departing",
+    "hints": [
+      "dict:client.fleetDirectory.showDeparting"
+    ]
+  },
+  {
+    "source": "Show faction standing leaderboard",
+    "hints": [
+      "dict:client.main.showDirectorateStandingLeaderboard"
+    ]
+  },
+  {
+    "source": "Show incoming",
+    "hints": [
+      "dict:client.fleetDirectory.showIncoming"
+    ]
+  },
+  {
+    "source": "Show leaderboard",
+    "hints": [
+      "dict:lore.showLeaderboard"
+    ]
+  },
+  {
+    "source": "Show notifications, ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "SHOW ON MAP",
+    "hints": [
+      "dict:common.actions.showOnMap"
+    ]
+  },
+  {
+    "source": "Show other players’ ship glow",
+    "hints": [
+      "dict:settings.showOtherShipGlow"
+    ]
+  },
+  {
+    "source": "Show other players’ ship trails",
+    "hints": [
+      "dict:settings.showOtherShipTrails"
+    ]
+  },
+  {
+    "source": "Show timestamps",
+    "hints": [
+      "dict:client.chat.showTimestamps"
+    ]
+  },
+  {
+    "source": "Show transaction history",
+    "hints": [
+      "dict:client.main.showTransactionHistory"
+    ]
+  },
+  {
+    "source": "Show traveling",
+    "hints": [
+      "dict:client.fleetDirectory.showTraveling"
+    ]
+  },
+  {
+    "source": "Show tutorial",
+    "hints": [
+      "dict:shared.tutorial.showTutorial"
+    ]
+  },
+  {
+    "source": "Showing 100 deliveries. Collect to reveal more.",
+    "hints": [
+      "dict:client.stationMarket.showing100DeliveriesCollectToRevealMore"
+    ]
+  },
+  {
+    "source": "Showing the best 20 public prices per side.",
+    "hints": [
+      "dict:client.stationMarket.showingTheBest20PublicPricesPer"
+    ]
+  },
+  {
+    "source": "Showing up to 25 matching players.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shut down",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shut down project?",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shutting down…",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shuttle",
+    "hints": [
+      "dict:client.stationJobs.shuttle"
+    ]
+  },
+  {
+    "source": "Shuttle Blueprints",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "SHUTTLE CONSTRUCTION PROJECT",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Shuttle Fuel Efficiency",
+    "hints": [
+      "dict:shared.talents.shuttleFuelEfficiency.name"
+    ]
+  },
+  {
+    "source": "Shuttle Packing",
+    "hints": [
+      "dict:shared.talents.shuttlePacking.name"
+    ]
+  },
+  {
+    "source": "Shuttles",
+    "hints": [
+      "bundle:95,95,95"
+    ]
+  },
+  {
+    "source": "Shuttles and delivery drones",
+    "hints": [
+      "dict:deliveryDrones.title"
+    ]
+  },
+  {
+    "source": "Side",
+    "hints": [
+      "dict:client.stationMarket.side"
+    ]
+  },
+  {
+    "source": "Sidereal",
+    "hints": [
+      "dict:server.stationNames.sidereal"
+    ]
+  },
+  {
+    "source": "Sign in",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "SIGN IN",
+    "hints": [
+      "dict:client.main.signIn"
+    ]
+  },
+  {
+    "source": "Sign in with email",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "Sign in with email on each browser. Your old access key no longer works.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Sign-in email",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Sign-in email saved.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "SIGNING IN…",
+    "hints": [
+      "dict:client.main.signingIn"
+    ]
+  },
+  {
+    "source": "Silicarb",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Silicarb Casing",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Silicon",
+    "hints": [
+      "dict:materials.silicon"
+    ]
+  },
+  {
+    "source": "Silicon Laser Head",
+    "hints": [
+      "dict:shared.recipes.siliconLaserHead"
+    ]
+  },
+  {
+    "source": "Silicon Miner",
+    "hints": [
+      "dict:shared.talents.siliconMiner.name"
+    ]
+  },
+  {
+    "source": "Silver",
+    "hints": [
+      "dict:materials.silver"
+    ]
+  },
+  {
+    "source": "Silver Coin",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Silver Coin wallet",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Silver Coins",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Silver Coins in wallet",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "Silver Laser Head",
+    "hints": [
+      "dict:shared.recipes.silverLaserHead"
+    ]
+  },
+  {
+    "source": "Silver Miner",
+    "hints": [
+      "dict:shared.talents.silverMiner.name"
+    ]
+  },
+  {
+    "source": "Silver-plated Circuit Board",
+    "hints": [
+      "dict:shared.recipes.silverPlatedCircuitBoard"
+    ]
+  },
+  {
+    "source": "Single use: the drone is deleted on arrival. Cargo that cannot be stored or is no longer needed by the project is trashed. Unused fuel is lost.",
+    "hints": [
+      "dict:deliveryDrones.lossWarning"
+    ]
+  },
+  {
+    "source": "Single-use delivery drone · One 50 m³ cargo slot · 60 seconds per distance · 5 m³ Liquid Hydrogen or Methane tank · Uses 0.05 m³ per distance. 100 m³ packed · Unpack and deploy from the Ships page. Visible to every player in flight.",
+    "hints": [
+      "dict:deliveryDrones.description"
+    ]
+  },
+  {
+    "source": "Site selected at launch",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Skill Level Up",
+    "hints": [
+      "dict:shared.notificationCopy.skillLevelUp"
+    ]
+  },
+  {
+    "source": "Skill Titles",
+    "hints": [
+      "dict:banners.skillTitles"
+    ]
+  },
+  {
+    "source": "Skills",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "SKILLS",
+    "hints": [
+      "dict:client.talents.tabs.skills"
+    ]
+  },
+  {
+    "source": "Skills and talents copied.",
+    "hints": [
+      "dict:client.worldPages.skillsExportCopied"
+    ]
+  },
+  {
+    "source": "Skip guide",
+    "hints": [
+      "dict:client.pageGuide.skip"
+    ]
+  },
+  {
+    "source": "Skipping view transition because document visibility state has become hidden.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Skipping view transition because viewport size changed.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Sleek",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Slingshot",
+    "hints": [
+      "bundle:94,95,95"
+    ]
+  },
+  {
+    "source": "Slingshot flight",
+    "hints": [
+      "bundle:95,95,147"
+    ]
+  },
+  {
+    "source": "Slingshot travel",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "slingshot:",
+    "hints": [
+      "bundle:95,147,147"
+    ]
+  },
+  {
+    "source": "Slot",
+    "hints": [
+      "dict:client.inventorySlots.slot"
+    ]
+  },
+  {
+    "source": "Slot Container",
+    "hints": [
+      "dict:shared.stationEquipment.slotContainer"
+    ]
+  },
+  {
+    "source": "Slots",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "SLOTS",
+    "hints": [
+      "dict:client.worldPages.slots"
+    ]
+  },
+  {
+    "source": "slots · ",
+    "hints": [
+      "dict:client.stationPages.slots"
+    ]
+  },
+  {
+    "source": "Slots after payment",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "Small (10px)",
+    "hints": [
+      "dict:client.chat.fontSizes.0"
+    ]
+  },
+  {
+    "source": "Snow Sculptor",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Snowflake",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "Snowmen",
+    "hints": [
+      "bundle:94"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="220" viewBox="0 0 344 220" role="img" aria-labelledby="title desc">
+  <title id="title">Twinfin ship marker</title>
+  <desc id="desc">The compact Twinfin hull and rear engine, with its paired projecting fins relocated beside the engine at the left and a closed, chamfered bow at the right.</desc>
+  <path fill="#d7eee0" fill-rule="evenodd" d="
+    M0 74 12 63h8v94h-8L0 146Z
+    M28 57h44v106H40l-12-12Z
+    M28 0h48l80 30v20H28Z
+    M28 170h128v20l-80 30H28Z
+    M80 50h108v120H80Z
+    M196 50h68l80 44v32l-80 44h-68Z
+    M104 63h53v9h-53Z
+    M104 148h53v9h-53Z
+    M48 16h21l40 16H48Z
+    M48 188h61l-40 16H48Z
+    M224 78h34l40 22h-74Z
+    M224 120h74l-40 22h-34Z
+  "/>
+</svg>

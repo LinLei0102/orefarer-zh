@@ -1,0 +1,1682 @@
+[
+  {
+    "source": " silver coin",
+    "hints": [
+      "bundle:94,147"
+    ]
+  },
+  {
+    "source": " Silver Coin",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": " Silver Coins.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " site at ",
+    "hints": [
+      "bundle:2,95"
+    ]
+  },
+  {
+    "source": " skill reached level ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " SLINGSHOT",
+    "hints": [
+      "dict:client.mapView.slingshot"
+    ]
+  },
+  {
+    "source": " slot",
+    "hints": [
+      "dict:client.main.slot"
+    ]
+  },
+  {
+    "source": " slot ",
+    "hints": [
+      "dict:client.main.slot2"
+    ]
+  },
+  {
+    "source": " slots",
+    "hints": [
+      "dict:client.infoPanel.slots"
+    ]
+  },
+  {
+    "source": " slots ·",
+    "hints": [
+      "dict:client.stationCard.slots"
+    ]
+  },
+  {
+    "source": " standing, and is returning to its departure station.",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " standing.",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " STATION",
+    "hints": [
+      "dict:client.mapView.station"
+    ]
+  },
+  {
+    "source": " station owner = ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " stationary player",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " subscription token",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " Supports Auto Launch when mining starts and manual dispatch of partial loads.",
+    "hints": [
+      "dict:client.fabricationDescription.t4DroneBayPerks"
+    ]
+  },
+  {
+    "source": " Survey results within ten distance have been issued to every contributor. ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " teleported to ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " The source stays unavailable until you redeem the finished blueprint.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " tiles away",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " tiles of your station while powered and enabled. Other pilots can visit the station to subscribe to scan updates at your posted rate per 24 hours.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " tiles. The owner and subscribers receive scan updates. Subscriptions renew every 24 hours.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " tiles. Where the circles overlap, either location can sell the discovery.\n\n## Buy coordinates\n\nDock to buy. **5 highest quality** costs 500 credits and ranks asteroids by the quality of the selected material. **All discoveries** is dynamically priced based on the number of discoveries. Each purchase earns 1 standing with the selling station’s faction.\n\nEach purchase reveals distinct asteroids. Select a purchased coordinate to locate it on the map. Asteroids you have independently found or already bought drop out of your available count at every station.\n\n## Earn from discoveries\n\nThe selling station’s faction, Directorate or Veyra, keeps 10% of the price. Each asteroid in the purchase earns an equal share of the other 90%. Pilots who independently found that asteroid with their ship, drones or radar split its share equally. Station radar finds earn rewards for the radar owner. Radar subscribers receive purchased data and do not earn a share from it. Once you buy an asteroid’s location, discovering it later cannot earn you rewards for that asteroid.\n",
+    "hints": [
+      "bundle:136"
+    ]
+  },
+  {
+    "source": " to contribute.",
+    "hints": [
+      "dict:client.communalProjects.toContribute"
+    ]
+  },
+  {
+    "source": " to earn Veyra standing.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " to mine.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " to operate this laser.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " to pilot.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " to Pioneer",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " to split stacks",
+    "hints": [
+      "dict:inventory.fragments.toSplitStacks"
+    ]
+  },
+  {
+    "source": " tokens will sell instantly against matching buy orders. The remaining ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " total XP",
+    "hints": [
+      "bundle:2,2,2"
+    ]
+  },
+  {
+    "source": " TP total",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " TP.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " TRAVEL DESTINATION",
+    "hints": [
+      "dict:client.mapView.travelDestination"
+    ]
+  },
+  {
+    "source": " unavailable from commissioning until blueprint redemption.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " under construction at ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " unread message",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": " using the requirements below.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " UTC.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " UTC. The first hour may be partial.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " Veyra commends its leading contributors: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " waiting",
+    "hints": [
+      "dict:client.stationJobs.waiting"
+    ]
+  },
+  {
+    "source": " WebP image.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " whole modules to qualify",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": " will be listed.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " will not be pursued. Your resources have served the valuable purpose of informing this decision.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": " with a parked ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": " XP. Each pilot can have one manual at a time per station, across both skills.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": " XP. Legacy manuals are used first.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": ", active travel destination",
+    "hints": [
+      "dict:client.main.activeTravelDestination"
+    ]
+  },
+  {
+    "source": ", asteroid",
+    "hints": [
+      "dict:client.main.asteroid"
+    ]
+  },
+  {
+    "source": ", earning ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": ", inhabited planet",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": ", maximum-scale=1",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": ", mines ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ", observed by your drone",
+    "hints": [
+      "dict:client.main.observedByYourDrone"
+    ]
+  },
+  {
+    "source": ", report with resources: ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ", space station",
+    "hints": [
+      "dict:client.main.spaceStation"
+    ]
+  },
+  {
+    "source": ", survey outdated",
+    "hints": [
+      "dict:client.main.surveyOutdated"
+    ]
+  },
+  {
+    "source": ", your radar",
+    "hints": [
+      "dict:client.main.yourRadar"
+    ]
+  },
+  {
+    "source": ", your ship",
+    "hints": [
+      "dict:client.main.yourShip"
+    ]
+  },
+  {
+    "source": "; earned ",
+    "hints": [
+      "bundle:2,2"
+    ]
+  },
+  {
+    "source": "; expires=",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "; path=",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "; visit ",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": ": storage could not accept it or the project no longer needed it.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ": unlimited acceptance",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "::view-transition",
+    "hints": [
+      "bundle:93,94"
+    ]
+  },
+  {
+    "source": "::view-transition-",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "::view-transition-group(",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": "::view-transition-group(root)",
+    "hints": [
+      "bundle:93"
+    ]
+  },
+  {
+    "source": ":laser:",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "? You lose all delivered inputs and any fees paid.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "?args[]=",
+    "hints": [
+      "bundle:86,86"
+    ]
+  },
+  {
+    "source": "?before=",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "?cursor=",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "?players=true",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ". Any reports of tiredness will be filed accordingly.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Deliver repair supplies for six hours after discovery.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ". Deliver the 25 design packages below to start research. Redeeming returns the source intact and grants one blueprint.</p>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": ". Derelict Scrap can be mined there for 24 hours after discovery.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ". Drains ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Gratitude will be issued in the approved quantity.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". If you’ve been looking for a useful side quest, this one pays.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". No ancient prophecy is involved. We checked with Planning.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Personal plans have been deemed less important.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Please keep your relief orderly.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Please redirect your unquestioning dedication to an approved objective.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Previous enthusiasm has been reclassified as a clerical error.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Primary material: ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ". Refine the ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": ". Requires a T",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Set a course, check your fuel, and help us get it done.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Thank you to all contributors, including anyone who took the scenic route through an asteroid field.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". The burden of choice has been removed.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". The craft’s page lists the full construction recipe.</p><h2>Obtaining this blueprint</h2>",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": ". The input blueprint and materials are consumed. The fee is ",
+    "hints": [
+      "bundle:99"
+    ]
+  },
+  {
+    "source": ". The prescribed outcome has been achieved.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Their service sets the required standard.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". This cannot be cancelled.",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": ". This is your opportunity to demonstrate compliance.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". You are welcome.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ". Your enthusiasm has been assumed.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "./canvas-line-chart-CS1R1vp4.js",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "./mobile-launch-DnThlPO1.js",
+    "hints": [
+      "bundle:147,147"
+    ]
+  },
+  {
+    "source": "./mobile-push-B5vOTH-T.js",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".Consumer",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": ".coordinate-popover-toggle",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": ".css",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": ".dialog-body, .info-panel",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".dialog-close",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".dialog-header",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".dialog-resize",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".dialog-tabs",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".grid",
+    "hints": [
+      "bundle:94,147"
+    ]
+  },
+  {
+    "source": ".grid button",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".header-menu-toggle",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".header-menu-toggle[aria-expanded=\"false\"]",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".info-panel",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": ".info-panel [data-sidebar-id=\"ship\"]",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".info-panel [data-sidebar-id=\"station\"]",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": ".info-panel [data-tutorial=\"open-station\"]",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": ".map-axis-x",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".map-axis-y",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".map-header",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".market-product-picker",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".moving-ship.drone-icon, .moving-ship.delivery-drone-icon, .mining-bee-icon",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".moving-ship.player-icon",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".ship-icon",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".sidebar-panel-toggle",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".sidebar-panel-toggle[aria-expanded=\"false\"]",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".station-contract:not(.station-contract-waiting)",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".station-form",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".station-menu-toggle",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".station-options",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": ".station-production-picker",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": ".station-production-queue",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": ".stationary-players",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".svg",
+    "hints": [
+      "bundle:94,95,147"
+    ]
+  },
+  {
+    "source": ".svg)",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": ".tile-travel-controls",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": ".tile-travel-summary",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "· Station size: ",
+    "hints": [
+      "dict:client.stationPages.stationSize"
+    ]
+  },
+  {
+    "source": "’s player station",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "’s Player Station",
+    "hints": [
+      "bundle:2,95"
+    ]
+  },
+  {
+    "source": "\" already registered. Cannot register plugins twice.",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "\" alt=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "\" class=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "\" class=\"news-table-center\">",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "\" colspan=\"",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "\" data-coordinate-x=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "\" data-coordinate-y=\"",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "\" data-wiki-page=\"",
+    "hints": [
+      "bundle:99,99"
+    ]
+  },
+  {
+    "source": "” for",
+    "hints": [
+      "dict:client.playerRename.for"
+    ]
+  },
+  {
+    "source": "\" plugin is not implemented on ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "\" tabindex=\"-1\">",
+    "hints": [
+      "bundle:99,99"
+    ]
+  },
+  {
+    "source": "\" tabindex=\"0\"><table><thead>",
+    "hints": [
+      "bundle:98"
+    ]
+  },
+  {
+    "source": "\" target=\"_blank\" rel=\"noopener noreferrer\">",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "\"]:enabled",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "(?<![\\p{L}\\p{N}_@.-])@([A-Za-z0-9_-]{2,20})(?![\\p{L}\\p{N}_-])",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "() { [capacitor code] }",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "()\" is not implemented on ",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "(max-width: 700px)",
+    "hints": [
+      "bundle:94,94,94"
+    ]
+  },
+  {
+    "source": "(min-width: 701px) and (hover: hover) and (pointer: fine)",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "(pointer: coarse) and (max-width: 400px), (pointer: coarse) and (orientation: landscape) and (max-height: 400px)",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "(prefers-reduced-motion: reduce)",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": ") · radius",
+    "hints": [
+      "dict:client.worldPages.radius"
+    ]
+  },
+  {
+    "source": "). Collect it before deploying another.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "). Destroy it before deploying another.",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "). If you meant to render a collection of children, use an array instead.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "). Upgrade Marketeer or cancel an open order to post another.",
+    "hints": [
+      "bundle:86"
+    ]
+  },
+  {
+    "source": "[data-crafting-amount]:enabled",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "[data-production-submit]:enabled",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "[object Object]",
+    "hints": [
+      "bundle:86,93"
+    ]
+  },
+  {
+    "source": "@unknown:0:0",
+    "hints": [
+      "bundle:87"
+    ]
+  },
+  {
+    "source": "/[a-z0-9_-]+\\.webp$",
+    "hints": [
+      "bundle:94,94"
+    ]
+  },
+  {
+    "source": "/10 tasks completed",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "/api/admin/players?",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/api/admin/players/messages?",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/api/admin/players/stats?",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/api/admin/station-income?stationId=",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/api/notifications?category=",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "/api/page-guide?page=",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/api/player-markets?itemId=",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "/banners/hover/15d08aa8-45f0-413d-8eeb-b68d5327d2e1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/24513fee-307c-482a-9a9d-2cb812d29fbd.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/347b84cc-bba2-4562-8400-5e21efbfb3e1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/3f2a6f22-cff5-40c6-8609-df9735bfafdf.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/4a926249-b437-4b10-8936-99b6e8c4480e.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/4b3de0b2-e5a3-4a78-9027-e016147b472f.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/4d4a3f5b-121a-4d29-98cf-3a7c2c2f8e20.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/54cc45bc-75d3-4edd-a246-ae3f2f71f35b.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/5575abf2-45c2-4e5f-9d01-14dd4e86cf22.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/61d0d866-f15f-4846-b638-a82fde44f4c7.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/64c21f78-393f-4122-8220-6219e447ab74.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/6bf8561e-7aa0-46eb-a015-194e873dfda1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/6f9b6da0-5f21-4316-9d49-b87ab16f8685.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/7bc49593-0120-42a7-a847-bec11c6e3bcf.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/7d18bbd5-93a1-4560-a50b-29c93c65918b.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/843f7259-77ea-4fb7-ae41-b81a4df0bd37.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/8f5233a0-a847-4e98-ac3e-d86d5764affd.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/8f95e2f4-a977-4223-b9ed-dcd825c41180.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/95720c87-81a9-4dbf-a9ac-597eb2a54eab.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/9641e295-72e0-4c2f-a440-dbb49d358137.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/a176566f-8a24-492f-8709-a6cba0b2812d.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/a4bfc408-c075-454d-8276-3fb7d1dca222.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/a6dce3d3-bfc7-4e14-97e2-4e9acfd7a3c7.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/a708a907-01b8-4752-953c-2cc18d78098c.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/a9d41415-2dac-4096-a5b3-7e110979c6f1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/ca9e8710-1d27-4587-a1e4-0261bb468cdc.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/cc44d02e-7c5d-450b-a7a9-aeafe4fd1cc1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/d1294596-a1eb-40fa-8b95-2d593e421287.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/d1c2edb8-bcdb-4979-9106-449ca1082df0.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/e803dcfd-8409-4a6a-8de4-7abc6eff224e.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/hover/eb11f453-5819-49f0-9270-1861bd2b900a.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/15d08aa8-45f0-413d-8eeb-b68d5327d2e1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/24513fee-307c-482a-9a9d-2cb812d29fbd.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/347b84cc-bba2-4562-8400-5e21efbfb3e1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/3f2a6f22-cff5-40c6-8609-df9735bfafdf.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/4a926249-b437-4b10-8936-99b6e8c4480e.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/4b3de0b2-e5a3-4a78-9027-e016147b472f.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/4d4a3f5b-121a-4d29-98cf-3a7c2c2f8e20.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/54cc45bc-75d3-4edd-a246-ae3f2f71f35b.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/5575abf2-45c2-4e5f-9d01-14dd4e86cf22.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/61d0d866-f15f-4846-b638-a82fde44f4c7.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/64c21f78-393f-4122-8220-6219e447ab74.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/6bf8561e-7aa0-46eb-a015-194e873dfda1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/6f9b6da0-5f21-4316-9d49-b87ab16f8685.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/7bc49593-0120-42a7-a847-bec11c6e3bcf.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/7d18bbd5-93a1-4560-a50b-29c93c65918b.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/843f7259-77ea-4fb7-ae41-b81a4df0bd37.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/8f5233a0-a847-4e98-ac3e-d86d5764affd.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/8f95e2f4-a977-4223-b9ed-dcd825c41180.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/95720c87-81a9-4dbf-a9ac-597eb2a54eab.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/9641e295-72e0-4c2f-a440-dbb49d358137.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/a176566f-8a24-492f-8709-a6cba0b2812d.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/a4bfc408-c075-454d-8276-3fb7d1dca222.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/a6dce3d3-bfc7-4e14-97e2-4e9acfd7a3c7.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/a708a907-01b8-4752-953c-2cc18d78098c.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/a9d41415-2dac-4096-a5b3-7e110979c6f1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/ca9e8710-1d27-4587-a1e4-0261bb468cdc.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/cc44d02e-7c5d-450b-a7a9-aeafe4fd1cc1.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/d1294596-a1eb-40fa-8b95-2d593e421287.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/d1c2edb8-bcdb-4979-9106-449ca1082df0.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/e803dcfd-8409-4a6a-8de4-7abc6eff224e.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/banners/profile/eb11f453-5819-49f0-9270-1861bd2b900a.webp",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "/icons/candy-cane.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/christmas-hat.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/christmas-star.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/christmas-tree.png",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "/icons/coins.svg",
+    "hints": [
+      "bundle:147"
+    ]
+  },
+  {
+    "source": "/icons/green-present.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/orefarer-arrowhead.svg",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/orefarer-hauler.svg",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/orefarer-ship.svg",
+    "hints": [
+      "bundle:94,94,95"
+    ]
+  },
+  {
+    "source": "/icons/orefarer-twinfin.svg",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/orefarer-wayfarer.svg",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/outpost-modular.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/pro-token.svg",
+    "hints": [
+      "bundle:94,94,95"
+    ]
+  },
+  {
+    "source": "/icons/red-present.png",
+    "hints": [
+      "bundle:94,95"
+    ]
+  },
+  {
+    "source": "/icons/snowflake.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/icons/station-ring.png",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "/planets/veyra.png",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "#directorate-projects .communal-projects",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "#directorate-projects [data-tutorial=\"project-inputs\"]",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "#directorate-standing [role=\"tabpanel\"]",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "% · Duration: ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "% at ",
+    "hints": [
+      "bundle:95"
+    ]
+  },
+  {
+    "source": "% cartridge charge",
+    "hints": [
+      "bundle:94"
+    ]
+  },
+  {
+    "source": "% chance to also recover ",
+    "hints": [
+      "bundle:95,95"
+    ]
+  },
+  {
+    "source": "% charge",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% minimum",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% of a ",
+    "hints": [
+      "bundle:2"
+    ]
+  },
+  {
+    "source": "% of one cartridge per minute while mining; stops when fuel runs out.",
+    "hints": [
+      "bundle:2"
+    ]
+  }
+]

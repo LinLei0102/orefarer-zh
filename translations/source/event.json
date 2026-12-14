@@ -1,0 +1,23 @@
+{
+  "eventId": "veyra_christmas_2026",
+  "name": "Veyra’s First Christmas",
+  "html": "<p>A Directorate operator wished the North Observation Post a merry Christmas. The Veyran on the other end thanked her, then asked what Christmas was. By the end of the shift, all four posts had heard about the decorated trees and the presents tucked beneath their branches. The Veyrans wanted to join in, and they knew just which trees to send.</p>\n<p>The first shuttles are already bringing evergreens up from the surface. The crews have saved a spot for a tree in each post’s mess hall. Now they need pilots to help decorate the trees and bring back presents for Veyra’s first Christmas.</p>\n<h2>How to participate</h2>\n<p>Bring Veyra its first Christmas trees and presents.</p>\n<ul><li>Collect trees at any Veyra observation post. Each post grows one tree per minute for you, up to 50.</li><li>Fly to a Directorate workshop at <button type=\"button\" class=\"secondary\" data-coordinate-x=\"0\" data-coordinate-y=\"0\">(0, 0)</button> or <button type=\"button\" class=\"secondary\" data-coordinate-x=\"0\" data-coordinate-y=\"-25\">(0, -25)</button>.</li></ul>\n<p><strong>For a decorated tree</strong></p>\n<ul><li>Print 5 baubles from 1 m³ of refined iron.</li><li>Fabricate 1 tree with the 5 baubles.</li></ul>\n<p><strong>For a present</strong></p>\n<ul><li>Refine 1 tree into wrapping paper.</li><li>Fabricate a Wrapped Lump of Coal with the paper and 1 m³ of refined carbon.</li></ul>\n<p><strong>Delivery</strong></p>\n<ul><li>Return either item to any Veyra post.</li><li>Hand it in for 100 credits per decorated tree or 108 per present.</li></ul>\n<p>Each item earns one point at the receiving post and one toward your global total. Every 1,000 deliveries unlock a banner and title, up to 6,000.</p>\n<p>Deliver by December 26 at 23:59:59 UTC. Leftover event goods, jobs and orders expire.</p>",
+  "boards": [
+    {
+      "key": "christmas:north",
+      "name": "North"
+    },
+    {
+      "key": "christmas:east",
+      "name": "East"
+    },
+    {
+      "key": "christmas:south",
+      "name": "South"
+    },
+    {
+      "key": "christmas:west",
+      "name": "West"
+    }
+  ]
+}

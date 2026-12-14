@@ -1,0 +1,1 @@
+import fs from 'node:fs';const s=fs.readFileSync('recon/index-CimZglF5.js','utf8');let i=-1,n=0;while((i=s.indexOf('Design Package',i+1))>=0&&n<24){console.log('\n###',i,s.slice(Math.max(0,i-260),i+320));n++;}
