@@ -79,7 +79,7 @@ function installOrefarerZH(env) {
     textStats: { translated: 0, examined: 0 },
     attrStats: { translated: 0, examined: 0 },
     rulesHit: Object.create(null),
-    menusId: null
+    menuIds: []
   };
 
   function hasLatinWord(s) { return /[A-Za-z]{2,}/.test(s); }
@@ -615,19 +615,266 @@ function installOrefarerZH(env) {
     try { doc.cookie = 'orefarer_zh_lang=' + lang + '; Path=/; SameSite=Lax'; } catch (e) {}
   }
 
+  var UPDATE_SCRIPT_ID = '9643';
+  var UPDATE_API_URL = 'https://scriptcat.org/api/v2/scripts/' + UPDATE_SCRIPT_ID;
+  var UPDATE_PAGE_URL = 'https://scriptcat.org/zh-CN/script-show-page/' + UPDATE_SCRIPT_ID;
+  var UPDATE_ENABLED_KEY = 'updateNoticesEnabled';
+  var UPDATE_DISMISSED_KEY = 'updateDismissedVersion';
+
+  function updateChannelAvailable() {
+    return !env.mirrored && !!(env.gm && typeof env.gm.xmlhttpRequest === 'function');
+  }
+
+  function readUpdatePref(key, fallback) {
+    try {
+      if (!env.gm || typeof env.gm.getValue !== 'function') return fallback;
+      var raw = env.gm.getValue(key, fallback);
+      if (typeof raw === 'boolean') return raw;
+      if (typeof raw === 'string') {
+        var v = raw.trim().toLowerCase();
+        if (v === '0' || v === 'false') return false;
+        if (v === '1' || v === 'true') return true;
+        return raw;
+      }
+      return raw == null ? fallback : raw;
+    } catch (e) { return fallback; }
+  }
+
+  function saveUpdatePref(key, value) {
+    try { if (env.gm && typeof env.gm.setValue === 'function') env.gm.setValue(key, value); } catch (e) {}
+  }
+
+  function parseVersion(raw) {
+    var m = /^[vV]?\s*(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$/.exec(String(raw || '').trim());
+    if (!m) return null;
+    return { parts: [Number(m[1]), Number(m[2]), Number(m[3])], pre: m[4] || '' };
+  }
+
+  function isNewerVersion(remote, current) {
+    var a = parseVersion(remote), b = parseVersion(current);
+    if (!a || !b) return false;
+    for (var i = 0; i < 3; i++) {
+      if (a.parts[i] !== b.parts[i]) return a.parts[i] > b.parts[i];
+    }
+    if (a.pre === b.pre) return false;
+    if (!a.pre) return true;
+    if (!b.pre) return false;
+    return a.pre > b.pre;
+  }
+
+  function versionFromScriptCatResponse(text) {
+    try {
+      var j = JSON.parse(text);
+      var raw = j && j.data && ((j.data.script && j.data.script.version) || j.data.version);
+      var p = parseVersion(raw);
+      if (!p) return null;
+      return p.parts.join('.') + (p.pre ? '-' + p.pre : '');
+    } catch (e) { return null; }
+  }
+
+  var updateState = {
+    enabled: readUpdatePref(UPDATE_ENABLED_KEY, true) !== false,
+    dismissedVersion: String(readUpdatePref(UPDATE_DISMISSED_KEY, '') || '').trim(),
+    latestVersion: null,
+    status: 'idle',
+    manualVisible: false,
+    requestId: 0
+  };
+  var updateHost = null, updateTitleEl = null, updateMessageEl = null, updateLinkEl = null, updateCloseEl = null;
+
+  function isUpdateNoticeClosed() { return !updateState.enabled || !!updateState.dismissedVersion; }
+
+  function requestLatestVersion(callback) {
+    var finished = false;
+    function done(err, version) { if (finished) return; finished = true; callback(err, version); }
+    var opts = {
+      method: 'GET',
+      url: UPDATE_API_URL + '?t=' + Date.now(),
+      timeout: 12000,
+      headers: { 'Accept': 'application/json', 'Cache-Control': 'no-cache' },
+      onload: function (res) {
+        if (!res || res.status < 200 || res.status >= 300) { done('http'); return; }
+        var version = versionFromScriptCatResponse(res.responseText || '');
+        if (!version) { done('invalid'); return; }
+        done(null, version);
+      },
+      onerror: function () { done('network'); },
+      ontimeout: function () { done('timeout'); },
+      onabort: function () { done('abort'); }
+    };
+    try {
+      var handle = env.gm.xmlhttpRequest(opts);
+      if (handle === null) done('unavailable');
+    } catch (e) { done('unavailable'); }
+  }
+
+  function ensureUpdateHost() {
+    if (updateHost && updateHost.parentNode) return;
+    var host = doc.createElement('div');
+    host.setAttribute('data-zh-ui', 'update-notice');
+    host.setAttribute('role', 'status');
+    host.setAttribute('aria-live', 'polite');
+    host.style.cssText = 'position:fixed;right:18px;top:72px;z-index:2147483000;box-sizing:border-box;width:min(360px,calc(100vw - 24px));padding:14px 42px 14px 16px;background:#1b1c1f;color:#efe9dc;border:1px solid #c79856;border-radius:10px;box-shadow:0 10px 32px rgba(0,0,0,.45);font:14px/1.55 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;text-align:left;';
+    var stop = function (ev) { ev.stopPropagation(); };
+    ['pointerdown', 'pointermove', 'pointerup', 'mousedown', 'mouseup', 'click', 'dblclick', 'wheel', 'contextmenu'].forEach(function (name) { host.addEventListener(name, stop); });
+    updateTitleEl = doc.createElement('div');
+    updateTitleEl.style.cssText = 'font-weight:700;color:#f2c47f;font-size:15px;line-height:1.35;margin-bottom:4px;';
+    updateMessageEl = doc.createElement('div');
+    updateMessageEl.style.cssText = 'color:#ece7dc;overflow-wrap:anywhere;';
+    updateLinkEl = doc.createElement('a');
+    updateLinkEl.href = UPDATE_PAGE_URL;
+    updateLinkEl.target = '_blank';
+    updateLinkEl.rel = 'noopener noreferrer';
+    updateLinkEl.style.cssText = 'display:inline-block;margin-top:9px;color:#f2c47f;font-weight:600;text-decoration:underline;text-underline-offset:2px;';
+    updateCloseEl = doc.createElement('button');
+    updateCloseEl.type = 'button';
+    updateCloseEl.textContent = '×';
+    updateCloseEl.style.cssText = 'position:absolute;top:6px;right:7px;width:30px;height:30px;padding:0;border:0;background:transparent;color:#d8d1c3;font:22px/1.1 sans-serif;cursor:pointer;border-radius:6px;';
+    updateCloseEl.addEventListener('click', function (ev) { ev.preventDefault(); dismissUpdateNotice(); });
+    host.appendChild(updateTitleEl);
+    host.appendChild(updateMessageEl);
+    host.appendChild(updateLinkEl);
+    host.appendChild(updateCloseEl);
+    updateHost = host;
+    (doc.body || doc.documentElement).appendChild(host);
+  }
+
+  function shouldShowUpdateNotice() {
+    if (!updateChannelAvailable()) return false;
+    if (updateState.status === 'update') {
+      if (updateState.manualVisible) return true;
+      return updateState.enabled && updateState.dismissedVersion !== updateState.latestVersion;
+    }
+    if (updateState.status === 'checking' || updateState.status === 'latest' || updateState.status === 'error') return updateState.manualVisible;
+    return false;
+  }
+
+  function renderUpdateNotice() {
+    if (!shouldShowUpdateNotice()) { if (updateHost) updateHost.style.display = 'none'; return; }
+    ensureUpdateHost();
+    var zh = state.lang === 'zh', kind = updateState.status, remote = updateState.latestVersion || '';
+    var title = '', message = '', link = '';
+    if (kind === 'update') {
+      title = zh ? '发现新版本 v' + remote : 'Update available: v' + remote;
+      message = zh ? '当前版本 v' + VERSION + '，ScriptCat 已发布 v' + remote + '。' : 'You have v' + VERSION + '. ScriptCat has released v' + remote + '.';
+      link = zh ? '前往 ScriptCat 更新' : 'Update on ScriptCat';
+    } else if (kind === 'latest') {
+      title = zh ? '已是最新版本' : 'You are up to date';
+      message = zh ? '当前脚本 v' + VERSION + ' 已是 ScriptCat 上的最新版本。' : 'v' + VERSION + ' is the latest version on ScriptCat.';
+    } else if (kind === 'error') {
+      title = zh ? '检查更新失败' : 'Update check failed';
+      message = zh ? '无法连接 ScriptCat，请稍后重试。' : 'Could not reach ScriptCat. Please try again later.';
+    } else {
+      title = zh ? '正在检查更新' : 'Checking for updates';
+      message = zh ? '正在连接 ScriptCat…' : 'Connecting to ScriptCat…';
+    }
+    updateHost.setAttribute('data-update-kind', kind);
+    updateTitleEl.textContent = title;
+    updateMessageEl.textContent = message;
+    updateLinkEl.textContent = link;
+    updateLinkEl.style.display = kind === 'update' ? 'inline-block' : 'none';
+    var closeLabel = zh ? '关闭更新提示' : 'Dismiss update notice';
+    updateCloseEl.setAttribute('aria-label', closeLabel);
+    updateCloseEl.title = closeLabel;
+    updateHost.style.display = 'block';
+  }
+
+  function dismissUpdateNotice() {
+    if (updateState.status === 'update' && updateState.latestVersion) {
+      updateState.dismissedVersion = updateState.latestVersion;
+      saveUpdatePref(UPDATE_DISMISSED_KEY, updateState.dismissedVersion);
+    }
+    updateState.manualVisible = false;
+    renderUpdateNotice();
+    refreshMenu();
+  }
+
+  function checkForUpdates(manual) {
+    if (!updateChannelAvailable()) {
+      if (manual) { updateState.status = 'error'; updateState.manualVisible = true; renderUpdateNotice(); }
+      return false;
+    }
+    var reqId = ++updateState.requestId;
+    if (manual) {
+      updateState.status = 'checking';
+      updateState.manualVisible = true;
+      renderUpdateNotice();
+    }
+    requestLatestVersion(function (err, remote) {
+      if (reqId !== updateState.requestId) return;
+      if (err || !remote) {
+        if (manual) { updateState.status = 'error'; updateState.manualVisible = true; renderUpdateNotice(); }
+        return;
+      }
+      var prefChanged = false;
+      updateState.latestVersion = remote;
+      if (isNewerVersion(remote, VERSION)) {
+        updateState.status = 'update';
+        if (manual) {
+          updateState.manualVisible = true;
+          if (updateState.dismissedVersion) { updateState.dismissedVersion = ''; saveUpdatePref(UPDATE_DISMISSED_KEY, ''); prefChanged = true; }
+        } else {
+          updateState.manualVisible = false;
+          if (updateState.dismissedVersion && updateState.dismissedVersion !== remote) { updateState.dismissedVersion = ''; saveUpdatePref(UPDATE_DISMISSED_KEY, ''); prefChanged = true; }
+        }
+      } else {
+        updateState.status = 'latest';
+        if (!manual) updateState.manualVisible = false;
+      }
+      renderUpdateNotice();
+      if (prefChanged) refreshMenu();
+    });
+    return true;
+  }
+
+  function toggleUpdateNotices() {
+    var closed = isUpdateNoticeClosed();
+    if (closed) {
+      updateState.enabled = true;
+      updateState.dismissedVersion = '';
+      saveUpdatePref(UPDATE_ENABLED_KEY, true);
+      saveUpdatePref(UPDATE_DISMISSED_KEY, '');
+      updateState.manualVisible = false;
+      refreshMenu();
+      if (updateState.latestVersion && isNewerVersion(updateState.latestVersion, VERSION)) {
+        updateState.status = 'update';
+        renderUpdateNotice();
+      } else {
+        updateState.status = 'idle';
+        renderUpdateNotice();
+        checkForUpdates(false);
+      }
+    } else {
+      updateState.enabled = false;
+      saveUpdatePref(UPDATE_ENABLED_KEY, false);
+      updateState.manualVisible = false;
+      renderUpdateNotice();
+      refreshMenu();
+    }
+  }
+
   function refreshMenu() {
     if (!env.gm || typeof env.gm.registerMenuCommand !== 'function') return;
-    var label = state.lang === 'zh'
-      ? '当前语言：简体中文 → 切换 English (Alt+L)'
-      : 'Current language: English → 切换简体中文 (Alt+L)';
+    var zh = state.lang === 'zh';
+    var label = zh ? '当前语言：简体中文 → 切换 English (Alt+L)' : 'Current language: English → 切换简体中文 (Alt+L)';
     try {
-      if (state.menusId != null && typeof env.gm.unregisterMenuCommand === 'function') {
-        env.gm.unregisterMenuCommand(state.menusId);
+      if (typeof env.gm.unregisterMenuCommand === 'function') {
+        for (var i = 0; i < state.menuIds.length; i++) env.gm.unregisterMenuCommand(state.menuIds[i]);
       }
     } catch (e) {}
-    try {
-      state.menusId = env.gm.registerMenuCommand(label, function () { setLanguage(state.lang === 'zh' ? 'en' : 'zh', true); });
-    } catch (e) {}
+    state.menuIds = [];
+    function add(labelText, handler) {
+      try {
+        var id = env.gm.registerMenuCommand(labelText, handler);
+        if (id != null) state.menuIds.push(id);
+      } catch (e) {}
+    }
+    add(label, function () { setLanguage(state.lang === 'zh' ? 'en' : 'zh', true); });
+    if (!env.mirrored) {
+      var closed = isUpdateNoticeClosed();
+      add(zh ? '检查更新' : 'Check for updates', function () { checkForUpdates(true); });
+      add(zh ? (closed ? '恢复更新提示（当前已关闭）' : '更新提示：已开启（点此关闭）') : (closed ? 'Restore update notices (currently off)' : 'Update notices: on (click to turn off)'), toggleUpdateNotices);
+    }
   }
 
   function setLanguage(lang, persist) {
@@ -651,6 +898,7 @@ function installOrefarerZH(env) {
       }
     }
     refreshMenu();
+    renderUpdateNotice();
     try {
       pageWin.dispatchEvent(new CustomEvent('orefarer-zh-change', { detail: { lang: lang, version: VERSION } }));
     } catch (e) {}
@@ -717,6 +965,9 @@ function installOrefarerZH(env) {
         tries++; ensureSettingsRow();
         if (tries > 100) pageWin.clearInterval(timer);
       }, 200);
+    } else {
+      // Compare with the published ScriptCat version after the game has started rendering.
+      pageWin.setTimeout(function () { checkForUpdates(false); }, 900);
     }
   }
 
@@ -730,6 +981,14 @@ function installOrefarerZH(env) {
     scan: function () { scanAll(); if (state.lang === 'zh') { processHtmlBlocks(doc); applyBlockRules(doc); } },
     setLanguage: setLanguage,
     toggleLanguage: function () { setLanguage(state.lang === 'zh' ? 'en' : 'zh', true); },
+    checkForUpdates: function (manual) { if (env.mirrored) return false; return checkForUpdates(manual !== false); },
+    toggleUpdateNotices: function () { if (!env.mirrored) toggleUpdateNotices(); },
+    getUpdateState: function () {
+      return {
+        enabled: updateState.enabled, dismissedVersion: updateState.dismissedVersion, latestVersion: updateState.latestVersion,
+        status: updateState.status, manualVisible: updateState.manualVisible, noticeVisible: !!(updateHost && updateHost.style.display !== 'none')
+      };
+    },
     getStats: function () {
       return {
         version: VERSION, language: state.lang, dictSize: dictCount, ruleCount: compiled.length,

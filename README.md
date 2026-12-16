@@ -27,12 +27,19 @@ node local-server.mjs
 安装脚本管理器（Tampermonkey、ScriptCat 等），新建脚本并粘贴 [dist/orefarer-zh.user.js](dist/orefarer-zh.user.js) 全文后保存，访问 <https://play.orefarer.space/>。
 
 - **ScriptCat 脚本猫在线安装**：[脚本猫发布页](https://scriptcat.org/zh-CN/script-show-page/9643) ｜ [直接安装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js)
-- ScriptCat 条目 ID：`9643`，版本 `1.0.2`（2026-12-17 自动同步原站 `v0.8.10` 跟版；线上直装文件与仓库内 `dist/orefarer-zh.user.js` 的 SHA-256 一致）。脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`。
+- ScriptCat 条目 ID：`9643`，版本 `1.0.3`（2026-12-17 增加更新检测、可关闭/恢复的更新提示与脚本菜单开关；线上直装文件与仓库内 `dist/orefarer-zh.user.js` 的 SHA-256 一致）。脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`。
 - 单文件自包含，无外部请求；`@match https://play.orefarer.space/*`，`@run-at document-start`。
 - 默认中文，覆盖界面、动态提示、通知、维基指南及知识库/新闻/活动叙事。
-- 语言入口遵循网游覆盖层例外：**脚本管理器菜单显示当前语言 + 快捷键 `Alt+L` 切换中英**；脚本不向游戏画面注入浮动按钮。
-- 脚本管理器菜单示例：`当前语言：简体中文 → 切换 English (Alt+L)` / `Current language: English → 切换简体中文 (Alt+L)`。
-- 自检：控制台执行 `__orefarerZH.version`、`__orefarerZH.language`、`__orefarerZH.getStats()`。
+- 语言入口遵循网游覆盖层例外：**脚本管理器菜单显示当前语言 + 快捷键 `Alt+L` 切换中英**；语言切换不注入游戏角落按钮。
+- **更新检测**：脚本启动约 0.9 秒后，通过 `GM_xmlhttpRequest` 读取 ScriptCat 条目 `9643` 的公开元数据，把远端 `version` 与本地 `@version` 按数字段比较（如 `1.0.10 > 1.0.3`）。有更新时在右上角弹出提示，显示当前/最新版本及「前往 ScriptCat 更新」链接；点 `×` 关闭。
+- **更新提示菜单开关**：脚本菜单固定提供「检查更新」和第三条提示开关：
+  - 正常状态：`更新提示：已开启（点此关闭）`；点击可暂停自动更新提示。
+  - 叉掉提示或手动关闭后：`恢复更新提示（当前已关闭）`；点击恢复，会立即重显已缓存的提示，或重新检查远端。
+  - `×` 只记住被关闭的版本；若 ScriptCat 后续发布更高版本，新版本提醒仍会自动弹出。
+  - 「检查更新」无论自动提示是否关闭都会执行：发现新版显示更新提示；已最新显示「已是最新版本」；网络失败显示「检查更新失败」，临时结果也可用 `×` 关闭。
+  - 提示与菜单文案随中英语言切换；语言、提示开关和已关闭版本分别通过 `GM_getValue/GM_setValue` 持久化。
+- 脚本管理器菜单示例（中文）：`当前语言：简体中文 → 切换 English (Alt+L)`、`检查更新`、`更新提示：已开启（点此关闭）`；英文模式对应 `Check for updates`、`Update notices: on (click to turn off)` / `Restore update notices (currently off)`。
+- 自检：控制台执行 `__orefarerZH.version`、`__orefarerZH.language`、`__orefarerZH.getStats()`、`__orefarerZH.getUpdateState()`；也可调用 `__orefarerZH.checkForUpdates()` 手动触发检测。
 
 ## 全量提取范围
 
@@ -111,6 +118,7 @@ node tools/generate_wiki_zh.mjs
 - `node tools/test_v0810_translations.mjs`：断言新版 `v0.8.10` 的个人项目、精炼交付、租赁与通知译文共 31 例。
 - `node tools/test_v0810_dom.mjs`：通知中心历史记录的富文本夹具，验证坐标按钮不丢失、可点击，并完成中→英→中往返。
 - `node tools/probe_notifications.mjs`：打开真实通知中心「管理局」分类，导出 DOM 与截图供排查。
+- `node tools/test_update_checker.mjs`：独立本地测试页 + GM 模拟，验证 39 项更新检测断言（启动检测、版本比较、手动检查/错误反馈、叉掉持久化、刷新不弹、恢复重显、关闭开关、新版本覆盖旧忽略、英文界面及 API URL）。
 - `node tools/wiki_tabs.mjs`：17 个维基页签逐页审计。
 - `node tools/audit_live.mjs`、`node tools/audit_live_narrative.mjs`：在真实原站验证油猴脚本与叙事覆盖层。
 - `node tools/verify_switching.mjs`：本地设置面板下拉切换与油猴菜单/快捷键 中→英→中 往返。
@@ -134,6 +142,7 @@ node tools/generate_wiki_zh.mjs
 - 运行时只覆盖访问过的界面与预置规则；未来上游新增活动、新闻、物品或改版 bundle 后，需按验收流程重新抓取并补译。
 - 维基指南重渲染后保留正文格式，但游戏内自动词条链接由游戏原渲染器决定；英文名自动链接在中文文本下可能减少，不影响阅读与玩法。
 - 本地镜像对已经加载进页面的动态内容通过刷新切换语言；油猴模式在单页内即时切换并还原原文。
+- 更新检测依赖 ScriptCat 元数据接口与 `GM_xmlhttpRequest` 授权；启动时网络失败会静默跳过，不打断游戏；手动「检查更新」会显示失败原因。
 
 ## 版权与致谢
 

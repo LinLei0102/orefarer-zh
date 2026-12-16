@@ -1,23 +1,23 @@
 # 《星矿远航》（Orefarer）汉化验收报告
 
-- 验收版本：汉化层 `1.0.2`（跟进 2026-12-16 上游 `v0.8.10` 更新，并修复通知中心历史记录富文本拼接）
+- 验收版本：汉化层 `1.0.3`（在 `1.0.2` 的 `v0.8.10` 完整汉化基础上，新增启动更新检测、可关闭/恢复的更新提示与脚本菜单入口）
 - 上游：<https://play.orefarer.space/>（更新日志标题 `0.8.10 Release Notes - Shuttles and Station Jobs QoL`，客户端协议版本 `0.8.1701`；页面页脚/构建串为 `v0.8.9-2`）
 - 验收日期：2026-12-17（Asia/Shanghai）
-- 发布状态：本地镜像、`dist/` 成品、GitHub `main` 与 ScriptCat 条目 `9643` 线上均为 `1.0.2`；ScriptCat 直装脚本 SHA-256 为 `a2a6c7e0295eac27f300ec3b3a5393c9701b14514737ad12441d16420b2e93b3`，与本地产物一致（GitHub 推送后由条目自动同步更新）。
-- 结论：**通过**。119 个静态前端文件全量刷新；新增公告、个人项目、搬运者精炼交付、租赁优化与说明文案已补齐；通知中心历史记录与实机 toast 均按富文本整体翻译；自动巡检未发现待处理的漏翻点。
+- 发布状态：本地镜像、`dist/` 成品与 GitHub `main` 为 `1.0.3`；ScriptCat 条目 `9643` 线上同步状态于推送后校验（见本节末尾发布验证记录）。
+- 结论：**通过**。119 个静态前端文件全量刷新；新增公告、个人项目、搬运者精炼交付、租赁优化与说明文案已补齐；通知中心历史记录与实机 toast 均按富文本整体翻译；v1.0.3 新增启动更新检测、可关闭/恢复更新提示及脚本菜单开关，专项 39/39 通过；自动巡检未发现待处理的漏翻点。
 
 ## 1. 交付物
 
 | 交付物 | 说明 |
 |---|---|
 | [local-server.mjs](../local-server.mjs) + [site/](../site/) | 可启动的本地汉化镜像与 119 个原始静态文件 |
-| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，约 1.02 MB（v1.0.2） |
+| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，1,056,791 字节（v1.0.3，含更新检测） |
 | [dist/orefarer-zh.js](../dist/orefarer-zh.js) | 本地镜像运行时 |
 | [translations/](../translations/) | 分片译文、动态模板、叙事译文、维基 HTML 与人工修订 |
 | [glossary.md](../glossary.md) | 术语表与排版约定 |
 | [README.md](../README.md) | 使用、构建、跟版与限制说明 |
 | [report/review-report.md](review-report.md) | 独立审校记录（17 项：中等 8、低 9，已全部处理） |
-| [report/screenshots/](screenshots/) | 中英设置界面、油猴实机、知识库与新闻截图 |
+| [report/screenshots/](screenshots/) | 中英设置界面、油猴实机、知识库、新闻、通知中心修复与更新提示截图 |
 
 ## 2. 基线与全量镜像
 
@@ -146,9 +146,21 @@
 **原站油猴脚本**：
 
 - 初始：中文、标题 `星矿远航`、脚本菜单仅一项 `当前语言：简体中文 → 切换 English (Alt+L)`。
-- 调用 API/菜单切换英文：标题 `Orefarer`、`lang=en`、正文出现 `Projects`/`Market` 且无中文字段；菜单更新为 `Current language: English → 切换简体中文 (Alt+L)`（旧菜单项被注销，仅一项）。
+- 调用 API/菜单切换英文：标题 `Orefarer`、`lang=en`、正文出现 `Projects`/`Market` 且无中文字段；三个菜单项均刷新为英文：`Current language: English → 切换简体中文 (Alt+L)`、`Check for updates`、`Update notices: on (click to turn off)`（旧菜单项已注销，不重复）。
 - 按 `Alt+L`：回到中文、标题/语言/正文恢复；菜单还原为中文标注。
 - 三态均 0 页面错误、0 控制台错误。
+
+### 4.7 更新检测、提示关闭与恢复（v1.0.3，2026-12-17）
+
+- **网络通道**：`dist/orefarer-zh.user.js` 元数据新增 `@grant GM_xmlhttpRequest`，构建 wrapper 优先调用 `GM_xmlhttpRequest`，兼容 `GM.xmlHttpRequest`，仅在非本地镜像的油猴模式启用。请求 `GET https://scriptcat.org/api/v2/scripts/9643?t=<时间戳>`，`Accept: application/json`、`Cache-Control: no-cache`，12 秒超时；响应解析 `data.script.version`。已从命令行实际验证公开接口与带时间戳 URL 均返回 `code:0` 及版本串。
+- **版本比较**：`parseVersion` 拆出主/次/修订数字段，`isNewerVersion` 逐段数值比较并兼容预发布后缀；`1.0.10 > 1.0.3` 已纳入测试。远端等于或低于本地不弹更新提示；非法响应/网络错误在启动时静默，在手动检查时转为可见错误。
+- **启动检测与提示**：油猴模式在 `DOMContentLoaded` 后约 0.9 秒调用一次检测；若远端更新则在页面右上角显示非模态提示，角色为 `role=status`、`aria-live=polite`，含「发现新版本 vX」「当前版本 vY，ScriptCat 已发布 vX」「前往 ScriptCat 更新」及右上角 `×` 关闭按钮（`aria-label=关闭更新提示`）。提示带 `data-zh-ui=update-notice` 隔离，不参与游戏 DOM 翻译；鼠标/指针事件不向地图传播，宽高自适应小屏。实机布局见 [update-notice-zh.png](screenshots/update-notice-zh.png)（截图使用模拟远端 v1.0.10 触发提示）。
+- **关闭记忆与恢复**：`GM_setValue('updateDismissedVersion', remote)` 记录被 `×` 关闭的版本；同一版本刷新页面不再自动弹出，菜单第三项变为「恢复更新提示（当前已关闭）」。点击恢复会清除关闭记录并立即重显已缓存的新版提示，无需重复请求；若远端又发布更高版本，即使旧版被叉掉也会重新提示并清除旧记录。
+- **提示开关**：菜单第三项本身是状态开关。开启且无关闭记录时显示「更新提示：已开启（点此关闭）」，点击后持久化 `GM_setValue('updateNoticesEnabled', false)`、立即隐藏提示、刷新后保持关闭；关闭状态显示「恢复更新提示（当前已关闭）」，点击恢复后重显/重新检测。自动提示关闭时，手动「检查更新」仍会显示本次检查结果。
+- **手动检查**：脚本菜单第二项「检查更新」调用同一检测流程，并在提示区呈递时态：检查中「正在检查更新」→ 有新版本显示持久更新提示 / 已最新显示「已是最新版本」/ 失败显示「检查更新失败」。手动结果只临时显示，点 `×` 即可收起且不会误关后续自动提醒（手动发现更新并关闭后仅记录该版本已忽略）。
+- **语言与协作**：提示和三条菜单均随中→英切换更新；本地镜像不调用 ScriptCat、不注入更新提示，不影响原镜像设置语言逻辑。控制台 API 新增 `checkForUpdates()`、`toggleUpdateNotices()`、`getUpdateState()`。
+- **专项验收**：`node tools/test_update_checker.mjs` 使用独立本地 HTTP 页面与模拟 GM 通道，**39/39** 断言通过、页面错误 0：覆盖启动自动请求 URL/方法、等版本静默、`1.0.10` 数值比较、手动检查最新/错误/更新、关闭按钮及 aria、关闭版本跨刷新持久化、恢复立即重显且不重复请求、恢复后下次启动再提示、提示开关关闭与跨刷新保持、关闭状态手动检查仍可见、更新版本覆盖旧忽略、英文菜单与提示、旧远端/非法响应/超时不误报。结果见 `recon/audit/update-checker.json`、`recon/update-checker/update-checker.log`。
+- **回归**：既有 `test_v0810_translations` 31/31、`test_v0810_dom` 三变体往返、`verify_switching` 本地/油猴语言往返与菜单显示均通过、0 页面错误；脚本 `node --check` 通过。原站实机模拟新版提示另见 `recon/update-checker/live-update-notice.log`（`version=1.0.3`、远端 `1.0.10`、三条中文菜单、页面错误 0）。
 
 ## 5. 验收清单
 
@@ -160,6 +172,7 @@
 - [x] 动态函数 276/276 覆盖；14 个占位符模板 0 缺失；段内坐标按钮拆分句已处理。
 - [x] 全量巡检：主页 + 11 顶栏面板 + 6 工具面板 + 10 空间站页 + 深层页 + 玩家四页签 + 17 维基页 + 通知中心历史；页面错误 0。
 - [x] v0.8.10 新增公告、展示文案与动态组合通过专项期望测试（31/31）及 DOM 往返（3/3）。
+- [x] v1.0.3 更新检测、版本比较、启动/手动检查、提示关闭持久化、恢复开关及中英文提示通过专项测试（39/39），原站脚本与既有本地化回归通过。
 - [x] 残余英文经白名单分类后，待处理界面漏翻 0。
 - [x] 玩家名、自定义飞船名、聊天、评论按用户数据保留；模板只在已知型号/字段上翻译。
 - [x] 本地设置面板中英切换与油猴菜单/`Alt+L` 往返均通过。
