@@ -1154,5 +1154,113 @@
     "id": "extra.showCreditsHistory",
     "re": "Show transaction history",
     "to": "显示交易记录"
+  },
+  {
+    "id": "extra.porterRefineryQueuedM3",
+    "re": "(.+?) docked at (.+?) (\\(-?\\d+, -?\\d+\\))\\. Queued ([\\d,.]+) m³ for refining\\. Fee: ([\\d,.]+) credits\\.",
+    "to": "$1已停靠于$2 $3。已将 $4 m³ 货物加入精炼队列。费用：$5 信用点。",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.porterRefineryQueuedItems",
+    "re": "(.+?) docked at (.+?) (\\(-?\\d+, -?\\d+\\))\\. Queued ([\\d,.]+) items for refining\\. Fee: ([\\d,.]+) credits\\.",
+    "to": "$1已停靠于$2 $3。已将 $4 件物品加入精炼队列。费用：$5 信用点。",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.porterRefineryFailed",
+    "re": "(.+?) docked at (.+?) (\\(-?\\d+, -?\\d+\\))\\. (.+?) Cargo remains aboard\\.",
+    "to": "$1已停靠于$2 $3。$4 货物仍留在船上。",
+    "tr": [
+      1,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "extra.refiningFeeCredits",
+    "re": "Refining fee · ([\\d,.]+) credits",
+    "to": "精炼费用 · $1 信用点"
+  },
+  {
+    "id": "extra.payAccumulatedDues",
+    "re": "Pay accumulated dues · ([\\d,.]+) credits",
+    "to": "支付累计欠款 · $1 信用点"
+  },
+  {
+    "id": "extra.rentedSlotsOverdue",
+    "re": "([\\d,.]+) rented slots · payment overdue",
+    "to": "$1 个已租用槽位 · 付款逾期"
+  },
+  {
+    "id": "extra.rentedSlots",
+    "re": "([\\d,.]+) rented slots",
+    "to": "$1 个已租用槽位"
+  },
+  {
+    "id": "extra.accumulatedRentDue",
+    "re": "Accumulated rent due: ([\\d,.]+) credits\\. Pay all dues to recover your goods\\.",
+    "to": "累计应付租金：$1 信用点。请付清全部欠款以取回货物。"
+  },
+  {
+    "id": "extra.revokeAccessFor",
+    "re": "Revoke access for (.+)",
+    "to": "撤销 $1 的访问权限",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.relocateToCoord",
+    "re": "Relocate to: (.+?) (\\(-?\\d+, -?\\d+\\))",
+    "to": "迁往：$1 $2",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.relocateTo",
+    "re": "Relocate to: (.+)",
+    "to": "迁往：$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.refineryRateNotice",
+    "re": "Per m³ of refined output: ([\\d,.]+) Directorate \\+ ([\\d,.]+) station owner = ([\\d,.]+) credits\\. Paid when queued\\.",
+    "to": "每 m³ 精炼产出的费率：管理局 $1 + 空间站所有者 $2 = $3 信用点。排队时支付。"
+  },
+  {
+    "id": "extra.collectManualPrinterXp",
+    "re": "Collect to consume the manual and earn ([\\d,.]+) Printer XP\\. Legacy manuals are used first\\.",
+    "to": "收取后将消耗手册，并获得 $1 打印师经验。将优先使用旧版手册。"
+  },
+  {
+    "id": "extra.collectManualFabricatorXp",
+    "re": "Collect to consume the manual and earn ([\\d,.]+) Fabricator XP\\. Legacy manuals are used first\\.",
+    "to": "收取后将消耗手册，并获得 $1 制造师经验。将优先使用旧版手册。"
+  },
+  {
+    "id": "extra.collectBy",
+    "re": "Collect by (.+)",
+    "to": "收取截止：$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.collectGoodsBy",
+    "re": "Collect your goods by (.+)",
+    "to": "请在 $1 前取走你的货物",
+    "tr": [
+      1
+    ]
   }
 ]

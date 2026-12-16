@@ -1,10 +1,10 @@
 {
-  "file": "recon/index-CimZglF5.js",
-  "totalOccurrences": 19609,
-  "unique": 7352,
+  "file": "recon/index-Beh1C1B1.js",
+  "totalOccurrences": 19741,
+  "unique": 7383,
   "strings": [
     {
-      "value": "assets/canvas-line-chart-CS1R1vp4.js",
+      "value": "assets/canvas-line-chart-u_bCeD3W.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "value": "assets/mobile-launch-DnThlPO1.js",
+      "value": "assets/mobile-launch-uGg0F7W4.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "value": "assets/mobile-push-B5vOTH-T.js",
+      "value": "assets/mobile-push-BcUYOfTJ.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -245,10 +245,10 @@
     },
     {
       "value": "",
-      "count": 1873,
+      "count": 1880,
       "kinds": {
-        "string": 727,
-        "template": 1146
+        "string": 730,
+        "template": 1150
       },
       "locs": [
         2,
@@ -429,9 +429,9 @@
     },
     {
       "value": "porter",
-      "count": 15,
+      "count": 17,
       "kinds": {
-        "string": 15
+        "string": 17
       },
       "locs": [
         2,
@@ -444,9 +444,9 @@
     },
     {
       "value": "boomerang",
-      "count": 22,
+      "count": 23,
       "kinds": {
-        "string": 22
+        "string": 23
       },
       "locs": [
         2,
@@ -515,9 +515,9 @@
     },
     {
       "value": "station",
-      "count": 88,
+      "count": 92,
       "kinds": {
-        "string": 88
+        "string": 92
       },
       "locs": [
         2,
@@ -631,10 +631,10 @@
     },
     {
       "value": " ",
-      "count": 239,
+      "count": 240,
       "kinds": {
-        "template": 83,
-        "string": 156
+        "template": 85,
+        "string": 155
       },
       "locs": [
         2,
@@ -697,9 +697,9 @@
     },
     {
       "value": "printed",
-      "count": 178,
+      "count": 180,
       "kinds": {
-        "string": 178
+        "string": 180
       },
       "locs": [
         2,
@@ -742,9 +742,9 @@
     },
     {
       "value": "Veyra",
-      "count": 18,
+      "count": 20,
       "kinds": {
-        "string": 18
+        "string": 20
       },
       "locs": [
         2,
@@ -3405,15 +3405,16 @@
     },
     {
       "value": " credits",
-      "count": 5,
+      "count": 7,
       "kinds": {
         "template": 4,
-        "string": 1
+        "string": 3
       },
       "locs": [
         2,
         2,
         2,
+        95,
         95,
         95
       ]
@@ -4169,9 +4170,9 @@
     },
     {
       "value": "items",
-      "count": 7,
+      "count": 8,
       "kinds": {
-        "string": 7
+        "string": 8
       },
       "locs": [
         2,
@@ -4184,12 +4185,13 @@
     },
     {
       "value": "m³",
-      "count": 4,
+      "count": 5,
       "kinds": {
-        "string": 4
+        "string": 5
       },
       "locs": [
         2,
+        94,
         95,
         95,
         95
@@ -4274,13 +4276,14 @@
     },
     {
       "value": "Inventory",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "string": 2
+        "string": 3
       },
       "locs": [
         2,
-        2
+        2,
+        95
       ]
     },
     {
@@ -4482,9 +4485,9 @@
     },
     {
       "value": "active",
-      "count": 10,
+      "count": 11,
       "kinds": {
-        "string": 10
+        "string": 11
       },
       "locs": [
         2,
@@ -5507,13 +5510,14 @@
     },
     {
       "value": " docked at ",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "template": 2
+        "template": 3
       },
       "locs": [
         2,
-        2
+        2,
+        94
       ]
     },
     {
@@ -5534,10 +5538,10 @@
     },
     {
       "value": " · ",
-      "count": 61,
+      "count": 62,
       "kinds": {
         "template": 44,
-        "string": 17
+        "string": 18
       },
       "locs": [
         2,
@@ -5808,14 +5812,15 @@
     },
     {
       "value": " × ",
-      "count": 4,
+      "count": 5,
       "kinds": {
-        "template": 2,
+        "template": 3,
         "string": 2
       },
       "locs": [
         2,
         2,
+        94,
         95,
         147
       ]
@@ -11642,7 +11647,7 @@
       ]
     },
     {
-      "value": "v0.8.9",
+      "value": "v0.8.9-2",
       "count": 1,
       "kinds": {
         "string": 1
@@ -15793,6 +15798,16 @@
       ]
     },
     {
+      "value": "Personal projects",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
       "value": "Non-favorites",
       "count": 1,
       "kinds": {
@@ -18512,9 +18527,9 @@
     },
     {
       "value": ". ",
-      "count": 6,
+      "count": 7,
       "kinds": {
-        "template": 4,
+        "template": 5,
         "string": 2
       },
       "locs": [
@@ -18522,8 +18537,8 @@
         94,
         94,
         94,
-        95,
-        99
+        94,
+        95
       ]
     },
     {
@@ -23595,9 +23610,9 @@
     },
     {
       "value": "refining",
-      "count": 10,
+      "count": 11,
       "kinds": {
-        "string": 10
+        "string": 11
       },
       "locs": [
         86,
@@ -23651,24 +23666,24 @@
     },
     {
       "value": "shipyard",
-      "count": 7,
+      "count": 10,
       "kinds": {
-        "string": 7
+        "string": 10
       },
       "locs": [
         86,
         94,
         94,
-        95,
-        95,
-        95
+        94,
+        94,
+        94
       ]
     },
     {
       "value": "inventory",
-      "count": 30,
+      "count": 32,
       "kinds": {
-        "string": 30
+        "string": 32
       },
       "locs": [
         86,
@@ -23869,9 +23884,9 @@
     },
     {
       "value": "raw",
-      "count": 119,
+      "count": 120,
       "kinds": {
-        "string": 119
+        "string": 120
       },
       "locs": [
         86,
@@ -23972,9 +23987,9 @@
     },
     {
       "value": "p",
-      "count": 372,
+      "count": 375,
       "kinds": {
-        "string": 372
+        "string": 375
       },
       "locs": [
         86,
@@ -25331,9 +25346,9 @@
     },
     {
       "value": "input",
-      "count": 64,
+      "count": 65,
       "kinds": {
-        "string": 64
+        "string": 65
       },
       "locs": [
         93,
@@ -25346,9 +25361,9 @@
     },
     {
       "value": "checkbox",
-      "count": 13,
+      "count": 14,
       "kinds": {
-        "string": 13
+        "string": 14
       },
       "locs": [
         93,
@@ -27225,9 +27240,9 @@
     },
     {
       "value": "select",
-      "count": 59,
+      "count": 60,
       "kinds": {
-        "string": 59
+        "string": 60
       },
       "locs": [
         93,
@@ -27343,9 +27358,9 @@
     },
     {
       "value": "button",
-      "count": 627,
+      "count": 631,
       "kinds": {
-        "string": 627
+        "string": 631
       },
       "locs": [
         93,
@@ -27972,9 +27987,9 @@
     },
     {
       "value": "div",
-      "count": 414,
+      "count": 419,
       "kinds": {
-        "string": 414
+        "string": 419
       },
       "locs": [
         93,
@@ -30142,12 +30157,13 @@
     },
     {
       "value": "target",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
         94,
+        95,
         95,
         95
       ]
@@ -30544,9 +30560,9 @@
     },
     {
       "value": "open",
-      "count": 26,
+      "count": 27,
       "kinds": {
-        "string": 26
+        "string": 27
       },
       "locs": [
         94,
@@ -31048,9 +31064,9 @@
     },
     {
       "value": "option",
-      "count": 90,
+      "count": 92,
       "kinds": {
-        "string": 90
+        "string": 92
       },
       "locs": [
         94,
@@ -31649,9 +31665,9 @@
     },
     {
       "value": "0",
-      "count": 27,
+      "count": 28,
       "kinds": {
-        "string": 27
+        "string": 28
       },
       "locs": [
         94,
@@ -32253,10 +32269,10 @@
     },
     {
       "value": ",",
-      "count": 86,
+      "count": 85,
       "kinds": {
         "string": 5,
-        "template": 81
+        "template": 80
       },
       "locs": [
         94,
@@ -32278,7 +32294,7 @@
       ]
     },
     {
-      "value": "0.8.1681",
+      "value": "0.8.1701",
       "count": 1,
       "kinds": {
         "string": 1
@@ -34248,11 +34264,12 @@
     },
     {
       "value": "full",
-      "count": 5,
+      "count": 6,
       "kinds": {
-        "string": 5
+        "string": 6
       },
       "locs": [
+        94,
         94,
         94,
         94,
@@ -34484,9 +34501,9 @@
     },
     {
       "value": "print",
-      "count": 21,
+      "count": 23,
       "kinds": {
-        "string": 21
+        "string": 23
       },
       "locs": [
         94,
@@ -34494,7 +34511,7 @@
         94,
         94,
         94,
-        95
+        94
       ]
     },
     {
@@ -34519,15 +34536,15 @@
     },
     {
       "value": "fabricate",
-      "count": 17,
+      "count": 19,
       "kinds": {
-        "string": 17
+        "string": 19
       },
       "locs": [
         94,
         94,
-        95,
-        95,
+        94,
+        94,
         95,
         95
       ]
@@ -35237,9 +35254,9 @@
     },
     {
       "value": "refine",
-      "count": 22,
+      "count": 27,
       "kinds": {
-        "string": 22
+        "string": 27
       },
       "locs": [
         94,
@@ -35419,9 +35436,9 @@
     },
     {
       "value": "status",
-      "count": 339,
+      "count": 341,
       "kinds": {
-        "string": 339
+        "string": 341
       },
       "locs": [
         94,
@@ -35849,6 +35866,32 @@
       ]
     },
     {
+      "value": "funding",
+      "count": 10,
+      "kinds": {
+        "string": 10
+      },
+      "locs": [
+        94,
+        94,
+        94,
+        95,
+        95,
+        95
+      ]
+    },
+    {
+      "value": "cancelled",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        94,
+        94
+      ]
+    },
+    {
       "value": "00000000-0000-4000-8000-000000000000",
       "count": 2,
       "kinds": {
@@ -35861,9 +35904,9 @@
     },
     {
       "value": "outpost",
-      "count": 15,
+      "count": 16,
       "kinds": {
-        "string": 15
+        "string": 16
       },
       "locs": [
         94,
@@ -35891,11 +35934,13 @@
     },
     {
       "value": "generic_outpost",
-      "count": 3,
+      "count": 5,
       "kinds": {
-        "string": 3
+        "string": 5
       },
       "locs": [
+        94,
+        94,
         94,
         95,
         147
@@ -36052,9 +36097,9 @@
     },
     {
       "value": "/api/player-stations",
-      "count": 26,
+      "count": 27,
       "kinds": {
-        "string": 26
+        "string": 27
       },
       "locs": [
         94,
@@ -36076,6 +36121,28 @@
         94,
         94,
         94,
+        94,
+        94
+      ]
+    },
+    {
+      "value": "production-deliver",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        94,
+        94
+      ]
+    },
+    {
+      "value": "production-withdraw",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
         94,
         94
       ]
@@ -37410,7 +37477,7 @@
       ]
     },
     {
-      "value": "./mobile-push-B5vOTH-T.js",
+      "value": "./mobile-push-BcUYOfTJ.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -37718,9 +37785,9 @@
     },
     {
       "value": "label",
-      "count": 93,
+      "count": 95,
       "kinds": {
-        "string": 93
+        "string": 95
       },
       "locs": [
         94,
@@ -37937,9 +38004,9 @@
     },
     {
       "value": "secondary",
-      "count": 197,
+      "count": 198,
       "kinds": {
-        "string": 197
+        "string": 198
       },
       "locs": [
         94,
@@ -39052,7 +39119,7 @@
       },
       "locs": [
         94,
-        95,
+        94,
         95,
         95,
         95
@@ -39107,14 +39174,14 @@
     },
     {
       "value": "ship-actions",
-      "count": 19,
+      "count": 20,
       "kinds": {
-        "string": 19
+        "string": 20
       },
       "locs": [
         94,
         94,
-        95,
+        94,
         95,
         95,
         95
@@ -39122,9 +39189,9 @@
     },
     {
       "value": "h3",
-      "count": 59,
+      "count": 60,
       "kinds": {
-        "string": 59
+        "string": 60
       },
       "locs": [
         94,
@@ -39159,11 +39226,12 @@
     },
     {
       "value": "project-material",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
+        94,
         94,
         94,
         95
@@ -39201,11 +39269,12 @@
     },
     {
       "value": "project-materials",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
+        94,
         94,
         94,
         95
@@ -39981,11 +40050,13 @@
     },
     {
       "value": "Withdraw",
-      "count": 1,
+      "count": 3,
       "kinds": {
-        "string": 1
+        "string": 3
       },
       "locs": [
+        94,
+        94,
         94
       ]
     },
@@ -42461,11 +42532,13 @@
     },
     {
       "value": " Cargo remains aboard.",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 1,
+        "template": 1
       },
       "locs": [
+        94,
         94
       ]
     },
@@ -42477,6 +42550,37 @@
       },
       "locs": [
         94
+      ]
+    },
+    {
+      "value": "Queued ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": " for refining. Fee: ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": " credits.",
+      "count": 2,
+      "kinds": {
+        "template": 2
+      },
+      "locs": [
+        94,
+        99
       ]
     },
     {
@@ -42500,7 +42604,7 @@
       ]
     },
     {
-      "value": "station-inventory-layout project-inventory-layout",
+      "value": "project-inventory-layout",
       "count": 1,
       "kinds": {
         "string": 1
@@ -43262,21 +43366,6 @@
       ]
     },
     {
-      "value": "funding",
-      "count": 9,
-      "kinds": {
-        "string": 9
-      },
-      "locs": [
-        94,
-        94,
-        95,
-        95,
-        95,
-        95
-      ]
-    },
-    {
       "value": "fabricate:",
       "count": 1,
       "kinds": {
@@ -43386,11 +43475,12 @@
     },
     {
       "value": "project-heading",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "string": 2
+        "string": 3
       },
       "locs": [
+        94,
         94,
         94
       ]
@@ -43556,6 +43646,17 @@
       ]
     },
     {
+      "value": " delivered",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        94,
+        94
+      ]
+    },
+    {
       "value": " items delivered",
       "count": 1,
       "kinds": {
@@ -43647,6 +43748,16 @@
     },
     {
       "value": "Deliver components in parts. Construction starts once all requirements are met.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Deliver the materials to queue this batch.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -43841,9 +43952,9 @@
     },
     {
       "value": "article",
-      "count": 15,
+      "count": 16,
       "kinds": {
-        "string": 15
+        "string": 16
       },
       "locs": [
         94,
@@ -43926,6 +44037,16 @@
       ]
     },
     {
+      "value": "Materials delivered to your project.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "Cartridges delivered. Refueling reward paid.",
       "count": 1,
       "kinds": {
@@ -43997,16 +44118,6 @@
     },
     {
       "value": "project-requirement-summary",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        94
-      ]
-    },
-    {
-      "value": " delivered",
       "count": 1,
       "kinds": {
         "string": 1
@@ -48196,6 +48307,79 @@
       ]
     },
     {
+      "value": "communal-project communal-project-local",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": " · Cancelled",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Withdraw the remaining materials to release your lane.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Materials to withdraw",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Withdraw ",
+      "count": 2,
+      "kinds": {
+        "template": 1,
+        "string": 1
+      },
+      "locs": [
+        94,
+        95
+      ]
+    },
+    {
+      "value": "Cancel and refund the production fee? Delivered materials remain available to withdraw.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "cancel-job",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        94,
+        95
+      ]
+    },
+    {
       "value": "*",
       "count": 2,
       "kinds": {
@@ -48580,7 +48764,27 @@
       ]
     },
     {
+      "value": "Waiting for a personal lane reservation",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "action-progress-track station-job-progress",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Waiting for a lane",
       "count": 1,
       "kinds": {
         "string": 1
@@ -48716,12 +48920,11 @@
     },
     {
       "value": "· ",
-      "count": 3,
+      "count": 2,
       "kinds": {
-        "string": 3
+        "string": 2
       },
       "locs": [
-        95,
         95,
         95
       ]
@@ -48858,7 +49061,47 @@
       ]
     },
     {
+      "value": "Pay the fee now and deliver materials to queue the batch.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "recipe-project-option",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Turn into project",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "tutorial-copper-track",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Start project",
       "count": 1,
       "kinds": {
         "string": 1
@@ -48969,6 +49212,16 @@
       },
       "locs": [
         95,
+        95
+      ]
+    },
+    {
+      "value": "All your lanes at this facility are reserved.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         95
       ]
     },
@@ -51023,23 +51276,77 @@
       ]
     },
     {
+      "value": "deployable_veyra_alloy_refinery",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "deployable_refinery",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "station-form delivery-drone-form",
+      "count": 3,
+      "kinds": {
+        "string": 3
+      },
+      "locs": [
+        95,
+        95,
+        95
+      ]
+    },
+    {
+      "value": "Deliver to",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "refinery",
+      "count": 3,
+      "kinds": {
+        "string": 3
+      },
+      "locs": [
+        95,
+        95,
+        95
+      ]
+    },
+    {
+      "value": "Refinery",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "delivery-unload",
       "count": 2,
       "kinds": {
         "string": 2
       },
       "locs": [
         95,
-        95
-      ]
-    },
-    {
-      "value": "delivery-unload",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
         95
       ]
     },
@@ -51118,12 +51425,23 @@
       ]
     },
     {
-      "value": "delivery-deploy",
-      "count": 4,
+      "value": "Refining fee · ",
+      "count": 1,
       "kinds": {
-        "string": 4
+        "string": 1
       },
       "locs": [
+        95
+      ]
+    },
+    {
+      "value": "delivery-deploy",
+      "count": 5,
+      "kinds": {
+        "string": 5
+      },
+      "locs": [
+        95,
         95,
         95,
         95,
@@ -51212,12 +51530,33 @@
       ]
     },
     {
-      "value": "delivery-load",
+      "value": "delivery-refine",
       "count": 1,
       "kinds": {
         "string": 1
       },
       "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Retry refining · ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "delivery-load",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        95,
         95
       ]
     },
@@ -51233,6 +51572,16 @@
     },
     {
       "value": "Fuel delivery",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Personal project",
       "count": 1,
       "kinds": {
         "string": 1
@@ -55113,16 +55462,6 @@
     },
     {
       "value": "rent-private-lane",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": "cancel-job",
       "count": 1,
       "kinds": {
         "string": 1
@@ -69184,16 +69523,6 @@
       ]
     },
     {
-      "value": "Withdraw ",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
       "value": "Per m³ of refined output: ",
       "count": 1,
       "kinds": {
@@ -69331,6 +69660,16 @@
       ]
     },
     {
+      "value": "Added slots are charged for the time left until renewal. Released slots receive no refund.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Slots after payment",
       "count": 1,
       "kinds": {
@@ -69365,6 +69704,16 @@
       "count": 1,
       "kinds": {
         "template": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Update rented slots",
+      "count": 1,
+      "kinds": {
+        "string": 1
       },
       "locs": [
         95
@@ -69432,11 +69781,12 @@
     },
     {
       "value": "base-radar-cancel",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        95,
         95
       ]
     },
@@ -70280,11 +70630,12 @@
     },
     {
       "value": "configuration",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
+        95,
         95,
         95,
         95
@@ -70292,11 +70643,12 @@
     },
     {
       "value": "permissions",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
+        95,
         95,
         95,
         95
@@ -70333,17 +70685,7 @@
       ]
     },
     {
-      "value": "Your storage",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": "refueling",
+      "value": "rentals",
       "count": 3,
       "kinds": {
         "string": 3
@@ -70355,13 +70697,25 @@
       ]
     },
     {
-      "value": "rentals",
-      "count": 2,
+      "value": "refueling",
+      "count": 4,
       "kinds": {
-        "string": 2
+        "string": 4
       },
       "locs": [
         95,
+        95,
+        95,
+        95
+      ]
+    },
+    {
+      "value": "Your storage",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         95
       ]
     },
@@ -71529,7 +71883,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-CS1R1vp4.js",
+      "value": "./canvas-line-chart-u_bCeD3W.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -73677,7 +74031,7 @@
       ]
     },
     {
-      "value": "<p>Pilots with storage access can operate up to four Porters, Boomerangs and Tenders combined here. Docked craft, incoming relocations and craft due back count. Recovering the station diverts them to the nearest NPC station.</p>",
+      "value": "<p>An assigned or rented storage slot surveys this tile and reveals its current asteroid. Discoveries shared by the station earn no discovery rewards.</p><p>Pilots with storage access can operate up to four Porters, Boomerangs and Tenders combined here. Docked craft, incoming relocations and craft due back count. Recovering the station diverts them to the nearest NPC station.</p>",
       "count": 1,
       "kinds": {
         "string": 1
@@ -73860,16 +74214,6 @@
     },
     {
       "value": " as the source. Copying costs ",
-      "count": 1,
-      "kinds": {
-        "template": 1
-      },
-      "locs": [
-        99
-      ]
-    },
-    {
-      "value": " credits.",
       "count": 1,
       "kinds": {
         "template": 1
@@ -77172,7 +77516,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-DnThlPO1.js",
+      "value": "./mobile-launch-uGg0F7W4.js",
       "count": 2,
       "kinds": {
         "string": 2

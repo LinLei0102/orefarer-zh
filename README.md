@@ -27,7 +27,7 @@ node local-server.mjs
 安装脚本管理器（Tampermonkey、ScriptCat 等），新建脚本并粘贴 [dist/orefarer-zh.user.js](dist/orefarer-zh.user.js) 全文后保存，访问 <https://play.orefarer.space/>。
 
 - **ScriptCat 脚本猫在线安装**：[脚本猫发布页](https://scriptcat.org/zh-CN/script-show-page/9643) ｜ [直接安装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js)
-- ScriptCat 条目 ID：`9643`，版本 `1.0.1`（2026-12-15 更新，直装文件与仓库内 `dist/orefarer-zh.user.js` 内容一致；脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`）。
+- ScriptCat 条目 ID：`9643`，版本 `1.0.2`（2026-12-17 更新，跟进原站 `v0.8.10`；直装文件与仓库内 `dist/orefarer-zh.user.js` 内容一致；脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`）。
 - 单文件自包含，无外部请求；`@match https://play.orefarer.space/*`，`@run-at document-start`。
 - 默认中文，覆盖界面、动态提示、通知、维基指南及知识库/新闻/活动叙事。
 - 语言入口遵循网游覆盖层例外：**脚本管理器菜单显示当前语言 + 快捷键 `Alt+L` 切换中英**；脚本不向游戏画面注入浮动按钮。
@@ -38,12 +38,12 @@ node local-server.mjs
 
 | 类别 | 内容 | 位置 |
 |---|---|---|
-| 前端静态镜像 | 入口 HTML、清单、主 JS、CSS、4 个异步 chunk、字体、图标、横幅、知识库配图等 **118 个成功抓取的文件，共 5,759,261 字节** | [site/](site/) |
+| 前端静态镜像 | 入口 HTML、清单、主 JS、CSS、5 个按需加载的 JS/CSS 资源、字体、图标、横幅、知识库配图等 **119 个成功抓取的文件，共 5,772,766 字节** | [site/](site/) |
 | 跟版校验 | 每个镜像文件的 MD5 清单与 JSON 记录（URL、状态、大小、MD5/SHA-256、本地路径） | [site/MIRROR.md5](site/MIRROR.md5)、[site/mirror-manifest.json](site/mirror-manifest.json) |
-| 公开叙事数据 | 知识库原文 2 篇、新闻/更新日志 22 篇、活动快照 1 个、readiness | [mirror-data/public/](mirror-data/public/) |
+| 公开叙事数据 | 知识库原文 2 篇、新闻/更新日志 23 篇、活动快照 1 个、readiness | [mirror-data/public/](mirror-data/public/) |
 | 运行态协议样本 | 仅用于分析定位的访客会话/WS 抓包保存在本地 `recon/`，**不进入版本库、不作为交付数据** | 已列入 [.gitignore](.gitignore) |
 
-提取核对：先由入口与 CSS/JS 引用发现资源，再由真实无头浏览器遍历各面板捕获按名称引用的图标；最终所有游戏内面板请求的静态资源均为本地 200。清单中唯一非 200 项是上游本身为 404 的 `/favicon.ico` 探测，不属缺失资源。
+提取核对：先由入口与 CSS/JS 引用（含按需加载的相对路径与 `assets/...` 资源映射）发现资源，再由真实无头浏览器遍历各面板捕获按名称引用的图标；最终所有游戏内面板请求的静态资源均为本地 200，清单中 119 项全部成功。
 
 **有意不进入镜像的数据**：账号凭证、邮箱、钱包/库存/服务端进度、私聊和聊天记录、玩家自建名称、后台管理接口数据。这些属于服务端动态/私有数据，不是可公开发布的游戏静态内容。原站更新后应重新抓取 `site/` 并按验收流程复查。
 
@@ -91,9 +91,8 @@ node local-server.mjs
 # 由译文与规则重新生成 dist/ 两个成品（纯 Node，无需网络）
 node tools/build_runtime.mjs
 
-# （可选）联网重抓静态资源与图标（会重写 site/ 与 MIRROR.md5）
+# （可选）联网重抓当前上游静态资源（会重写 site/、MIRROR.md5；自动跟随入口和按需资源）
 node tools/mirror_assets.mjs
-node tools/mirror_more_icons.mjs
 
 # （可选）维基指南重渲染：先启动本地服务，再执行
 node tools/generate_wiki_zh.mjs
@@ -109,6 +108,9 @@ node tools/generate_wiki_zh.mjs
 - `node tools/audit_player_tabs.mjs`：玩家窗口的「信息 / 钱包 / 技能 / 天赋」四个页签（内联生成的数值摘要重点巡检位）。
 - `node tools/list_inline_templates.mjs`：用 AST 扫出未进入 `p` 函数清单的内联模板字符串，辅助维护期举一反三。
 - `node tools/test_translate.mjs src/test-placeholders.json`：在真实运行时验证 14 条占位符整句（含返回教程标题/正文、已知站名与自定义站名）；也用于复测反馈原串。
+- `node tools/test_v0810_translations.mjs`：断言新版 `v0.8.10` 的个人项目、精炼交付、租赁与通知译文共 31 例。
+- `node tools/test_v0810_dom.mjs`：通知中心历史记录的富文本夹具，验证坐标按钮不丢失、可点击，并完成中→英→中往返。
+- `node tools/probe_notifications.mjs`：打开真实通知中心「管理局」分类，导出 DOM 与截图供排查。
 - `node tools/wiki_tabs.mjs`：17 个维基页签逐页审计。
 - `node tools/audit_live.mjs`、`node tools/audit_live_narrative.mjs`：在真实原站验证油猴脚本与叙事覆盖层。
 - `node tools/verify_switching.mjs`：本地设置面板下拉切换与油猴菜单/快捷键 中→英→中 往返。

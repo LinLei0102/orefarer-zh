@@ -1,13 +1,13 @@
 {
   "source": "https://play.orefarer.space",
-  "capturedAt": "2026-12-15T04:10:00+08:00",
+  "capturedAt": "2026-12-16T18:22:16.103Z",
   "records": [
     {
       "path": "/",
       "status": 200,
       "bytes": 977,
-      "md5": "240246f58120e8e480e42fca117f08b4",
-      "sha256": "aaa3be5183f9d3a49af7f3b2cd31e0af0b8ea5d9048860c3651861880ccb7260",
+      "md5": "15696c7804e233e418b5db9aa9f60e14",
+      "sha256": "f22e8d7d3da8f641c6e810a92d73965b56d2639477f7559a84957f4e08b7b8f7",
       "contentType": "text/html; charset=utf-8",
       "local": "index.html"
     },
@@ -21,15 +21,6 @@
       "local": "apple-touch-icon.png"
     },
     {
-      "path": "/assets/canvas-line-chart-CS1R1vp4.js",
-      "status": 200,
-      "bytes": 54719,
-      "md5": "cf4747b5c81bbc4ea280fa402090fbb5",
-      "sha256": "0389940aed5019c42bd60b8cd6c079174ef95e9d55577018e2a1c85397405236",
-      "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/canvas-line-chart-CS1R1vp4.js"
-    },
-    {
       "path": "/assets/canvas-line-chart-DRl4Z0XL.css",
       "status": 200,
       "bytes": 2428,
@@ -39,40 +30,58 @@
       "local": "assets/canvas-line-chart-DRl4Z0XL.css"
     },
     {
-      "path": "/assets/index-CimZglF5.js",
+      "path": "/assets/canvas-line-chart-u_bCeD3W.js",
       "status": 200,
-      "bytes": 1138595,
-      "md5": "56ea7d3b1802838f9e74fd6d94dc77f1",
-      "sha256": "9e5bb6067d8187f66ce35b1d39a7e1444330455af579414924e583e887ff294d",
+      "bytes": 54719,
+      "md5": "5a70192f4748b5cdaef77be5127cb89d",
+      "sha256": "df8ba9ec9d616f67c650b507a050e91f83360bae36e5b4c4fc6553975bafd18e",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/index-CimZglF5.js"
+      "local": "assets/canvas-line-chart-u_bCeD3W.js"
     },
     {
-      "path": "/assets/index-DROug-G6.css",
+      "path": "/assets/index-Beh1C1B1.js",
       "status": 200,
-      "bytes": 137098,
-      "md5": "12ac48a0da0a7749264f515b4ad1e57f",
-      "sha256": "4dfe9507690649e360b782e1da154f4742a123b490112940ebacbc1439e6938a",
-      "contentType": "text/css; charset=utf-8",
-      "local": "assets/index-DROug-G6.css"
+      "bytes": 1146421,
+      "md5": "ad6ffbb493a3d245a680eb0282ccd242",
+      "sha256": "851c4e1e960cd9c2c73bf9710120ea900e7f8275b0f435484bd4cb351f07cb6e",
+      "contentType": "text/javascript; charset=utf-8",
+      "local": "assets/index-Beh1C1B1.js"
     },
     {
-      "path": "/assets/mobile-launch-DnThlPO1.js",
+      "path": "/assets/index-E1bTx9W8.css",
+      "status": 200,
+      "bytes": 137371,
+      "md5": "90ccbefc47bb89b65a3c30dd5fe7e416",
+      "sha256": "eff0f6cae9cad34fe30fa950de78fa857784f6e1e53d5cb709ca7e1b582d8059",
+      "contentType": "text/css; charset=utf-8",
+      "local": "assets/index-E1bTx9W8.css"
+    },
+    {
+      "path": "/assets/mobile-launch-uGg0F7W4.js",
       "status": 200,
       "bytes": 6096,
-      "md5": "6f7d0d74cf98739f35f7452a8f61a732",
-      "sha256": "1d5b4a7eeae20c8ac9d1c0b1ff81440fb4d26da0160f74fee4b2d57ab8da80fa",
+      "md5": "bc1d3c760ead197b909eb411982d9d60",
+      "sha256": "b23b8badac18232c9fb2d976c650665b98f48d6ac834ece36dba37f24dc6ca3e",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-launch-DnThlPO1.js"
+      "local": "assets/mobile-launch-uGg0F7W4.js"
     },
     {
-      "path": "/assets/mobile-push-B5vOTH-T.js",
+      "path": "/assets/mobile-push-BcUYOfTJ.js",
       "status": 200,
       "bytes": 1385,
-      "md5": "a9210a04d3dc6c8b4ce701c5fc09d015",
-      "sha256": "1d79b2e4d209337c28cad946d522b60bf4e0c7c4339f959fc211ff3f9236b0d6",
+      "md5": "603da31495dacf7198c779e48e9707b2",
+      "sha256": "01c9c6d53261b421e2f2edd28d066f603d54ee76fcd88ccc9eb52e6853078eee",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-push-B5vOTH-T.js"
+      "local": "assets/mobile-push-BcUYOfTJ.js"
+    },
+    {
+      "path": "/assets/web-D8gfkjKb.js",
+      "status": 200,
+      "bytes": 5406,
+      "md5": "d7d6428b63efde4c9e4c22abdaa1e6e6",
+      "sha256": "4cc3630923e19631c65ee5dbec683b57c1d5a63dad23b8fb68449466164237ed",
+      "contentType": "text/javascript; charset=utf-8",
+      "local": "assets/web-D8gfkjKb.js"
     },
     {
       "path": "/banners/hover/15d08aa8-45f0-413d-8eeb-b68d5327d2e1.webp",
@@ -631,11 +640,6 @@
       "sha256": "3da4affd157262211f20ea8be349439528db651a5d624f44ed8f935c30c250e3",
       "contentType": "image/webp",
       "local": "banners/profile/eb11f453-5819-49f0-9270-1861bd2b900a.webp"
-    },
-    {
-      "path": "/favicon.ico",
-      "status": 404,
-      "bytes": 45
     },
     {
       "path": "/fonts/atkinson-hyperlegible/AtkinsonHyperlegible-Bold.ttf",

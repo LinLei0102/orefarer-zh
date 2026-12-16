@@ -414,6 +414,8 @@ function installOrefarerZH(env) {
     }
     if (state.lang === 'zh' && parent && parent.closest) {
       var rich = parent.closest('.level-notice-copy strong');
+      // Notification history renders the same rich message as <p> text nodes around coordinate buttons.
+      if (!rich) rich = parent.closest('.notification-log p');
       if (rich && rich.querySelector('button[data-coordinate-x]')) { processButtonBlock(rich); return; }
     }
     if (skipTextParent(parent)) return;
@@ -440,6 +442,11 @@ function installOrefarerZH(env) {
         // Map tooltip composes [count, p.mapHover.otherPlayer, plural-suffix, space, here] as sibling nodes.
         // Chinese has no plural suffix, and the separator space before 在此处 is dropped too.
         desired = '';
+      } else if ((trimmedOrig === 'Printer' || trimmedOrig === 'Fabricator') && parent && parent.closest && parent.closest('p.status')) {
+        // Manual XP lines render [sentence, amount, role, suffix] as separate text nodes; use profession titles here, not machine names.
+        var manualLine = parent.closest('p.status');
+        if (manualLine && /(?:Legacy manuals are used first|将优先使用旧版手册|Collect to consume the manual|收取后将消耗手册)/.test(manualLine.textContent || '')) desired = trimmedOrig === 'Printer' ? '打印师' : '制造师';
+        else desired = translateRaw(rec.orig);
       } else {
         desired = translateRaw(rec.orig);
       }

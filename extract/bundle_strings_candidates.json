@@ -1,5 +1,5 @@
 {
-  "count": 3647,
+  "count": 3669,
   "strings": [
     {
       "value": "\nError generating stack: ",
@@ -71,6 +71,16 @@
       "locs": [
         95,
         147
+      ]
+    },
+    {
+      "value": " · Cancelled",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -578,11 +588,13 @@
     },
     {
       "value": " Cargo remains aboard.",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 1,
+        "template": 1
       },
       "locs": [
+        94,
         94
       ]
     },
@@ -875,11 +887,12 @@
     },
     {
       "value": " credits.",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "template": 1
+        "template": 2
       },
       "locs": [
+        94,
         99
       ]
     },
@@ -1036,13 +1049,14 @@
     },
     {
       "value": " docked at ",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "template": 2
+        "template": 3
       },
       "locs": [
         2,
-        2
+        2,
+        94
       ]
     },
     {
@@ -1113,6 +1127,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": " for refining. Fee: ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -3797,7 +3821,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-CS1R1vp4.js",
+      "value": "./canvas-line-chart-u_bCeD3W.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -3807,7 +3831,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-DnThlPO1.js",
+      "value": "./mobile-launch-uGg0F7W4.js",
       "count": 2,
       "kinds": {
         "string": 2
@@ -3818,7 +3842,7 @@
       ]
     },
     {
-      "value": "./mobile-push-B5vOTH-T.js",
+      "value": "./mobile-push-BcUYOfTJ.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -6041,6 +6065,16 @@
       ]
     },
     {
+      "value": "<p>An assigned or rented storage slot surveys this tile and reveals its current asteroid. Discoveries shared by the station earn no discovery rewards.</p><p>Pilots with storage access can operate up to four Porters, Boomerangs and Tenders combined here. Docked craft, incoming relocations and craft due back count. Recovering the station diverts them to the nearest NPC station.</p>",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        99
+      ]
+    },
+    {
       "value": "<p>Build at a Shipyard",
       "count": 1,
       "kinds": {
@@ -6082,16 +6116,6 @@
     },
     {
       "value": "<p>NPCs sell this blueprint through the Market at Shipyards that build this model. Player offers may also be available.</p>",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        99
-      ]
-    },
-    {
-      "value": "<p>Pilots with storage access can operate up to four Porters, Boomerangs and Tenders combined here. Docked craft, incoming relocations and craft due back count. Recovering the station diverts them to the nearest NPC station.</p>",
       "count": 1,
       "kinds": {
         "string": 1
@@ -7018,6 +7042,16 @@
       ]
     },
     {
+      "value": "Added slots are charged for the time left until renewal. Released slots receive no refund.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Adds 10,000 m³ of storage to your station.",
       "count": 1,
       "kinds": {
@@ -7393,6 +7427,16 @@
       "locs": [
         2,
         2
+      ]
+    },
+    {
+      "value": "All your lanes at this facility are reserved.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
       ]
     },
     {
@@ -7881,16 +7925,6 @@
       ]
     },
     {
-      "value": "assets/canvas-line-chart-CS1R1vp4.js",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        1
-      ]
-    },
-    {
       "value": "assets/canvas-line-chart-DRl4Z0XL.css",
       "count": 1,
       "kinds": {
@@ -7901,7 +7935,7 @@
       ]
     },
     {
-      "value": "assets/mobile-launch-DnThlPO1.js",
+      "value": "assets/canvas-line-chart-u_bCeD3W.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -7911,7 +7945,17 @@
       ]
     },
     {
-      "value": "assets/mobile-push-B5vOTH-T.js",
+      "value": "assets/mobile-launch-uGg0F7W4.js",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        1
+      ]
+    },
+    {
+      "value": "assets/mobile-push-BcUYOfTJ.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -9727,6 +9771,16 @@
       "locs": [
         2,
         2
+      ]
+    },
+    {
+      "value": "Cancel and refund the production fee? Delivered materials remain available to withdraw.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -12135,6 +12189,16 @@
       ]
     },
     {
+      "value": "communal-project communal-project-local",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "communal-project communal-project-summary",
       "count": 1,
       "kinds": {
@@ -13540,6 +13604,26 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Deliver the materials to queue this batch.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Deliver to",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
       ]
     },
     {
@@ -18648,13 +18732,14 @@
     },
     {
       "value": "Inventory",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "string": 2
+        "string": 3
       },
       "locs": [
         2,
-        2
+        2,
+        95
       ]
     },
     {
@@ -20773,6 +20858,26 @@
       "locs": [
         2,
         99
+      ]
+    },
+    {
+      "value": "Materials delivered to your project.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Materials to withdraw",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -24199,6 +24304,16 @@
       ]
     },
     {
+      "value": "Pay the fee now and deliver materials to queue the batch.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Payment pending on Google Play.",
       "count": 1,
       "kinds": {
@@ -24311,6 +24426,26 @@
     },
     {
       "value": "Personal coordinate discovery · radius ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "Personal project",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Personal projects",
       "count": 1,
       "kinds": {
         "string": 1
@@ -26052,6 +26187,16 @@
       ]
     },
     {
+      "value": "Queued ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "Queued for opening",
       "count": 1,
       "kinds": {
@@ -26939,6 +27084,16 @@
       ]
     },
     {
+      "value": "Refinery",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Refinery Core",
       "count": 1,
       "kinds": {
@@ -26959,6 +27114,16 @@
         95,
         99,
         99
+      ]
+    },
+    {
+      "value": "Refining fee · ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
       ]
     },
     {
@@ -27716,6 +27881,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Retry refining · ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
       ]
     },
     {
@@ -31053,6 +31228,16 @@
       ]
     },
     {
+      "value": "Start project",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Start specialization · ",
       "count": 1,
       "kinds": {
@@ -31487,11 +31672,12 @@
     },
     {
       "value": "station-form delivery-drone-form",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "string": 2
+        "string": 3
       },
       "locs": [
+        95,
         95,
         95
       ]
@@ -31606,16 +31792,6 @@
       },
       "locs": [
         95
-      ]
-    },
-    {
-      "value": "station-inventory-layout project-inventory-layout",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        94
       ]
     },
     {
@@ -34317,6 +34493,16 @@
       ]
     },
     {
+      "value": "Turn into project",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Tutorial",
       "count": 1,
       "kinds": {
@@ -34988,6 +35174,16 @@
       ]
     },
     {
+      "value": "Update rented slots",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Updating…",
       "count": 1,
       "kinds": {
@@ -35440,9 +35636,9 @@
     },
     {
       "value": "Veyra",
-      "count": 18,
+      "count": 20,
       "kinds": {
-        "string": 18
+        "string": 20
       },
       "locs": [
         2,
@@ -35909,6 +36105,26 @@
       ]
     },
     {
+      "value": "Waiting for a lane",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Waiting for a personal lane reservation",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
       "value": "Waiting for cargo space · ",
       "count": 1,
       "kinds": {
@@ -36262,21 +36478,25 @@
     },
     {
       "value": "Withdraw",
-      "count": 1,
+      "count": 3,
       "kinds": {
-        "string": 1
+        "string": 3
       },
       "locs": [
+        94,
+        94,
         94
       ]
     },
     {
       "value": "Withdraw ",
-      "count": 1,
+      "count": 2,
       "kinds": {
+        "template": 1,
         "string": 1
       },
       "locs": [
+        94,
         95
       ]
     },
@@ -36312,6 +36532,16 @@
     },
     {
       "value": "Withdraw subscription tokens",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Withdraw the remaining materials to release your lane.",
       "count": 1,
       "kinds": {
         "string": 1

@@ -1,5 +1,5 @@
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
-const BASE='https://play.orefarer.space'; const ROOT=path.resolve('site'); const s=fs.readFileSync('recon/index-CimZglF5.js','utf8');
+const BASE='https://play.orefarer.space'; const ROOT=path.resolve('site'); const bundle=fs.readdirSync('site/assets').find(x=>/^index-.*\.js$/.test(x)); if(!bundle)throw new Error('mirrored entry bundle not found'); const s=fs.readFileSync('site/assets/'+bundle,'utf8');
 const names=new Set(); for(const m of s.matchAll(/icon:\s*["']([a-zA-Z0-9_-]+)["']/g))names.add(m[1]); for(const m of s.matchAll(/["']([a-z0-9]+(?:-[a-z0-9]+)*)["']/g)){const x=m[1]; if(/^(factory-arm|furnace|rocket-thruster|cargo-crate|chat-bubble|pro-token|coins|orefarer-ship|asteroid|discord|station|slingshot|outpost|radar-dish|world|survey|banner-lock|observation-post|strange-relic|station-construction|outpost-construction|observation-post-construction|slingshot-construction)$/.test(x)) names.add(x);}
 for(const x of ['factory-arm','furnace','rocket-thruster','cargo-crate','chat-bubble'])names.add(x);
 console.log('candidate icon names',names.size,[...names].join(','));

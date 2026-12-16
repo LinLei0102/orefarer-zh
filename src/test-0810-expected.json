@@ -1,0 +1,126 @@
+[
+  {
+    "input": "Personal projects",
+    "expected": "个人项目"
+  },
+  {
+    "input": "Personal project",
+    "expected": "个人项目"
+  },
+  {
+    "input": "Deliver the materials to queue this batch.",
+    "expected": "交付这些材料，以将该批次加入队列。"
+  },
+  {
+    "input": "Materials delivered to your project.",
+    "expected": "材料已交付至你的项目。"
+  },
+  {
+    "input": "Withdraw the remaining materials to release your lane.",
+    "expected": "取出剩余材料，以释放你的生产线。"
+  },
+  {
+    "input": "Cancel and refund the production fee? Delivered materials remain available to withdraw.",
+    "expected": "取消并退还生产费用？已交付的材料仍可取出。"
+  },
+  {
+    "input": "Waiting for a personal lane reservation",
+    "expected": "正在等待个人生产线预留"
+  },
+  {
+    "input": "Waiting for a lane",
+    "expected": "正在等待可用生产线"
+  },
+  {
+    "input": "Pay the fee now and deliver materials to queue the batch.",
+    "expected": "现在支付费用并交付材料，以将该批次加入队列。"
+  },
+  {
+    "input": "Turn into project",
+    "expected": "转为项目"
+  },
+  {
+    "input": "All your lanes at this facility are reserved.",
+    "expected": "你在此设施预留的所有生产线均已满。"
+  },
+  {
+    "input": "Deliver to",
+    "expected": "交付至"
+  },
+  {
+    "input": "Refinery",
+    "expected": "精炼炉"
+  },
+  {
+    "input": "Refining fee · 21 credits",
+    "expected": "精炼费用 · 21 信用点"
+  },
+  {
+    "input": "Retry refining · 21 credits",
+    "expected": "重试精炼 · 21 信用点"
+  },
+  {
+    "input": "Update rented slots",
+    "expected": "更新租用槽位"
+  },
+  {
+    "input": "Added slots are charged for the time left until renewal. Released slots receive no refund.",
+    "expected": "新增槽位按距续租的剩余时间计费。释放的槽位不予退款。"
+  },
+  {
+    "input": "Porter docked at Traverse Refining Outpost (-11, 29). Queued 120 m³ for refining. Fee: 21 credits.",
+    "expected": "搬运者已停靠于穿越精炼前哨站 (-11, 29)。已将 120 m³ 货物加入精炼队列。费用：21 信用点。"
+  },
+  {
+    "input": "Boomerang docked at Traverse Refining Outpost (-11, 29). Queued 3 items for refining. Fee: 5.5 credits.",
+    "expected": "回旋镖已停靠于穿越精炼前哨站 (-11, 29)。已将 3 件物品加入精炼队列。费用：5.5 信用点。"
+  },
+  {
+    "input": "3 rented slots · payment overdue",
+    "expected": "3 个已租用槽位 · 付款逾期"
+  },
+  {
+    "input": "Accumulated rent due: 25 credits. Pay all dues to recover your goods.",
+    "expected": "累计应付租金：25 信用点。请付清全部欠款以取回货物。"
+  },
+  {
+    "input": "Pay accumulated dues · 25 credits",
+    "expected": "支付累计欠款 · 25 信用点"
+  },
+  {
+    "input": "Per m³ of refined output: 5 Directorate + 3 station owner = 8 credits. Paid when queued.",
+    "expected": "每 m³ 精炼产出的费率：管理局 5 + 空间站所有者 3 = 8 信用点。排队时支付。"
+  },
+  {
+    "input": "Relocate to: Traverse Refining Outpost (-11, 29)",
+    "expected": "迁往：穿越精炼前哨站 (-11, 29)"
+  },
+  {
+    "input": "Revoke access for Alice",
+    "expected": "撤销 Alice 的访问权限"
+  },
+  {
+    "input": "An assigned or rented storage slot surveys this tile and reveals its current asteroid. Discoveries shared by the station earn no discovery rewards.",
+    "expected": "已分配或租用的仓储槽位会勘测所在格，并揭示该处当前的小行星。通过空间站共享的发现不会带来发现奖励。"
+  },
+  {
+    "input": "Load from station inventory (",
+    "expected": "从空间站库存装载（"
+  },
+  {
+    "input": "5 credits per 24h",
+    "expected": "5 信用点 / 24 小时"
+  },
+  {
+    "input": "Refining fee · ",
+    "expected": "精炼费用 · "
+  },
+  {
+    "input": "Printer",
+    "expected": "打印机"
+  },
+  {
+    "input": "Fabricator",
+    "expected": "制造机"
+  }
+]
