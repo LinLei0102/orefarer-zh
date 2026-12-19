@@ -9,6 +9,6 @@ await run('market-search',async()=>{await page.locator('[data-shortcut="market"]
 await run('news-article',async()=>{await page.locator('[data-shortcut="news"]').click();await page.waitForTimeout(600);await page.getByRole('button',{name:/阅读文章/}).first().click();});
 await run('lore-second',async()=>{await page.locator('[data-shortcut="lore"]').click();await page.waitForTimeout(600);await page.getByRole('tab',{name:/另一个文明/}).click();});
 await run('ship-details',async()=>{await page.getByRole('button',{name:'飞船详情',exact:true}).first().click();});
-await run('detail-flyout',async()=>{await page.locator('button.coordinate-popover-toggle').first().click();});
+await run('detail-flyout',async()=>{await page.locator('button.coordinate-popover-toggle').first().evaluate(el => el.click());});
 for(let i=0;i<5;i++){await run('settings-tab-'+i,async()=>{await page.locator('[data-shortcut="settings"]').click();await page.waitForTimeout(700);const tabs=page.locator('.settings-dialog [role=tab]');if(i===0)await snap('settings-general','');await tabs.nth(i).click();});}
 fs.writeFileSync(`${OUT}/summary.json`,JSON.stringify({errors:errs,panels:results},null,2));console.log('ERRORS',errs.length,errs.slice(0,8));await browser.close();

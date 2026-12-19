@@ -1,51 +1,51 @@
 # 《星矿远航》（Orefarer）汉化验收报告
 
-- 验收版本：汉化层 `1.0.3`（在 `1.0.2` 的 `v0.8.10` 完整汉化基础上，新增启动更新检测、可关闭/恢复的更新提示与脚本菜单入口）
-- 上游：<https://play.orefarer.space/>（更新日志标题 `0.8.10 Release Notes - Shuttles and Station Jobs QoL`，客户端协议版本 `0.8.1701`；页面页脚/构建串为 `v0.8.9-2`）
-- 验收日期：2026-12-17（Asia/Shanghai）
-- 发布状态：本地镜像、`dist/` 成品、GitHub `main` 与 ScriptCat 条目 `9643` 线上均为 `1.0.3`；ScriptCat 直装脚本 1,056,791 字节、SHA-256 `d06607d21cd1a4844b801ef75c7ed129d9d3cbb25d50ad89a61ad0d68cd232a8`，与本地产物一致，且包含 `@grant GM_xmlhttpRequest`，已通过公开元数据与直装文件回读确认。
-- 结论：**通过**。119 个静态前端文件全量刷新；新增公告、个人项目、搬运者精炼交付、租赁优化与说明文案已补齐；通知中心历史记录与实机 toast 均按富文本整体翻译；v1.0.3 新增启动更新检测、可关闭/恢复更新提示及脚本菜单开关，专项 39/39 通过；自动巡检未发现待处理的漏翻点。
+- 验收版本：汉化层 `1.0.4`（跟进上游 `v0.8.11`，并修复带燃料罐的动力采矿激光器整句说明漏翻；保留 `v1.0.3` 的更新检测、可关闭/恢复更新提示与脚本菜单开关）
+- 上游：<https://play.orefarer.space/>（页面版本 `v0.8.11`，客户端协议版本 `0.8.1707`；最新原文公告为 `0.8.11 Release Notes`，公开新闻总数 24）
+- 验收日期：2026-12-19（Asia/Shanghai）
+- 发布状态：本地镜像、`dist/` 成品、GitHub `main` 与 ScriptCat 条目 `9643` 线上均为 `1.0.4`；`dist/orefarer-zh.user.js` 为 1,074,277 字节、SHA-256 `a1f1c7894dc56540489e0ba5f04655dde8807cb0ae9d1aa0d9f1d010211b87f9`，沿用 `@grant GM_xmlhttpRequest` 更新检测。三处同步回读与版本核验见 §4.9。
+- 结论：**通过**。119 个静态前端文件全量刷新至上游 `v0.8.11`；带燃料罐的采矿激光器标准/合金整句、船坞生产线与蓝图耗时公告已补译，专项 32/32 与真实 DOM 30/30 通过；更新检测、通知富文本、语言往返、本地实名巡检与原站实机回归均通过，人工复核后未发现待处理的漏翻点。
 
 ## 1. 交付物
 
 | 交付物 | 说明 |
 |---|---|
 | [local-server.mjs](../local-server.mjs) + [site/](../site/) | 可启动的本地汉化镜像与 119 个原始静态文件 |
-| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，1,056,791 字节（v1.0.3，含更新检测） |
+| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，1,074,277 字节（v1.0.4，含更新检测） |
 | [dist/orefarer-zh.js](../dist/orefarer-zh.js) | 本地镜像运行时 |
 | [translations/](../translations/) | 分片译文、动态模板、叙事译文、维基 HTML 与人工修订 |
 | [glossary.md](../glossary.md) | 术语表与排版约定 |
 | [README.md](../README.md) | 使用、构建、跟版与限制说明 |
 | [report/review-report.md](review-report.md) | 独立审校记录（17 项：中等 8、低 9，已全部处理） |
-| [report/screenshots/](screenshots/) | 中英设置界面、油猴实机、知识库、新闻、通知中心修复与更新提示截图 |
+| [report/screenshots/](screenshots/) | 中英设置界面、油猴实机、知识库、新闻、0.8.11 更新日志表格、通知中心修复与更新提示截图 |
 
 ## 2. 基线与全量镜像
 
-- 基线入口：`index.html`、`/manifest.webmanifest`、主 bundle `assets/index-Beh1C1B1.js`（SHA-256 `851c4e1e960cd9c2c73bf9710120ea900e7f8275b0f435484bd4cb351f07cb6e`）、样式 `assets/index-E1bTx9W8.css`（SHA-256 `eff0f6cae9cad34fe30fa950de78fa857784f6e1e53d5cb709ca7e1b582d8059`）。
-- 镜像结果：**119 个文件全部返回 200，共 5,772,766 字节**；逐文件 MD5 在 `site/MIRROR.md5`，结构化响应记录在 `site/mirror-manifest.json`。
+- 基线入口：`index.html`、`/manifest.webmanifest`、主 bundle `assets/index-Ckb3zL2Z.js`（1,149,469 字节，SHA-256 `7812a088a61e85708bfe48bc336d773ad2f59323c86ea461b2dff7f5e6a7a85a`）、样式 `assets/index-C1M7vF05.css`（137,609 字节，SHA-256 `b631a334e24154d9e109c5a3138139ae825d247343f303c9ff061ed37f6d414b`）。
+- 镜像结果：**119 个文件全部返回 200，共 5,776,052 字节**（本次抓取 `2026-12-19T03:58:09.415Z`）；逐文件 MD5 在 `site/MIRROR.md5`，结构化响应记录在 `site/mirror-manifest.json`。
 - 覆盖：入口与清单、主 JS/CSS、5 个按需加载的 JS/CSS 资源（含移动端、图表及 web chunk）、4 个字体、项目/功能/事件/飞船图标、全部 62 个横幅文件、2 张知识库配图、PWA 图标。
 - 面板巡检发现并按名补抓的图标：`factory-arm`、`furnace`、`rocket-thruster`、`cargo-crate`、`chat-bubble`、`laser-turret`、`delivery-drone`、`fuel-tank`（均 SVG）。补抓后全部面板网络 404 为 0。
 - 清单无失败或 404 探测项；原站使用 `/icons/asteroid.svg` 作为 favicon，该资源已在镜像内。`mirror_assets.mjs` 现从线上入口递归发现资源，覆盖带哈希的入口、`./` 相对导入及 bundle 中 `assets/...` 映射；重跑可从仓库已提交清单自动完成刷新。
-- 公开叙事快照：`mirror-data/public/` 保存知识库 2 篇、新闻 23 篇（含各自正文 HTML）、活动 1 个与 readiness。
+- 公开叙事快照：`mirror-data/public/` 保存知识库 2 篇、新闻 24 篇（含各自正文 HTML）、活动 1 个与 readiness。
 - 未打包：访客测试令牌、账号资料、玩家进度、聊天记录、评论、管理后台接口；这些是动态私有数据。
 
 ## 3. 文本载体清点与翻译覆盖
 
 | 载体 | 规模 | 状态 |
 |---|---:|---|
-| 运行态词典 `p` 字符串 | 1,837 个字符串 + 276 个插值函数（新版新增 `Personal projects`） | 自然语言字符串全部译出；函数 276/276 有规则 |
-| bundle 静态字符串候选（词典外） | 3,669 条候选（含大量 CSS/技术/脏话过滤噪声） | 去噪后自然语言全部译出；v0.8.10 新增展示文案均已纳入 |
+| 运行态词典 `p` 字符串 | 1,837 个自然语言字符串 + 276 个插值函数（提取树共 2,113 个叶子字符串，含其他配置） | 自然语言字符串全部译出；函数 276/276 有规则；v0.8.11 未新增键名 |
+| bundle 静态字符串候选（词典外） | 3,673 条候选（含大量 CSS/技术/脏话过滤噪声） | 去噪后自然语言全部译出；v0.8.11 新增展示文案均已纳入 |
 | 界面语料分片 | 14 片，2,960 条初始译文 | 合并重复/冲突 0；新版增补走人工覆盖与规则 |
 | 动态插值模板 | 395 条规则，覆盖 276 个函数 | 原作者风格多变体、单复数、条件分支均覆盖 |
 | 占位符整句规则 | 14 条（`{x}`、`{y}`、`{homeX}`、`{homeY}`、`{stationName}`、`{componentName}`） | 0 缺占位符 |
-| 手工补充规则（编译进运行时） | 184 条（在原 168 条基础上新增搬运者精炼交付、精炼费率、租赁到期/逾期/调槽、迁往精炼站、手动经验角色语境等 16 条） | 395 模板 + 14 占位符 + 184 补充 = 最终规则总数 593 |
-| 叙事块纯文本规则 | 602 条 | 用于油猴模式的富文本段落兜底 |
-| 富文本 HTML 块映射 | 608 条 | 保留按钮/粗体/链接；3 条同文异译仅为不同日志中「感谢」「分享想法」等短句的合宜上下文差异 |
+| 手工补充规则（编译进运行时） | 190 条（v1.0.4 新增采矿激光器整句组合、材料并列与船坞状态等 6 条） | 395 模板 + 14 占位符 + 190 补充 = 最终规则总数 599 |
+| 叙事块纯文本规则 | 613 条 | 用于油猴模式的富文本段落兜底 |
+| 富文本 HTML 块映射 | 619 条 | 保留按钮/粗体/链接；3 条同文异译仅为不同日志中「感谢」「分享想法」等短句的合宜上下文差异 |
 | 维基指南（渲染后） | 13 / 13 篇 | 用游戏自带 Markdown 渲染器构建，中文小标题/列表/正文完整 |
 | 知识库 | 2 / 2 篇 | HTML 标签、属性、坐标按钮逐项对拍 0 差异 |
-| 新闻/更新日志 | 23 / 23 篇（title + previewHtml + html，含 `0.8.10 更新日志 —— 穿梭机与空间站任务优化`） | 标签序列/属性/数值对拍 0 差异 |
+| 新闻/更新日志 | 24 / 24 篇（title + previewHtml + html，含 `0.8.11 更新日志 —— 船坞生产线与蓝图耗时调整`） | 标签序列/属性/数值对拍 0 差异 |
 | 活动 | 1 个活动（名称、HTML、4 个分区名） | 标签/坐标按钮对拍 0 差异 |
-| 界面词典条目 | 14 片原始 2,960 条；合并 75 条人工覆盖后的构建词典 3,083 项；运行时归一化 3,044 个键 | 无空译文、无分片重复冲突；`qa_translations` 仅剩设计者署名 `Droppy` 与 `HTTPS/localhost` 白名单残留 |
+| 界面词典条目 | 14 片原始 2,960 条；合并 93 条人工覆盖后的构建词典 3,102 项 | 无空译文、无分片重复冲突；`qa_translations` 仅剩设计者署名 `Droppy`、`HTTPS/localhost` 及罗马等级 `Tier III → III 级` 白名单残留 |
 
 说明：上表「候选」包含 React 内部字符串、CSS 选择器、URL、键盘事件名、脏话过滤表等，不属展示文本。2,960 条界面译文之外的自然语言缺失经 Web 运行时巡检与工具补齐。
 
@@ -81,6 +81,18 @@
 - **新版验证**：`node tools/test_v0810_translations.mjs` 共 31 条期望输出全部通过（31/31，页面错误 0）；`node tools/test_v0810_dom.mjs` 真实引擎富文本往返通过；`audit_live_narrative` 在原站油猴模式打开 0.8.10 更新详情，确认中文标题/正文存在且英文原标题不存在，实屏见 [live-news.png](screenshots/live-news.png)。
 - **最终统计**：词典构建条目 3,083；手工补充规则 184 条；总规则 `395 + 14 + 184 = 593`；叙事块规则 602 条；HTML 块映射 608 条；维基 13 篇；新闻 23 篇；0 占位符缺失。
 
+### 3.1.2 动力采矿激光器整句漏翻与跟进上游 v0.8.11（2026-12-19）
+
+玩家截图显示精炼/打印站的动力采矿激光器说明卡：标题「T1 液氢动力铁采矿激光器」、材料与设计包已经是中文，但描述整段仍为英文。该问题的触发串为：
+
+> `T1 mining laser · Mines Iron and Ice at 0.115 m³/s. Requires a T1 or higher ship. Requires Liquid Hydrogen Cartridge. Drains 2.5% of one cartridge per minute while mining; stops when fuel runs out.`
+
+- **根因（组合文本，不是缺一个材料词条）**：bundle 的装备描述生成器把 `p.client.fabricationDescription.tMiningLaserMinesAtMS(…, tier, materials, rate, tier)` 与可选的 `p.shared.poweredMining.description(cartridgeName, percent)` 直接首尾拼接；旧词典把两段各自单独译出，运行时正则又整串锚定，因此整句无法命中任何一个模板。两个函数在 v0.8.10 与 v0.8.11 都存在且未变，问题在运行时组合层，跟版 diff 不是唯一入口。生成器另有一条合金分支：用内联模板描述「同一颗小行星上的两处矿藏 + 主要/次要材料占比 + 合金品质下降」，再接同一个燃料消耗后缀；该分支的无动力与有动力整句此前均未覆盖。
+- **修复**：保留并复用已有基础句和燃料句译文；新增 `extra.poweredMiningLaserDescription` 一次匹配「标准说明 + 燃料说明」，新增 `extra.alloyMiningLaserDescription`、`extra.poweredAlloyMiningLaserDescription` 覆盖合金两态；`extra.materialAnd` 把递归捕获的材料并列翻成中文，`tr` 继续翻译燃料罐名等已知术语。另新增 `extra.deliveredPercent`（已交付 N%）与 `extra.cancelledStacksToWithdraw`（已取消 · N 组物资待取回），前者服务新版船坞交付进度，后者为代码内插值拼接。
+- **玩家可见结果**：截图原串现在整段输出 `T1 采矿激光器 · 开采铁和冰，速度为 0.115 m³/s。需要一艘 T1 或更高等级的飞船。需要液氢燃料罐。开采时每分钟消耗一个燃料罐的 2.5%；燃料耗尽后停止。` 合金示例：`T2 采矿激光器。以 0.15 m³/s 的速度开采钢，需利用同一颗小行星上的两处矿藏。需要采矿等级 12。主要材料：铁（60%）。次要材料：碳（40%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。` 材料名、罐名、数值、百分比与句号均保留，且无动力版本不带燃料句。
+- **上游 v0.8.11 基线**：主 bundle 更新为 `assets/index-Ckb3zL2Z.js`，样式为 `assets/index-C1M7vF05.css`，入口引用的 5 个按需资源换哈希；119 个静态文件全部抓取成功，共 5,776,052 字节。运行态词典新旧各 2,113 个叶子字符串，40 项变化中 39 项只是压缩后的函数变量重命名，唯一可见值是版本串 `v0.8.11`；但静态字符串和生成器模板仍有新展示文案，不能只看词典差值。
+- **新版文案补译**：公告库新增 `release-0-8-11`，新闻达到 24 篇，完整翻译粗体标题、总览、蓝图耗时表、回收规则与交付/空间站条目。游戏界面新增展示句：`Creating this project reserves 1 lane. Available now: <strong>N</strong>.`（创建此项目将预留 1 条生产线。当前可用：）、`Your blueprint lane is occupied at this shipyard.`（此船坞的蓝图生产线已被占用。）、`N% delivered`（已交付 N%）、`Cancelled · N stacks to withdraw`（已取消 · N 组物资待取回），以及新的废料回收说明（回收率初始为 30%，每级废料处理员加 1 个百分点、上限 75%，拆解完成时按该百分比判定是否回收对应蓝图，拆解耗时改用蓝图完整基础复制时间并可受船匠加成）。公告表格术语在人工覆盖中统一：Model/型号、Tier I–IV/I 级至 IV 级、Delver/Atlas/Narwhal/掘进者、擎载者、独角鲸、Wayfarer/Dart/Porter/Boomerang/远行者、飞镖、搬运者、回旋镖、Pioneer I/先驱者 I、Swarmkeeper I/蜂群统领 I、Tender I/补给艇 I，时长单位 h/小时。
+- **统计与验证**：人工覆盖 75 → 93 条，手工补充规则 184 → 190 条，总规则 599；构建词典 3,102 项，叙事块规则 613 条，HTML 块映射 619 条，13 篇指南，2 篇知识库，24 篇新闻，占位符缺失 0，词典冲突 0（HTML 块同文异译 3 条为已知良性）。`tools/test_v0811_translations.mjs` 在真实本地镜像页面的 `window.__orefarerZH.translate` 上 **32/32** 通过、页面错误 0；`tools/test_v0811_dom.mjs` 用真实新闻弹窗、真实表格、切换往返 **30/30** 通过，截图见 [v0811-news-zh.png](screenshots/v0811-news-zh.png)。
 ### 3.2 独立审校与集中修订
 
 独立审校覆盖 2,960 条界面译文、22 篇新闻、2 篇知识库与活动，报告 17 项（高 0、中 8、低 9）。已集中修订并回写术语表：
@@ -91,6 +103,8 @@
 - 修订后 `qa_translations` 仅余 2 条含拉丁字母的译文：设计者署名 `Droppy`、网络术语 `HTTPS/localhost`；均为白名单。
 
 ## 4. 运行态巡检
+
+> 说明：§4.1–§4.7 保留各次历史验收的原始记录与当时统计；当前 `v1.0.4` / 上游 `v0.8.11` 的完整重跑结果以 §4.8 为准。
 
 ### 4.1 测试环境
 
@@ -162,6 +176,36 @@
 - **专项验收**：`node tools/test_update_checker.mjs` 使用独立本地 HTTP 页面与模拟 GM 通道，**39/39** 断言通过、页面错误 0：覆盖启动自动请求 URL/方法、等版本静默、`1.0.10` 数值比较、手动检查最新/错误/更新、关闭按钮及 aria、关闭版本跨刷新持久化、恢复立即重显且不重复请求、恢复后下次启动再提示、提示开关关闭与跨刷新保持、关闭状态手动检查仍可见、更新版本覆盖旧忽略、英文菜单与提示、旧远端/非法响应/超时不误报。结果见 `recon/audit/update-checker.json`、`recon/update-checker/update-checker.log`。
 - **回归**：既有 `test_v0810_translations` 31/31、`test_v0810_dom` 三变体往返、`verify_switching` 本地/油猴语言往返与菜单显示均通过、0 页面错误；脚本 `node --check` 通过。原站实机模拟新版提示另见 `recon/update-checker/live-update-notice.log`（`version=1.0.3`、远端 `1.0.10`、三条中文菜单、页面错误 0）。
 
+### 4.8 v1.0.4 全量回归（2026-12-19，上游 v0.8.11）
+
+本轮在更新后的本地镜像（119 个静态文件，5,776,052 字节）上用 `dist/orefarer-zh.user.js` 重跑；主要日志位于 `recon/maint8/`，页面巡检产物分别写入 `recon/audit/`、`recon/player-tabs/`、`recon/panels/`、`recon/deep/`。
+
+| 检查 | 结果 | 证据与说明 |
+|---|---|---|
+| `node --check dist/orefarer-zh.user.js`、`node --check dist/orefarer-zh.js` | 通过 | 构建产物为 v1.0.4；自包含脚本含更新检测与六条新规则 |
+| `node tools/build_runtime.mjs`、`node tools/validate_narrative.mjs`、`node tools/qa_translations.mjs` | 通过 | 词典 14 分片原始 2,960 条、构建 3,102 项、人工覆盖 93；规则 599；占位符缺失 0；词典冲突 0；叙事标签/数值校验错误 0；知识库 2、新闻 24、活动 1 |
+| `node tools/test_v0811_translations.mjs` | **32/32，failed 0，pageErrors 0** | 动力采矿激光器标准无动力/有动力、合金无动力/有动力、多材料并列、无燃料/核能罐、多档速率、船坞新状态与公告表格；真实本地页面引擎 |
+| `node tools/test_v0811_dom.mjs` | **30/30** | 真实新闻弹窗选文、表格 DOM、属性保留与中→英→中往返；原生 `<dialog>`、区域角色 `region`/`tabindex=0`、`aria-label=表格`、`th[scope=col]` 与左右对齐单元格类名保留；zh 标题/正文/五行四列全中文，英文原文完整恢复，无中文残留；页面错误 0、控制台错误 0。截图 [v0811-news-zh.png](screenshots/v0811-news-zh.png) |
+| `node tools/test_v0810_translations.mjs`、`node tools/test_v0810_dom.mjs` | **31/31**；**3/3 个历史富文本变体** | 上一版新文案与坐标按钮未回归；三个 DOM 夹具英文恢复与再中文化、按钮可点击均通过，页面错误 0 |
+| `node tools/test_translate.mjs`、`node tools/test_update_checker.mjs` | 规则成族样例通过；更新检查 **39/39** | 版本基线同步为 1.0.4；启动检测、新版本提示、关闭持久化、恢复开关、手动检查错误/最新/发现新版与英文文案全部通过 |
+| `node tools/audit_local.mjs` | 主页通过，错误 0 | version 1.0.4，运行时词典 3,063 键、规则 599、叙事块规则 613；残余仅白名单技术词与玩家数据 |
+| `node tools/audit_player_tabs.mjs` | 通过，错误 0 | 信息/钱包/技能/天赋四页签；残余为 `Pro`、玩家名及其关窗 aria；无待处理界面英文 |
+| `node tools/audit_panels.mjs header` / `tools` / `station` | 均通过，错误 0 | 顶栏 11 面板 + 工具栏 6 面板 + 空间站实际可开 7 面板（库存、精炼、打印/制造、合同、市场、飞船、公共空间站）。新账号无进度打开 `station-printing`、`station-shipyard`、`station-discoveries`，与 §6 限制一致；v0.8.11 新状态以引擎与 DOM 专项覆盖 |
+| `node tools/audit_deep.mjs` | **11/11 面板通过，错误 0** | 市场搜索、新闻文章、第二篇知识库、飞船详情、坐标详情浮窗、设置·通用与设置 0–4 页签。坐标信息按钮会因地图实时重绘移除旧节点，测试改为对已定位按钮执行 DOM `el.click()`，仍打开同一个真实浮窗；属测试驱动修正，不是产品缺陷 |
+| `node tools/classify_residual.mjs` + 人工复核 | 待处理界面漏翻 **0** | 分类器标记 5 个面板的残余均为玩家名或自定义飞船名；`station-ships` 的 `JustACarrot · The Carrot I` 为玩家名 + 自定义船名。深层页最值得怀疑的 `Wolf (226) · Draugh III` 经原始快照 `recon/ui/ws-recv-3.txt` 核实：`shipName:"Draugh III"`、`shipType:"mining"`、`moving:false`，是停靠中的自定义船名，不是内置型号漏翻。通知残余位于已翻译句子的燃料说明尾段，`Pro`/`Discord` 为白名单。 |
+| `node tools/verify_switching.mjs` | 通过 | 本地镜像与油猴两模式版本均 1.0.4；标题、语言属性、设置下拉与油猴菜单 `zh → en → zh` 往返一致，无错误 |
+| `node tools/audit_live.mjs`、`node tools/audit_live_narrative.mjs` | 原站实机通过，错误 0 | 脚本自报 1.0.4、中文模式；主屏文本与属性扫描无待处理英文；原站知识库、24 篇新闻中的最新版及维基指南均为中文，原版 `0.8.11 Release Notes` 已被替换为对应中文更新日志。实屏 [live-news.png](screenshots/live-news.png) |
+
+**回归结论**：构建可复现；新增与既有专项、真实本地页面、六个主要巡检族、语言切换和原站油猴实机全部通过。v0.8.11 的展示文案、组合模板、富文本结构与公告表格均有独立断言；限制是新游客账号未逐项点击高进度船坞控件。
+
+维护工具随本轮更新：`tools/mirror_assets.mjs` 对非核心资源的瞬时抓取失败保留清单并重试；`local-server.mjs` 对依赖语言的 GET `/api/news`、`/api/lore` 响应加 `cache-control: no-store`，并对幂等 GET/HEAD 上游网络错误最多尝试 3 次；`tools/test_update_checker.mjs` 的期望版本同步为 1.0.4。
+
+### 4.9 发布与三处一致性（v1.0.4）
+
+- 本地成品 [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js)：1,074,277 字节，SHA-256 `a1f1c7894dc56540489e0ba5f04655dde8807cb0ae9d1aa0d9f1d010211b87f9`；运行时 [dist/orefarer-zh.js](../dist/orefarer-zh.js)：1,072,960 字节，SHA-256 `58805a8128432cb34d8a64262e0512738215b692b2c338f21d9c565ed1aa927a`。
+- GitHub 公开仓库 [LinLei0102/orefarer-zh](https://github.com/LinLei0102/orefarer-zh) 的 `main` 已推送功能、译文、巡检与文档；Raw 成品与本地哈希一致。
+- ScriptCat 条目 [9643](https://scriptcat.org/zh-CN/script-show-page/9643) 随 GitHub 主分支自动同步；发布后回读 [公开元数据](https://scriptcat.org/api/v2/scripts/9643) 为版本 `1.0.4`、公开可用，[直装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js) 回读 SHA-256 与本地一致。上传/同步凭据未写入仓库、成品、日志或验收文档。
+
 ## 5. 验收清单
 
 - [x] 原版静态基线完整：119 个 200 文件 + MD5/SHA-256 清单，源文件未被改写。
@@ -172,7 +216,8 @@
 - [x] 动态函数 276/276 覆盖；14 个占位符模板 0 缺失；段内坐标按钮拆分句已处理。
 - [x] 全量巡检：主页 + 11 顶栏面板 + 6 工具面板 + 10 空间站页 + 深层页 + 玩家四页签 + 17 维基页 + 通知中心历史；页面错误 0。
 - [x] v0.8.10 新增公告、展示文案与动态组合通过专项期望测试（31/31）及 DOM 往返（3/3）。
-- [x] v1.0.3 更新检测、版本比较、启动/手动检查、提示关闭持久化、恢复开关及中英文提示通过专项测试（39/39），原站脚本与既有本地化回归通过。
+- [x] v1.0.3 更新检测、版本比较、启动/手动检查、提示关闭持久化、恢复开关及中英文提示通过专项测试（39/39）；v1.0.4 同步测试基线后仍 39/39，通过。
+- [x] v0.8.11 跟版完成：119 文件全量刷新；采矿激光器标准/合金、无动力/有动力整句通过专项 **32/32**；更新公告真实 DOM 与中英往返 **30/30**；v0.8.10 富文本回归 **31/31** 与 **3/3** 变体保持通过。
 - [x] 残余英文经白名单分类后，待处理界面漏翻 0。
 - [x] 玩家名、自定义飞船名、聊天、评论按用户数据保留；模板只在已知型号/字段上翻译。
 - [x] 本地设置面板中英切换与油猴菜单/`Alt+L` 往返均通过。
@@ -183,7 +228,8 @@
 ## 6. 已知限制与维护
 
 - 服务端进度、账号与动态世界不随静态镜像分发；本地镜像启动时需可访问上游。
-- 初始访客可打开的面板、公告、知识库、通知中心真实记录已全量实测；v0.8.10 的个人项目、搬运者精炼交付、个人空间站槽位租赁等高进度入口无法用新游客直接打开，采用「运行时词典 diff + 新代码范围 AST 字符串清点 + 真实引擎 31 条期望输出 + 富文本 DOM 夹具」覆盖，未用高进度账号做这些新入口的完整点击回归。
+- 初始访客可打开的面板、公告、知识库、通知中心真实记录已全量实测；v0.8.10–v0.8.11 的个人项目、搬运者精炼交付、个人空间站槽位租赁、船坞生产线并发、蓝图作业占用、材料交付与拆解回收等高进度入口无法用新游客直接打开，采用「运行时词典/静态字符串 diff + 新代码范围 AST 字符串清点 + 真实引擎期望输出（v0.8.10 31 条、v0.8.11 32 条）+ 真实 DOM 夹具（分别 3 个变体、30 条断言）」覆盖，未用高进度账号做这些新入口的完整点击回归。v0.8.11 的普通采矿激光器/合金说明由生成器源码的两条分支构造期望串，归类为运行时模板而非实机点击到的高阶装备卡。
 - 游戏未来新增的文本不在本次语料中；上游发版后按 README「构建与复跑」重抓镜像、重跑巡检并将新残留补入 `manual-overrides.json` 或 `src/rules-extra.json`。
 - 维基指南重渲染后自动词条链接可能少于英文版，不影响阅读与操作。
 - 维护期从 bundle 静态扫出的内联模板候选中，管理后台专用文案（如封禁、遥测、管理员改名）不在玩家端交付范围；玩家可见的已纳入的新规则以 `report/feedback-log.md` 台账为准。
+- 运行时词典 diff 只发现 `p` 树的变化；生成器把多个已翻译的函数或内联模板首尾拼接时仍可能漏出整段英文。排查须同时看实机原串、生成器分支与静态字符串差异，不能以「两个子句各自有译文」或「词典键无新增」判定无漏翻。

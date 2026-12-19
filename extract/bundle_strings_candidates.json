@@ -1,5 +1,5 @@
 {
-  "count": 3669,
+  "count": 3673,
   "strings": [
     {
       "value": "\nError generating stack: ",
@@ -793,21 +793,12 @@
     },
     {
       "value": " cr · ",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
-        95
-      ]
-    },
-    {
-      "value": " cr · 24h base",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
+        95,
         95
       ]
     },
@@ -2839,6 +2830,16 @@
       ]
     },
     {
+      "value": " stacks to withdraw",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": " standing, and is returning to its departure station.",
       "count": 2,
       "kinds": {
@@ -3821,7 +3822,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-u_bCeD3W.js",
+      "value": "./canvas-line-chart-BbuWKZmg.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -3831,7 +3832,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-uGg0F7W4.js",
+      "value": "./mobile-launch-GtDmcBGF.js",
       "count": 2,
       "kinds": {
         "string": 2
@@ -3842,7 +3843,7 @@
       ]
     },
     {
-      "value": "./mobile-push-BcUYOfTJ.js",
+      "value": "./mobile-push-CTZ22B25.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -5531,6 +5532,16 @@
       ]
     },
     {
+      "value": "% delivered",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "% minimum",
       "count": 1,
       "kinds": {
@@ -6773,7 +6784,7 @@
         "string": 1
       },
       "locs": [
-        95
+        94
       ]
     },
     {
@@ -7695,16 +7706,6 @@
       ]
     },
     {
-      "value": "Another project occupies your shipyard slot at this station.",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
       "value": "Aphelion",
       "count": 1,
       "kinds": {
@@ -7925,6 +7926,16 @@
       ]
     },
     {
+      "value": "assets/canvas-line-chart-BbuWKZmg.js",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        1
+      ]
+    },
+    {
       "value": "assets/canvas-line-chart-DRl4Z0XL.css",
       "count": 1,
       "kinds": {
@@ -7935,7 +7946,7 @@
       ]
     },
     {
-      "value": "assets/canvas-line-chart-u_bCeD3W.js",
+      "value": "assets/mobile-launch-GtDmcBGF.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -7945,17 +7956,7 @@
       ]
     },
     {
-      "value": "assets/mobile-launch-uGg0F7W4.js",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        1
-      ]
-    },
-    {
-      "value": "assets/mobile-push-BcUYOfTJ.js",
+      "value": "assets/mobile-push-CTZ22B25.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -9831,6 +9832,16 @@
       },
       "locs": [
         95
+      ]
+    },
+    {
+      "value": "Cancelled · ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -13016,6 +13027,16 @@
     },
     {
       "value": "Create next-tier blueprint from ship",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Creating this project reserves 1 lane. Available now: ",
       "count": 1,
       "kinds": {
         "string": 1
@@ -17472,11 +17493,12 @@
     },
     {
       "value": "h base",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        95,
         95
       ]
     },
@@ -23808,6 +23830,16 @@
       ]
     },
     {
+      "value": "orefarer.project.collapsed.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "OrefarerBilling",
       "count": 1,
       "kinds": {
@@ -24280,7 +24312,7 @@
         "string": 1
       },
       "locs": [
-        95
+        94
       ]
     },
     {
@@ -26831,7 +26863,7 @@
       ]
     },
     {
-      "value": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping takes half the blueprint's copying time, with Shipwright bonuses.",
+      "value": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping uses the blueprint's base copying time, with Shipwright bonuses.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -28393,11 +28425,13 @@
     },
     {
       "value": "Scrapping · ",
-      "count": 1,
+      "count": 2,
       "kinds": {
+        "template": 1,
         "string": 1
       },
       "locs": [
+        95,
         95
       ]
     },
@@ -36111,7 +36145,7 @@
         "string": 1
       },
       "locs": [
-        95
+        94
       ]
     },
     {
@@ -36121,7 +36155,7 @@
         "string": 1
       },
       "locs": [
-        95
+        94
       ]
     },
     {
@@ -37002,6 +37036,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Your blueprint lane is occupied at this shipyard.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
       ]
     },
     {

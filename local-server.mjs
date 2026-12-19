@@ -19,13 +19,20 @@ async function proxyHttp(req,res){
   headers.origin=UPSTREAM; headers.referer=UPSTREAM+'/'; headers.host=new URL(UPSTREAM).host;
   let body; if(!['GET','HEAD'].includes(req.method)) body=await readBody(req);
   try {
-    const upstream=await fetch(u,{method:req.method,headers,body,redirect:'manual'});
+    // Transient connection failures to the public upstream should not abort read-only page data.
+    let upstream;
+    for(let attempt=1;;attempt++){
+      try{ upstream=await fetch(u,{method:req.method,headers,body,redirect:'manual'}); break; }
+      catch(err){ if(attempt>=3||!['GET','HEAD'].includes(req.method)) throw err; await new Promise(r=>setTimeout(r,300*attempt)); }
+    }
     let buf=Buffer.from(await upstream.arrayBuffer()); const ct=upstream.headers.get('content-type')||'';
     if(langFrom(req)==='zh' && req.method==='GET' && ct.includes('json') && /^\/api\/(lore|news)(\/|$)/.test(u.pathname)){
       try { const data=JSON.parse(buf.toString('utf8')); const r=rewriteNarrativeJson(u.pathname,data,loadNarrative()); if(r.changed) buf=Buffer.from(JSON.stringify(r.data)); } catch(e) {}
     }
     const out={}; for(const [k,v] of upstream.headers.entries()){ if(['content-length','content-encoding','transfer-encoding','connection','content-type','set-cookie','content-security-policy'].includes(k.toLowerCase())) continue; out[k]=v; }
     out['content-type']=ct||'application/json'; delete out['content-encoding']; out['content-length']=String(buf.length);
+    // Narrative bodies depend on the language cookie; never let a translated response be reused after switching languages.
+    if(req.method==='GET'&&/^\/api\/(lore|news)(\/|$)/.test(u.pathname))out['cache-control']='no-store';
     res.writeHead(upstream.status,out); res.end(buf);
   } catch(err) {
     console.error('[proxy]',req.method,req.url,String(err));

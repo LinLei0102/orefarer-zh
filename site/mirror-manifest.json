@@ -1,13 +1,13 @@
 {
   "source": "https://play.orefarer.space",
-  "capturedAt": "2026-12-16T18:22:16.103Z",
+  "capturedAt": "2026-12-19T03:58:09.415Z",
   "records": [
     {
       "path": "/",
       "status": 200,
       "bytes": 977,
-      "md5": "15696c7804e233e418b5db9aa9f60e14",
-      "sha256": "f22e8d7d3da8f641c6e810a92d73965b56d2639477f7559a84957f4e08b7b8f7",
+      "md5": "ea3d0017a5c92bdbb246a2bd69d5719b",
+      "sha256": "980e669d31ef4484eed1f7b7dad37ac9ff2d3f06a30c7ffd3b9062802b84bc74",
       "contentType": "text/html; charset=utf-8",
       "local": "index.html"
     },
@@ -21,6 +21,15 @@
       "local": "apple-touch-icon.png"
     },
     {
+      "path": "/assets/canvas-line-chart-BbuWKZmg.js",
+      "status": 200,
+      "bytes": 54719,
+      "md5": "113ef03434b7d91a75a9cd5df6795c55",
+      "sha256": "18976bcfe11a5b09b5f9a32322002866d1a6a5f02158b8d1ff032c4d542c3f6e",
+      "contentType": "text/javascript; charset=utf-8",
+      "local": "assets/canvas-line-chart-BbuWKZmg.js"
+    },
+    {
       "path": "/assets/canvas-line-chart-DRl4Z0XL.css",
       "status": 200,
       "bytes": 2428,
@@ -30,58 +39,49 @@
       "local": "assets/canvas-line-chart-DRl4Z0XL.css"
     },
     {
-      "path": "/assets/canvas-line-chart-u_bCeD3W.js",
+      "path": "/assets/index-C1M7vF05.css",
       "status": 200,
-      "bytes": 54719,
-      "md5": "5a70192f4748b5cdaef77be5127cb89d",
-      "sha256": "df8ba9ec9d616f67c650b507a050e91f83360bae36e5b4c4fc6553975bafd18e",
-      "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/canvas-line-chart-u_bCeD3W.js"
-    },
-    {
-      "path": "/assets/index-Beh1C1B1.js",
-      "status": 200,
-      "bytes": 1146421,
-      "md5": "ad6ffbb493a3d245a680eb0282ccd242",
-      "sha256": "851c4e1e960cd9c2c73bf9710120ea900e7f8275b0f435484bd4cb351f07cb6e",
-      "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/index-Beh1C1B1.js"
-    },
-    {
-      "path": "/assets/index-E1bTx9W8.css",
-      "status": 200,
-      "bytes": 137371,
-      "md5": "90ccbefc47bb89b65a3c30dd5fe7e416",
-      "sha256": "eff0f6cae9cad34fe30fa950de78fa857784f6e1e53d5cb709ca7e1b582d8059",
+      "bytes": 137609,
+      "md5": "77dc5da14615ac5089990b6c438b03a3",
+      "sha256": "b631a334e24154d9e109c5a3138139ae825d247343f303c9ff061ed37f6d414b",
       "contentType": "text/css; charset=utf-8",
-      "local": "assets/index-E1bTx9W8.css"
+      "local": "assets/index-C1M7vF05.css"
     },
     {
-      "path": "/assets/mobile-launch-uGg0F7W4.js",
+      "path": "/assets/index-Ckb3zL2Z.js",
+      "status": 200,
+      "bytes": 1149469,
+      "md5": "8470c1440dfe6b0c1d31937cea560871",
+      "sha256": "7812a088a61e85708bfe48bc336d773ad2f59323c86ea461b2dff7f5e6a7a85a",
+      "contentType": "text/javascript; charset=utf-8",
+      "local": "assets/index-Ckb3zL2Z.js"
+    },
+    {
+      "path": "/assets/mobile-launch-GtDmcBGF.js",
       "status": 200,
       "bytes": 6096,
-      "md5": "bc1d3c760ead197b909eb411982d9d60",
-      "sha256": "b23b8badac18232c9fb2d976c650665b98f48d6ac834ece36dba37f24dc6ca3e",
+      "md5": "a3c3e35068c73df3e01cfdf22c266aad",
+      "sha256": "213c9803bd3a9cbf405655cc635a204f8efce0d317b4f1692ec931396d747fa8",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-launch-uGg0F7W4.js"
+      "local": "assets/mobile-launch-GtDmcBGF.js"
     },
     {
-      "path": "/assets/mobile-push-BcUYOfTJ.js",
+      "path": "/assets/mobile-push-CTZ22B25.js",
       "status": 200,
       "bytes": 1385,
-      "md5": "603da31495dacf7198c779e48e9707b2",
-      "sha256": "01c9c6d53261b421e2f2edd28d066f603d54ee76fcd88ccc9eb52e6853078eee",
+      "md5": "03743ed18bfffd87b3ea576648503441",
+      "sha256": "978a22794884acf683dfa9b4f776dba4afaf7b39b790681636c06ac545f7dcb8",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-push-BcUYOfTJ.js"
+      "local": "assets/mobile-push-CTZ22B25.js"
     },
     {
-      "path": "/assets/web-D8gfkjKb.js",
+      "path": "/assets/web-BxuGLei7.js",
       "status": 200,
       "bytes": 5406,
-      "md5": "d7d6428b63efde4c9e4c22abdaa1e6e6",
-      "sha256": "4cc3630923e19631c65ee5dbec683b57c1d5a63dad23b8fb68449466164237ed",
+      "md5": "4499fabd0429cf1a320b8844b9d9cbd9",
+      "sha256": "90241477e5bf59d72b355c7325fbba4f4a071252c092e9f4aae4329b14dc365b",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/web-D8gfkjKb.js"
+      "local": "assets/web-BxuGLei7.js"
     },
     {
       "path": "/banners/hover/15d08aa8-45f0-413d-8eeb-b68d5327d2e1.webp",

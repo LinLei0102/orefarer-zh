@@ -1262,5 +1262,54 @@
     "tr": [
       1
     ]
+  },
+  {
+    "id": "extra.poweredMiningLaserDescription",
+    "re": "T([0-9]+) mining laser · Mines (.+?) at ([0-9][0-9,.]*) m³/s\\. Requires a T([0-9]+) or higher ship\\. Requires ([A-Za-z][A-Za-z ’'-]*?)\\. Drains ([0-9][0-9,.]*)% of one cartridge per minute while mining; stops when fuel runs out\\.",
+    "to": "T$1 采矿激光器 · 开采$2，速度为 $3 m³/s。需要一艘 T$4 或更高等级的飞船。需要$5。开采时每分钟消耗一个燃料罐的 $6%；燃料耗尽后停止。",
+    "tr": [
+      2,
+      5
+    ]
+  },
+  {
+    "id": "extra.poweredAlloyMiningLaserDescription",
+    "re": "T([0-9]+) mining laser\\. Mines (.+?) at ([0-9][0-9,.]*) m³/s using two deposits on the same asteroid\\. Requires Mining level ([0-9]+)\\. Primary material: (.+?) \\(([0-9]+)%\\)\\. Secondary material: (.+?) \\(([0-9]+)%\\)\\. Alloy quality is lower when either deposit['’]s yield differs from its expected percentage\\. Requires ([A-Za-z][A-Za-z ’'-]*?)\\. Drains ([0-9][0-9,.]*)% of one cartridge per minute while mining; stops when fuel runs out\\.",
+    "to": "T$1 采矿激光器。以 $3 m³/s 的速度开采$2，需利用同一颗小行星上的两处矿藏。需要采矿等级 $4。主要材料：$5（$6%）。次要材料：$7（$8%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。需要$9。开采时每分钟消耗一个燃料罐的 $10%；燃料耗尽后停止。",
+    "tr": [
+      2,
+      5,
+      7,
+      9
+    ]
+  },
+  {
+    "id": "extra.alloyMiningLaserDescription",
+    "re": "T([0-9]+) mining laser\\. Mines (.+?) at ([0-9][0-9,.]*) m³/s using two deposits on the same asteroid\\. Requires Mining level ([0-9]+)\\. Primary material: (.+?) \\(([0-9]+)%\\)\\. Secondary material: (.+?) \\(([0-9]+)%\\)\\. Alloy quality is lower when either deposit['’]s yield differs from its expected percentage\\.",
+    "to": "T$1 采矿激光器。以 $3 m³/s 的速度开采$2，需利用同一颗小行星上的两处矿藏。需要采矿等级 $4。主要材料：$5（$6%）。次要材料：$7（$8%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。",
+    "tr": [
+      2,
+      5,
+      7
+    ]
+  },
+  {
+    "id": "extra.materialAnd",
+    "re": "((?:Titanium Steel|Liquid Hydrogen|Derelict Scrap|Methane|Water|Iron|Copper|Silicon|Carbon|Titanium|Tin|Nickel|Silver|Gold|Uranium|Steel|Ice|Bronze|Cupronickel|Invar|Silicarb|Nuclear)) and ((?:Titanium Steel|Liquid Hydrogen|Derelict Scrap|Methane|Water|Iron|Copper|Silicon|Carbon|Titanium|Tin|Nickel|Silver|Gold|Uranium|Steel|Ice|Bronze|Cupronickel|Invar|Silicarb|Nuclear))",
+    "to": "$1和$2",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.deliveredPercent",
+    "re": "([0-9][0-9,.]*)% delivered",
+    "to": "已交付 $1%"
+  },
+  {
+    "id": "extra.cancelledStacksToWithdraw",
+    "re": "Cancelled · ([0-9][0-9,.]*) stacks to withdraw",
+    "to": "已取消 · $1 组物资待取回"
   }
 ]

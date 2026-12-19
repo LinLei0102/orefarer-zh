@@ -618,7 +618,7 @@
     "noCancel": "Porter is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Porter Docked",
     "arrival": {
-      "$fn": "(e,t,i,r,o=\"Porter\",c=`(${t}, ${i})`,u=\"\")=>Oe`${o} docked at ${e} ${c}${u?` and unloaded ${u}`:\"\"}.${r?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
+      "$fn": "(e,t,i,r,o=\"Porter\",c=`(${t}, ${i})`,u=\"\")=>Me`${o} docked at ${e} ${c}${u?` and unloaded ${u}`:\"\"}.${r?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
     },
     "marker": {
       "$fn": "(e,t,i=\"Porter\")=>`${e}${t?` - ${t}`:\"\"} · ${i}`"
@@ -646,14 +646,14 @@
     "noCancel": "Boomerang is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Boomerang Docked",
     "arrival": {
-      "$fn": "(e,t,i,r,o=\"Boomerang\",c=`(${t}, ${i})`)=>Oe`${o} docked at ${e} ${c}.${r?\" Cargo remains aboard; use Unload.\":\"\"}`"
+      "$fn": "(e,t,i,r,o=\"Boomerang\",c=`(${t}, ${i})`)=>Me`${o} docked at ${e} ${c}.${r?\" Cargo remains aboard; use Unload.\":\"\"}`"
     },
     "returning": "Boomerang Returning",
     "delivered": {
-      "$fn": "(e,t,i,r,o,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Oe`${m} delivered ${r} m³ ${o} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,i,r,o,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Me`${m} delivered ${r} m³ ${o} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
     },
     "deliveredItems": {
-      "$fn": "(e,t,i,r,o,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Oe`${m} delivered ${r} × ${o} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,i,r,o,c,u,m=\"Boomerang\",f=`(${t}, ${i})`)=>Me`${m} delivered ${r} × ${o} to ${e} ${f}, earning ${c} credits and ${u} standing, and is returning to its departure station.`"
     },
     "marker": {
       "$fn": "(e,t,i=\"Boomerang\")=>`${e}${t?` - ${t}`:\"\"} · ${i}`"
@@ -715,7 +715,7 @@
     "needFuel": "Station storage needs enough Fuel for this top-up.",
     "arrived": "Delivery Drone Arrived",
     "arrivedAt": {
-      "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Oe`Delivery drone arrived at ${e} ${r}.`"
+      "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Me`Delivery drone arrived at ${e} ${r}.`"
     },
     "delivered": {
       "$fn": "(e,t,i)=>` Unloaded ${e}${t} ${i} into your storage.`"
@@ -1151,7 +1151,7 @@
         "$fn": "e=>`Supports the ${e===\"Veyra\"?\"Veyran\":\"Directorate\"} network.`"
       },
       "surveyDescription": {
-        "$fn": "e=>`${Dt(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
+        "$fn": "e=>`${Ot(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
       },
       "addsGenericRefiningAtNormalStationSpeed": "Transforms this Storage Outpost into a Refining Outpost.",
       "addsFiveSharedPrintingLanes": "Adds five shared printing lanes.",
@@ -1498,7 +1498,7 @@
       "dismiss": {
         "$fn": "e=>`Dismiss ${e}`"
       },
-      "releaseVersion": "v0.8.9-2",
+      "releaseVersion": "v0.8.11",
       "findShip": "FIND SHIP",
       "highlightAsteroidsByRawMaterial": "Highlight asteroids by raw material",
       "allMaterials": "All materials",
@@ -2437,13 +2437,13 @@
       "directorateProjectClosed": "Directorate Project Closed",
       "projectClosures": [
         {
-          "$fn": "e=>Oe`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
+          "$fn": "e=>Me`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
         },
         {
-          "$fn": "e=>Oe`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
+          "$fn": "e=>Me`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
         },
         {
-          "$fn": "e=>Oe`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
+          "$fn": "e=>Me`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
         }
       ],
       "buildAFullStation": "Build a full station",
@@ -2467,94 +2467,94 @@
       "stationFuelResupply": "Fuel Resupply",
       "projectOrders": [
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
         },
         {
-          "$fn": "(e,t)=>Oe`By order of ${sd(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
+          "$fn": "(e,t)=>Me`By order of ${ld(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
         },
         {
-          "$fn": "(e,t)=>Oe`Your next contribution has been selected by ${sd(t)}: ${e}. The burden of choice has been removed.`"
+          "$fn": "(e,t)=>Me`Your next contribution has been selected by ${ld(t)}: ${e}. The burden of choice has been removed.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
         },
         {
-          "$fn": "(e,t)=>Oe`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
+          "$fn": "(e,t)=>Me`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
         },
         {
-          "$fn": "(e,t)=>Oe`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
+          "$fn": "(e,t)=>Me`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
         }
       ],
       "projectCompletions": [
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
         },
         {
-          "$fn": "(e,t)=>Oe`By authority of ${sd(t)}, ${e} is complete. Your collective compliance has been recorded.`"
+          "$fn": "(e,t)=>Me`By authority of ${ld(t)}, ${e} is complete. Your collective compliance has been recorded.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
         },
         {
-          "$fn": "(e,t)=>Oe`Completion certified: ${e}. ${Dt(t)} acknowledges this satisfactory execution of its plans.`"
+          "$fn": "(e,t)=>Me`Completion certified: ${e}. ${Ot(t)} acknowledges this satisfactory execution of its plans.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
         },
         {
-          "$fn": "(e,t)=>Oe`Mission accomplished for ${sd(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
+          "$fn": "(e,t)=>Me`Mission accomplished for ${ld(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
         },
         {
-          "$fn": "(e,t)=>Oe`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
+          "$fn": "(e,t)=>Me`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
         },
         {
-          "$fn": "(e,t)=>Oe`Thanks to your deliveries, ${e} is complete. ${Dt(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
+          "$fn": "(e,t)=>Me`Thanks to your deliveries, ${e} is complete. ${Ot(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
         },
         {
-          "$fn": "(e,t)=>Oe`${Dt(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
+          "$fn": "(e,t)=>Me`${Ot(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
         }
       ],
       "directorateProject": "Directorate project",
       "at": {
-        "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Oe`${e} at ${r}`"
+        "$fn": "(e,t,i,r=`(${t}, ${i})`)=>Me`${e} at ${r}`"
       },
       "contributor": "contributor",
       "contributors": "contributors",
       "commendsLeadingContributors": {
-        "$fn": "(e,t,i)=>` ${Dt(e)} commends its leading ${t}: ${i}. Their service sets the required standard.`"
+        "$fn": "(e,t,i)=>` ${Ot(e)} commends its leading ${t}: ${i}. Their service sets the required standard.`"
       },
       "surveyResultsWithinTenUnitsHaveBeen": {
-        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${Dt(e)} approves of your curiosity now that it has been authorized.`"
+        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${Ot(e)} approves of your curiosity now that it has been authorized.`"
       },
       "skillLevelUp": "Skill Level Up",
       "congratulationsYourSkillReachedLevel": {
@@ -2564,7 +2564,7 @@
       "shipConstruction": "Ship construction",
       "stationJobComplete": "Station Job Complete",
       "completeReadyToCollectAt": {
-        "$fn": "(e,t,i,r,o,c,u,m=`(${c}, ${u})`)=>Oe`${e} complete: ${t}${i} ${r} ready to collect at ${o} ${m}.`"
+        "$fn": "(e,t,i,r,o,c,u,m=`(${c}, ${u})`)=>Me`${e} complete: ${t}${i} ${r} ready to collect at ${o} ${m}.`"
       },
       "marketTradeCompleted": "Market Trade Completed",
       "bought": "Bought",
@@ -2573,7 +2573,7 @@
         "$fn": "(e,t)=>`${e} (${t}% quality)`"
       },
       "atCAt": {
-        "$fn": "(e,t,i,r,o,c,u,m,f=`(${u}, ${m})`)=>Oe`${e} ${t}${i} ${r} at ${o}c/${c} at ${f}.`"
+        "$fn": "(e,t,i,r,o,c,u,m,f=`(${u}, ${m})`)=>Me`${e} ${t}${i} ${r} at ${o}c/${c} at ${f}.`"
       },
       "projectComplete": {
         "$fn": "e=>`${e} Project Complete`"

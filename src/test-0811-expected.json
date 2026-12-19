@@ -1,0 +1,130 @@
+[
+  {
+    "input": "T1 mining laser · Mines Iron and Ice at 0.115 m³/s. Requires a T1 or higher ship. Requires Liquid Hydrogen Cartridge. Drains 2.5% of one cartridge per minute while mining; stops when fuel runs out.",
+    "expected": "T1 采矿激光器 · 开采铁和冰，速度为 0.115 m³/s。需要一艘 T1 或更高等级的飞船。需要液氢燃料罐。开采时每分钟消耗一个燃料罐的 2.5%；燃料耗尽后停止。"
+  },
+  {
+    "input": "T3 mining laser · Mines Copper and Silver at 0.2 m³/s. Requires a T3 or higher ship. Requires Nuclear Fuel Cartridge. Drains 1.5% of one cartridge per minute while mining; stops when fuel runs out.",
+    "expected": "T3 采矿激光器 · 开采铜和银，速度为 0.2 m³/s。需要一艘 T3 或更高等级的飞船。需要核燃料罐。开采时每分钟消耗一个燃料罐的 1.5%；燃料耗尽后停止。"
+  },
+  {
+    "input": "T2 mining laser · Mines Titanium and Carbon at 0.25 m³/s. Requires a T2 or higher ship.",
+    "expected": "T2 采矿激光器 · 开采钛和碳，速度为 0.25 m³/s。需要一艘 T2 或更高等级的飞船。"
+  },
+  {
+    "input": "T2 mining laser. Mines Steel at 0.15 m³/s using two deposits on the same asteroid. Requires Mining level 12. Primary material: Iron (60%). Secondary material: Carbon (40%). Alloy quality is lower when either deposit’s yield differs from its expected percentage.",
+    "expected": "T2 采矿激光器。以 0.15 m³/s 的速度开采钢，需利用同一颗小行星上的两处矿藏。需要采矿等级 12。主要材料：铁（60%）。次要材料：碳（40%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。"
+  },
+  {
+    "input": "T2 mining laser. Mines Steel at 0.15 m³/s using two deposits on the same asteroid. Requires Mining level 12. Primary material: Iron (60%). Secondary material: Carbon (40%). Alloy quality is lower when either deposit's yield differs from its expected percentage.",
+    "expected": "T2 采矿激光器。以 0.15 m³/s 的速度开采钢，需利用同一颗小行星上的两处矿藏。需要采矿等级 12。主要材料：铁（60%）。次要材料：碳（40%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。"
+  },
+  {
+    "input": "T4 mining laser. Mines Steel at 0.18 m³/s using two deposits on the same asteroid. Requires Mining level 20. Primary material: Iron (70%). Secondary material: Carbon (30%). Alloy quality is lower when either deposit’s yield differs from its expected percentage. Requires Nuclear Fuel Cartridge. Drains 1.25% of one cartridge per minute while mining; stops when fuel runs out.",
+    "expected": "T4 采矿激光器。以 0.18 m³/s 的速度开采钢，需利用同一颗小行星上的两处矿藏。需要采矿等级 20。主要材料：铁（70%）。次要材料：碳（30%）。任一矿藏的产出率与预期百分比不符时，合金品质都会降低。需要核燃料罐。开采时每分钟消耗一个燃料罐的 1.25%；燃料耗尽后停止。"
+  },
+  {
+    "input": "50% delivered",
+    "expected": "已交付 50%"
+  },
+  {
+    "input": "100% delivered",
+    "expected": "已交付 100%"
+  },
+  {
+    "input": "12.5% delivered",
+    "expected": "已交付 12.5%"
+  },
+  {
+    "input": "Cancelled · 3 stacks to withdraw",
+    "expected": "已取消 · 3 组物资待取回"
+  },
+  {
+    "input": "Cancelled · 12 stacks to withdraw",
+    "expected": "已取消 · 12 组物资待取回"
+  },
+  {
+    "input": "Your blueprint lane is occupied at this shipyard.",
+    "expected": "此船坞的蓝图生产线已被占用。"
+  },
+  {
+    "input": "Creating this project reserves 1 lane. Available now: ",
+    "expected": "创建此项目将预留 1 条生产线。当前可用： "
+  },
+  {
+    "input": "Creating this project reserves 1 lane. Available now:",
+    "expected": "创建此项目将预留 1 条生产线。当前可用："
+  },
+  {
+    "input": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping uses the blueprint's base copying time, with Shipwright bonuses.",
+    "expected": "回收率初始为 30%。废料处理员每级增加一个百分点，最高可达 75%。拆解完成时，该比例同时也是找回该飞船对应蓝图的概率。拆解耗时采用该飞船对应蓝图的基础复制时间，并可享受船匠加成。"
+  },
+  {
+    "input": "Model",
+    "expected": "型号"
+  },
+  {
+    "input": "Tier I",
+    "expected": "I 级"
+  },
+  {
+    "input": "Tier II",
+    "expected": "II 级"
+  },
+  {
+    "input": "Tier III",
+    "expected": "III 级"
+  },
+  {
+    "input": "Tier IV",
+    "expected": "IV 级"
+  },
+  {
+    "input": "Delver, Atlas, Narwhal",
+    "expected": "掘进者、擎载者、独角鲸"
+  },
+  {
+    "input": "Wayfarer, Dart, Porter, Boomerang",
+    "expected": "远行者、飞镖、搬运者、回旋镖"
+  },
+  {
+    "input": "Pioneer I, Swarmkeeper I",
+    "expected": "先驱者 I、蜂群统领 I"
+  },
+  {
+    "input": "Tender I",
+    "expected": "补给艇 I"
+  },
+  {
+    "input": "2 h",
+    "expected": "2 小时"
+  },
+  {
+    "input": "4 h",
+    "expected": "4 小时"
+  },
+  {
+    "input": "6 h",
+    "expected": "6 小时"
+  },
+  {
+    "input": "8 h",
+    "expected": "8 小时"
+  },
+  {
+    "input": "12 h",
+    "expected": "12 小时"
+  },
+  {
+    "input": "24 h",
+    "expected": "24 小时"
+  },
+  {
+    "input": "Tom and Jerry",
+    "expected": "Tom and Jerry"
+  },
+  {
+    "input": "Gin and Tonic",
+    "expected": "Gin and Tonic"
+  }
+]

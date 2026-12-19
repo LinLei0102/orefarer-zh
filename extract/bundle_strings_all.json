@@ -1,10 +1,10 @@
 {
-  "file": "recon/index-Beh1C1B1.js",
-  "totalOccurrences": 19741,
-  "unique": 7383,
+  "file": "recon/index-Ckb3zL2Z.js",
+  "totalOccurrences": 19776,
+  "unique": 7388,
   "strings": [
     {
-      "value": "assets/canvas-line-chart-u_bCeD3W.js",
+      "value": "assets/canvas-line-chart-BbuWKZmg.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "value": "assets/mobile-launch-uGg0F7W4.js",
+      "value": "assets/mobile-launch-GtDmcBGF.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "value": "assets/mobile-push-BcUYOfTJ.js",
+      "value": "assets/mobile-push-CTZ22B25.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -245,10 +245,10 @@
     },
     {
       "value": "",
-      "count": 1880,
+      "count": 1883,
       "kinds": {
         "string": 730,
-        "template": 1150
+        "template": 1153
       },
       "locs": [
         2,
@@ -667,9 +667,9 @@
     },
     {
       "value": "refined",
-      "count": 69,
+      "count": 70,
       "kinds": {
-        "string": 69
+        "string": 70
       },
       "locs": [
         2,
@@ -697,9 +697,9 @@
     },
     {
       "value": "printed",
-      "count": 180,
+      "count": 183,
       "kinds": {
-        "string": 180
+        "string": 183
       },
       "locs": [
         2,
@@ -2259,10 +2259,10 @@
     },
     {
       "value": ".",
-      "count": 37,
+      "count": 38,
       "kinds": {
         "template": 26,
-        "string": 11
+        "string": 12
       },
       "locs": [
         2,
@@ -8045,9 +8045,9 @@
     },
     {
       "value": "1",
-      "count": 22,
+      "count": 24,
       "kinds": {
-        "string": 22
+        "string": 24
       },
       "locs": [
         2,
@@ -11647,7 +11647,7 @@
       ]
     },
     {
-      "value": "v0.8.9-2",
+      "value": "v0.8.11",
       "count": 1,
       "kinds": {
         "string": 1
@@ -23388,15 +23388,13 @@
     },
     {
       "value": "100",
-      "count": 6,
+      "count": 4,
       "kinds": {
-        "string": 6
+        "string": 4
       },
       "locs": [
         86,
         86,
-        95,
-        95,
         95,
         95
       ]
@@ -23987,9 +23985,9 @@
     },
     {
       "value": "p",
-      "count": 375,
+      "count": 377,
       "kinds": {
-        "string": 375
+        "string": 377
       },
       "locs": [
         86,
@@ -30560,9 +30558,9 @@
     },
     {
       "value": "open",
-      "count": 27,
+      "count": 28,
       "kinds": {
-        "string": 27
+        "string": 28
       },
       "locs": [
         94,
@@ -32294,7 +32292,7 @@
       ]
     },
     {
-      "value": "0.8.1701",
+      "value": "0.8.1707",
       "count": 1,
       "kinds": {
         "string": 1
@@ -33236,9 +33234,9 @@
     },
     {
       "value": "personnel",
-      "count": 8,
+      "count": 9,
       "kinds": {
-        "string": 8
+        "string": 9
       },
       "locs": [
         94,
@@ -33695,9 +33693,9 @@
     },
     {
       "value": "dart",
-      "count": 8,
+      "count": 9,
       "kinds": {
-        "string": 8
+        "string": 9
       },
       "locs": [
         94,
@@ -33705,7 +33703,7 @@
         94,
         94,
         94,
-        95
+        94
       ]
     },
     {
@@ -34501,9 +34499,9 @@
     },
     {
       "value": "print",
-      "count": 23,
+      "count": 24,
       "kinds": {
-        "string": 23
+        "string": 24
       },
       "locs": [
         94,
@@ -35215,9 +35213,9 @@
     },
     {
       "value": "materialId",
-      "count": 6,
+      "count": 7,
       "kinds": {
-        "string": 6
+        "string": 7
       },
       "locs": [
         94,
@@ -35436,9 +35434,9 @@
     },
     {
       "value": "status",
-      "count": 341,
+      "count": 344,
       "kinds": {
-        "string": 341
+        "string": 344
       },
       "locs": [
         94,
@@ -35867,9 +35865,9 @@
     },
     {
       "value": "funding",
-      "count": 10,
+      "count": 16,
       "kinds": {
-        "string": 10
+        "string": 16
       },
       "locs": [
         94,
@@ -36220,12 +36218,13 @@
     },
     {
       "value": "scrap",
-      "count": 4,
+      "count": 5,
       "kinds": {
-        "string": 4
+        "string": 5
       },
       "locs": [
         94,
+        95,
         95,
         95,
         95
@@ -37477,7 +37476,7 @@
       ]
     },
     {
-      "value": "./mobile-push-BcUYOfTJ.js",
+      "value": "./mobile-push-CTZ22B25.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -38073,9 +38072,9 @@
     },
     {
       "value": "section",
-      "count": 94,
+      "count": 95,
       "kinds": {
-        "string": 94
+        "string": 95
       },
       "locs": [
         94,
@@ -39189,9 +39188,9 @@
     },
     {
       "value": "h3",
-      "count": 60,
+      "count": 61,
       "kinds": {
-        "string": 60
+        "string": 61
       },
       "locs": [
         94,
@@ -39314,9 +39313,9 @@
     },
     {
       "value": "strong",
-      "count": 76,
+      "count": 77,
       "kinds": {
-        "string": 76
+        "string": 77
       },
       "locs": [
         94,
@@ -39545,7 +39544,7 @@
       "locs": [
         94,
         94,
-        95,
+        94,
         95,
         147
       ]
@@ -43211,26 +43210,6 @@
       ]
     },
     {
-      "value": " sidebar-card-dragging",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        94
-      ]
-    },
-    {
-      "value": "panel sidebar-panel ",
-      "count": 1,
-      "kinds": {
-        "template": 1
-      },
-      "locs": [
-        94
-      ]
-    },
-    {
       "value": "sidebar-panel-toggle",
       "count": 2,
       "kinds": {
@@ -43251,6 +43230,26 @@
         94,
         147,
         147
+      ]
+    },
+    {
+      "value": " sidebar-card-dragging",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "panel sidebar-panel ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -43952,9 +43951,9 @@
     },
     {
       "value": "article",
-      "count": 16,
+      "count": 15,
       "kinds": {
-        "string": 16
+        "string": 15
       },
       "locs": [
         94,
@@ -44217,8 +44216,8 @@
         94,
         94,
         94,
-        95,
-        95
+        94,
+        94
       ]
     },
     {
@@ -48307,6 +48306,87 @@
       ]
     },
     {
+      "value": "station-job-status",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        94,
+        94
+      ]
+    },
+    {
+      "value": "Waiting for a personal lane reservation",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "action-progress-track station-job-progress",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Waiting for a lane",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "Paused",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "orefarer.project.collapsed.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "station-project-disclosure",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": "% delivered",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
       "value": "communal-project communal-project-local",
       "count": 1,
       "kinds": {
@@ -48356,6 +48436,26 @@
       "locs": [
         94,
         95
+      ]
+    },
+    {
+      "value": "Cancelled · ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
+      ]
+    },
+    {
+      "value": " stacks to withdraw",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        94
       ]
     },
     {
@@ -48753,57 +48853,6 @@
       ]
     },
     {
-      "value": "station-job-status",
-      "count": 2,
-      "kinds": {
-        "string": 2
-      },
-      "locs": [
-        95,
-        95
-      ]
-    },
-    {
-      "value": "Waiting for a personal lane reservation",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": "action-progress-track station-job-progress",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": "Waiting for a lane",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": "Paused",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
       "value": "[data-crafting-amount]:enabled",
       "count": 1,
       "kinds": {
@@ -49082,6 +49131,16 @@
     },
     {
       "value": "Turn into project",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        95
+      ]
+    },
+    {
+      "value": "Creating this project reserves 1 lane. Available now: ",
       "count": 1,
       "kinds": {
         "string": 1
@@ -51868,7 +51927,7 @@
       ]
     },
     {
-      "value": "Another project occupies your shipyard slot at this station.",
+      "value": "Your blueprint lane is occupied at this shipyard.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -51939,36 +51998,28 @@
     },
     {
       "value": " cr · ",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        95,
         95
       ]
     },
     {
       "value": "h base",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        95,
         95
       ]
     },
     {
       "value": "Start specialization · ",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        95
-      ]
-    },
-    {
-      "value": " cr · 24h base",
       "count": 1,
       "kinds": {
         "string": 1
@@ -52281,11 +52332,13 @@
     },
     {
       "value": "Scrapping · ",
-      "count": 1,
+      "count": 2,
       "kinds": {
+        "template": 1,
         "string": 1
       },
       "locs": [
+        95,
         95
       ]
     },
@@ -71883,7 +71936,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-u_bCeD3W.js",
+      "value": "./canvas-line-chart-BbuWKZmg.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -74974,7 +75027,7 @@
       ]
     },
     {
-      "value": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping takes half the blueprint's copying time, with Shipwright bonuses.",
+      "value": "Recovery starts at 30%. Each Scrap Handler rank adds one percentage point, up to 75%. That percentage is also the chance to recover the ship's matching blueprint when scrapping finishes. Scrapping uses the blueprint's base copying time, with Shipwright bonuses.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -77516,7 +77569,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-uGg0F7W4.js",
+      "value": "./mobile-launch-GtDmcBGF.js",
       "count": 2,
       "kinds": {
         "string": 2
