@@ -203,8 +203,8 @@
 ### 4.9 发布与三处一致性（v1.0.4）
 
 - 本地成品 [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js)：1,074,277 字节，SHA-256 `a1f1c7894dc56540489e0ba5f04655dde8807cb0ae9d1aa0d9f1d010211b87f9`；运行时 [dist/orefarer-zh.js](../dist/orefarer-zh.js)：1,072,960 字节，SHA-256 `58805a8128432cb34d8a64262e0512738215b692b2c338f21d9c565ed1aa927a`。
-- GitHub 公开仓库 [LinLei0102/orefarer-zh](https://github.com/LinLei0102/orefarer-zh) 的 `main` 已推送功能、译文、巡检与文档；Raw 成品与本地哈希一致。
-- ScriptCat 条目 [9643](https://scriptcat.org/zh-CN/script-show-page/9643) 随 GitHub 主分支自动同步；发布后回读 [公开元数据](https://scriptcat.org/api/v2/scripts/9643) 为版本 `1.0.4`、公开可用，[直装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js) 回读 SHA-256 与本地一致。上传/同步凭据未写入仓库、成品、日志或验收文档。
+- GitHub 公开仓库 [LinLei0102/orefarer-zh](https://github.com/LinLei0102/orefarer-zh) 的 `main` 已推送功能、译文、巡检与文档，发布提交 `07ba03d278966a448a526eaae363cceaa33bcdde`。远端 `contents` API 回读成品大小 1,074,277 字节、Git blob SHA `af05321af9d0c40dedc513c89081066257c4e20b`，与本地 `git hash-object dist/orefarer-zh.user.js` 一致；即远端保存的成品与本地发布文件逐字节相同。
+- ScriptCat 条目 [9643](https://scriptcat.org/zh-CN/script-show-page/9643) 随 GitHub 主分支自动同步；发布后回读 [公开元数据](https://scriptcat.org/api/v2/scripts/9643) 为版本 `1.0.4`、状态 1、公开、非预发布（稳定版），[直装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js) 回读 SHA-256 与本地一致。上传/同步凭据未写入仓库、成品、日志或验收文档。
 
 ## 5. 验收清单
 
