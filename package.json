@@ -1,6 +1,6 @@
 {
   "name": "orefarer-zh",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "description": "星矿远航（Orefarer）本地汉化镜像与简体中文覆盖层",
   "scripts": {

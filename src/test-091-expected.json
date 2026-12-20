@@ -1,0 +1,230 @@
+[
+  {
+    "input": "Show grid",
+    "expected": "显示网格"
+  },
+  {
+    "input": "Show stars",
+    "expected": "显示星空"
+  },
+  {
+    "input": "Show market volume bars",
+    "expected": "显示市场成交量柱"
+  },
+  {
+    "input": "Show HUD",
+    "expected": "显示 HUD"
+  },
+  {
+    "input": "When disabled, mining and travel controls appear in the sidebar.",
+    "expected": "关闭后，采矿与航行控制将显示在侧边栏中。"
+  },
+  {
+    "input": "Show asteroid gradients",
+    "expected": "显示小行星渐变色"
+  },
+  {
+    "input": "When you select a material, richer deposits appear greener.",
+    "expected": "选择材料后，品质更高的矿藏会显示得更绿。"
+  },
+  {
+    "input": "Wayfarer Bay",
+    "expected": "远行者舱"
+  },
+  {
+    "input": "Tuning",
+    "expected": "调校"
+  },
+  {
+    "input": "Parked in space",
+    "expected": "停靠在太空"
+  },
+  {
+    "input": "Disposable Delivery Drones",
+    "expected": "一次性运输无人机"
+  },
+  {
+    "input": "Job time",
+    "expected": "作业时间"
+  },
+  {
+    "input": "NO ENGINE",
+    "expected": "无引擎"
+  },
+  {
+    "input": "No manufacturing commission is active.",
+    "expected": "当前没有制造委托。"
+  },
+  {
+    "input": "Tutorial Complete",
+    "expected": "教程完成"
+  },
+  {
+    "input": "Fee waived because your balance is low",
+    "expected": "余额过低，费用已免除"
+  },
+  {
+    "input": "Empty your crystal hold before changing home stations.",
+    "expected": "更换母港前请先清空晶体舱。"
+  },
+  {
+    "input": "Iron Crystal",
+    "expected": "铁晶体"
+  },
+  {
+    "input": "Engine Crystal",
+    "expected": "引擎晶体"
+  },
+  {
+    "input": "Uncommon",
+    "expected": "优良"
+  },
+  {
+    "input": "Rare",
+    "expected": "稀有"
+  },
+  {
+    "input": "Exceptional",
+    "expected": "卓越"
+  },
+  {
+    "input": "Epic",
+    "expected": "史诗"
+  },
+  {
+    "input": "The Directorate has assigned you your first mining vessel.",
+    "expected": "管理局已为你分配了第一艘采矿飞船。"
+  },
+  {
+    "input": "Automate your operation with drones, manufacture equipment, trade with other players and help build stations across the galaxy.",
+    "expected": "使用无人机自动化运营、制造装备、与其他玩家交易，并帮助在全银河建造空间站。"
+  },
+  {
+    "input": "Mining, travel and production continue while you’re offline.",
+    "expected": "离线时，采矿、航行和生产仍会继续。"
+  },
+  {
+    "input": "Manufacturing commission complete",
+    "expected": "制造委托已完成"
+  },
+  {
+    "input": "New manufacturing commission",
+    "expected": "新的制造委托"
+  },
+  {
+    "input": "Single-use delivery drone · One 50 m³ cargo slot · 15 seconds per distance · 5 m³ Liquid Hydrogen or Methane tank · Uses 0.05 m³ per distance. 100 m³ packed · Unpack and deploy from the Ships page. Visible to every player in flight.",
+    "expected": "一次性运输无人机 · 一个 50 m³ 货舱槽位 · 每距离 15 秒 · 5 m³ 液氢或甲烷储罐 · 每距离消耗 0.05 m³。打包后体积 100 m³ · 在飞船页面拆包并部署。飞行期间对所有玩家可见。"
+  },
+  {
+    "input": "Respec available in 2d 3h 4m",
+    "expected": "洗点将在 2 天 3 小时 4 分后可用"
+  },
+  {
+    "input": "1 Wayfarer up to T4",
+    "expected": "可搭载 1 艘 T4 及以下的远行者"
+  },
+  {
+    "input": "NovaCorp has opened a manufacturing commission at Kepler (-1, 2). Pilots fulfilling production requests will receive a 15% bonus.",
+    "expected": "NovaCorp 已在 Kepler (-1, 2) 开启一项制造委托。完成生产请求的飞行员将获得 15% 奖励。"
+  },
+  {
+    "input": "NovaCorp’s manufacturing commission at Kepler (-1, 2) has concluded. Production orders already queued will still receive their full rewards.",
+    "expected": "NovaCorp 在 Kepler (-1, 2) 的制造委托已结束。已排队的生产订单仍将获得全额奖励。"
+  },
+  {
+    "input": "Iron Crystal chance per m³",
+    "expected": "铁晶体每 m³ 概率"
+  },
+  {
+    "input": "Chance of at least one Iron Crystal",
+    "expected": "至少获得一枚铁晶体的概率"
+  },
+  {
+    "input": "Choose a laser or engine to see which crystals it needs. Each try costs 2 matching crystals and takes 5 minutes. You keep the best result. The bonus wears off as you mine or travel.",
+    "expected": "选择激光器或引擎，查看其所需晶体。每次尝试消耗 2 枚对应晶体，耗时 5 分钟。你将保留最佳结果。加成会随着采矿或航行逐渐消退。"
+  },
+  {
+    "input": "T3 Wayfarer Bay",
+    "expected": "T3 远行者舱"
+  },
+  {
+    "input": "Dock at a station to load a Wayfarer up to T4.",
+    "expected": "停靠到空间站以装载一艘不超过 T4 的远行者。"
+  },
+  {
+    "input": "Tune equipment at a Tuning Facility for 3 crystals per attempt.",
+    "expected": "在调校设施调校设备，每次尝试消耗 3 枚晶体。"
+  },
+  {
+    "input": "Refine Iron for a chance to get this crystal.",
+    "expected": "精炼铁即有几率获得该晶体。"
+  },
+  {
+    "input": "45% delivered",
+    "expected": "已交付 45%"
+  },
+  {
+    "input": "30% speed reduction due to mismatched tier",
+    "expected": "30% 速度惩罚（等级不匹配）"
+  },
+  {
+    "input": "Aboard · T2 Wayfarer",
+    "expected": "搭载 · T2 远行者"
+  },
+  {
+    "input": "3.5 m³ in 4 slots",
+    "expected": "3.5 m³，共 4 个槽位"
+  },
+  {
+    "input": "12.5 m³ at 85%",
+    "expected": "12.5 m³（品质 85%）"
+  },
+  {
+    "input": "Bay 1",
+    "expected": "舱位 1"
+  },
+  {
+    "input": "Cargo full in 00:30",
+    "expected": "货舱装满倒计时 00:30"
+  },
+  {
+    "input": "50% charge",
+    "expected": "充能 50%"
+  },
+  {
+    "input": "1.5 / 2.0 · 75% total charge",
+    "expected": "1.5 / 2.0 · 总充能 75%"
+  },
+  {
+    "input": "matching crystals",
+    "expected": "枚对应晶体"
+  },
+  {
+    "input": "5 min",
+    "expected": "5 分钟"
+  },
+  {
+    "input": "2 h",
+    "expected": "2 小时"
+  },
+  {
+    "input": "1 h 5 min",
+    "expected": "1 小时 5 分钟"
+  },
+  {
+    "input": "0 of 0 shown",
+    "expected": "已显示 0 / 0"
+  },
+  {
+    "input": "12 of 30 shown",
+    "expected": "已显示 12 / 30"
+  },
+  {
+    "input": "Production by station",
+    "expected": "按空间站"
+  },
+  {
+    "input": "Production by status",
+    "expected": "按状态"
+  }
+]

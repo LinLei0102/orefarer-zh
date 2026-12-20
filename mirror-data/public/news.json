@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "release-0-9-1",
+      "title": "0.9.1 Patch Notes",
+      "publishedAt": 1797714000000,
+      "previewHtml": "<h1>0.9.1 Patch Notes</h1>\n<p>Version 0.9.1 is a hotfix based on your feedback regarding the release of 0.9.0</p>"
+    },
+    {
+      "id": "release-0-9-0",
+      "title": "0.9.0 Releasenotes - Tuning and Quality of Life",
+      "publishedAt": 1797705000000,
+      "previewHtml": "<h1>0.9.0 Releasenotes - Tuning and Quality of Life</h1>\n<p>This is once more a bigger release, with a new core mechanic: Tuning! Tuning allows you to make your mining lasers and engines up to twice as fast. Though that last part might take you a while, or you&#39;re very lucky, it&#39;s RNG afterall</p>\n<p>But not just that, some UI reworks, bugfixes and minor changes.</p>"
+    },
+    {
       "id": "release-0-8-11",
       "title": "0.8.11 Release Notes",
       "publishedAt": 1797456014000,
@@ -145,5 +157,5 @@
       "previewHtml": "<h1>Orefarer 0.2: The Tasks and Quality of Life update</h1>\n<p>First of all, thank you for playing Orefarer in such an early state. I honestly didn&#39;t expect <em>anyone</em> to want to play this game, so anyone more than just me is a happy bonus.</p>\n<p>That said, it does put a bit of pressure on me wanting to make the active players happy, and find ways to keep new players on board. Since I announced the release of the game I&#39;ve pushed many changes on an incremental basis but this wasn&#39;t a good practice so I slowed down and started to bundle all the changes into bigger updates and having release moments.</p>\n<p>So, this is the first update! Oh, and welcome to the first new feature, news!</p>"
     }
   ],
-  "lastReadAt": 1797419700000
+  "lastReadAt": 1797456014000
 }

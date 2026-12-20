@@ -1,13 +1,13 @@
 {
   "source": "https://play.orefarer.space",
-  "capturedAt": "2026-12-19T03:58:09.415Z",
+  "capturedAt": "2026-12-20T04:24:16.458Z",
   "records": [
     {
       "path": "/",
       "status": 200,
       "bytes": 977,
-      "md5": "ea3d0017a5c92bdbb246a2bd69d5719b",
-      "sha256": "980e669d31ef4484eed1f7b7dad37ac9ff2d3f06a30c7ffd3b9062802b84bc74",
+      "md5": "9bf56d3b68f0593c0a46d9230833cc77",
+      "sha256": "01e597ff91a62cf908652757612a7979a3afd5caf3554853212ef951d10eaede",
       "contentType": "text/html; charset=utf-8",
       "local": "index.html"
     },
@@ -21,15 +21,6 @@
       "local": "apple-touch-icon.png"
     },
     {
-      "path": "/assets/canvas-line-chart-BbuWKZmg.js",
-      "status": 200,
-      "bytes": 54719,
-      "md5": "113ef03434b7d91a75a9cd5df6795c55",
-      "sha256": "18976bcfe11a5b09b5f9a32322002866d1a6a5f02158b8d1ff032c4d542c3f6e",
-      "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/canvas-line-chart-BbuWKZmg.js"
-    },
-    {
       "path": "/assets/canvas-line-chart-DRl4Z0XL.css",
       "status": 200,
       "bytes": 2428,
@@ -39,49 +30,58 @@
       "local": "assets/canvas-line-chart-DRl4Z0XL.css"
     },
     {
-      "path": "/assets/index-C1M7vF05.css",
+      "path": "/assets/canvas-line-chart-DrXnjn6r.js",
       "status": 200,
-      "bytes": 137609,
-      "md5": "77dc5da14615ac5089990b6c438b03a3",
-      "sha256": "b631a334e24154d9e109c5a3138139ae825d247343f303c9ff061ed37f6d414b",
+      "bytes": 54719,
+      "md5": "ab941f316ce1e4475626d1ff9e12a1f0",
+      "sha256": "0a90410cf948f9b71ab851818671b0cbad73ab7abc31962320aafab7bf163fea",
+      "contentType": "text/javascript; charset=utf-8",
+      "local": "assets/canvas-line-chart-DrXnjn6r.js"
+    },
+    {
+      "path": "/assets/index-GGjZabBb.css",
+      "status": 200,
+      "bytes": 162019,
+      "md5": "c7fbedb0ef2c4070d1b307e5836b2b69",
+      "sha256": "36bcdbdb0b5f8e890217314f1b046ab88f37280ed8f5d0e2e8562e0057d6b85e",
       "contentType": "text/css; charset=utf-8",
-      "local": "assets/index-C1M7vF05.css"
+      "local": "assets/index-GGjZabBb.css"
     },
     {
-      "path": "/assets/index-Ckb3zL2Z.js",
+      "path": "/assets/index-j140y4PF.js",
       "status": 200,
-      "bytes": 1149469,
-      "md5": "8470c1440dfe6b0c1d31937cea560871",
-      "sha256": "7812a088a61e85708bfe48bc336d773ad2f59323c86ea461b2dff7f5e6a7a85a",
+      "bytes": 1276455,
+      "md5": "5b9ccb7bbe330d4ac41e1bdd5df66e81",
+      "sha256": "7947b759461fcfb4f1ba46adf558112fb54502e47463bbab256d9ce9daad615b",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/index-Ckb3zL2Z.js"
+      "local": "assets/index-j140y4PF.js"
     },
     {
-      "path": "/assets/mobile-launch-GtDmcBGF.js",
+      "path": "/assets/mobile-launch-CCFyn5Rg.js",
       "status": 200,
-      "bytes": 6096,
-      "md5": "a3c3e35068c73df3e01cfdf22c266aad",
-      "sha256": "213c9803bd3a9cbf405655cc635a204f8efce0d317b4f1692ec931396d747fa8",
+      "bytes": 6144,
+      "md5": "99df91c1ecc022b0fc17d6ffc722037d",
+      "sha256": "24148b525311a24956756d5904a3a8b41bd8ae4a1ec052a6d9bb2126144d11d3",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-launch-GtDmcBGF.js"
+      "local": "assets/mobile-launch-CCFyn5Rg.js"
     },
     {
-      "path": "/assets/mobile-push-CTZ22B25.js",
+      "path": "/assets/mobile-push-B8V5gorE.js",
       "status": 200,
       "bytes": 1385,
-      "md5": "03743ed18bfffd87b3ea576648503441",
-      "sha256": "978a22794884acf683dfa9b4f776dba4afaf7b39b790681636c06ac545f7dcb8",
+      "md5": "80473e834df16184baee35b585c28378",
+      "sha256": "c400870b8f53c0f0d078cdaa500a8673e2aab17e390104dd3370074e6c78fe7c",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/mobile-push-CTZ22B25.js"
+      "local": "assets/mobile-push-B8V5gorE.js"
     },
     {
-      "path": "/assets/web-BxuGLei7.js",
+      "path": "/assets/web-H2cydymy.js",
       "status": 200,
       "bytes": 5406,
-      "md5": "4499fabd0429cf1a320b8844b9d9cbd9",
-      "sha256": "90241477e5bf59d72b355c7325fbba4f4a071252c092e9f4aae4329b14dc365b",
+      "md5": "a9a4edc79a845285c0089d85d7fda842",
+      "sha256": "d34077380f20f245229364a63ffd5462cb8c88ae889127d9948942f5aed6ebcc",
       "contentType": "text/javascript; charset=utf-8",
-      "local": "assets/web-BxuGLei7.js"
+      "local": "assets/web-H2cydymy.js"
     },
     {
       "path": "/banners/hover/15d08aa8-45f0-413d-8eeb-b68d5327d2e1.webp",
@@ -1072,6 +1072,150 @@
       "sha256": "82347af41109fd1e4453c9c62e5780d00a0493db18c1470c894db3eeb2331532",
       "contentType": "application/manifest+json",
       "local": "manifest.webmanifest"
+    },
+    {
+      "path": "/news/images/0.3/disposable-drones.webp",
+      "status": 200,
+      "bytes": 58060,
+      "md5": "895d2d1efbc2138446807da4ce5fd681",
+      "sha256": "147202530ca0e4f7abcb0d904056313347b0108a00cd7955051bab4bf525624f",
+      "contentType": "image/webp",
+      "local": "news/images/0.3/disposable-drones.webp"
+    },
+    {
+      "path": "/news/images/0.3/talents.webp",
+      "status": 200,
+      "bytes": 68288,
+      "md5": "5128819a0dd42381b89e58ff9ba3ee50",
+      "sha256": "5960e1c1cbc26a98d4850eab2bf82f40091ddf085c63bb21d59a8705e86a1aeb",
+      "contentType": "image/webp",
+      "local": "news/images/0.3/talents.webp"
+    },
+    {
+      "path": "/news/images/0.3/wayfarer.webp",
+      "status": 200,
+      "bytes": 8168,
+      "md5": "72d8d96dab709b5ff2e8143dbd3fcffd",
+      "sha256": "f913b95459585075897d0d6efb8e38ae6a8c4c64d29adf5c1122789cbccf1f05",
+      "contentType": "image/webp",
+      "local": "news/images/0.3/wayfarer.webp"
+    },
+    {
+      "path": "/news/images/0.4.1/customize.webp",
+      "status": 200,
+      "bytes": 91874,
+      "md5": "39115695f8ada3c3030630408f7e03b5",
+      "sha256": "72dc7a50f08f7cdaeeb4423383b2e8dc14b993b9441179554ca342fb068fa3b3",
+      "contentType": "image/webp",
+      "local": "news/images/0.4.1/customize.webp"
+    },
+    {
+      "path": "/news/images/0.4.1/hover.webp",
+      "status": 200,
+      "bytes": 14650,
+      "md5": "a529d0dd656ac8c39df1e678558207c8",
+      "sha256": "a4b887ca2aa35509fc0b884c72436e0b124eca025f902c0bb0097a1c9f6ebe29",
+      "contentType": "image/webp",
+      "local": "news/images/0.4.1/hover.webp"
+    },
+    {
+      "path": "/news/images/0.4.1/profile.webp",
+      "status": 200,
+      "bytes": 20948,
+      "md5": "d33d54627ccf68b9ddf1174f841734c1",
+      "sha256": "d77e7864248ccf111e6430851b098887f61e7e35e13be20b54cbe661e4f7efd4",
+      "contentType": "image/webp",
+      "local": "news/images/0.4.1/profile.webp"
+    },
+    {
+      "path": "/news/images/0.4/double-mining.webp",
+      "status": 200,
+      "bytes": 21508,
+      "md5": "72c39b9fe5502d83552c385e1cddb9c9",
+      "sha256": "ed9a7bd237541fd21b0ba2baa03d0e409b2a4de652ac3505e40ace27de5e641e",
+      "contentType": "image/webp",
+      "local": "news/images/0.4/double-mining.webp"
+    },
+    {
+      "path": "/news/images/0.4/porter.webp",
+      "status": 200,
+      "bytes": 22750,
+      "md5": "81fc72fd14c711f5bacd48cb82496afe",
+      "sha256": "36e84699829873801b37bd7fa935cf6cac4b856f6a6566963948a3168b2864bb",
+      "contentType": "image/webp",
+      "local": "news/images/0.4/porter.webp"
+    },
+    {
+      "path": "/news/images/0.4/shipyard.webp",
+      "status": 200,
+      "bytes": 56470,
+      "md5": "6f8a9871dd9152f55a4555d7326c69a8",
+      "sha256": "d9923d77e331b6123afb6c299754ca3db4d239a5366d53efb7474b2c24f47095",
+      "contentType": "image/webp",
+      "local": "news/images/0.4/shipyard.webp"
+    },
+    {
+      "path": "/news/images/0.4/veinseeker.webp",
+      "status": 200,
+      "bytes": 16056,
+      "md5": "b48d609c3dffa6d6a82d395c2f0b2aa6",
+      "sha256": "ee7e0cbb4046da99ac5061b8525af342d2eb09f46a1c63e699a5a7bd587989f1",
+      "contentType": "image/webp",
+      "local": "news/images/0.4/veinseeker.webp"
+    },
+    {
+      "path": "/news/images/0.5/strange-relic.webp",
+      "status": 200,
+      "bytes": 24378,
+      "md5": "2f420e0a995631cc2816fa8f9e1782ef",
+      "sha256": "83ecb5043a6a49e17ae6a444e81540605a1de5fa17fcea95d5ab513b7538aa32",
+      "contentType": "image/webp",
+      "local": "news/images/0.5/strange-relic.webp"
+    },
+    {
+      "path": "/news/images/0.6/slingshot.webp",
+      "status": 200,
+      "bytes": 72160,
+      "md5": "eca75fe5af20e10a956f4f3826471048",
+      "sha256": "19e65496545a8aab33e243a40ed2c101ebffd33d1cafcfc18734b76c4f453716",
+      "contentType": "image/webp",
+      "local": "news/images/0.6/slingshot.webp"
+    },
+    {
+      "path": "/news/images/0.7/email.webp",
+      "status": 200,
+      "bytes": 19812,
+      "md5": "f00472afa1e19898afb82282c7a9d2dc",
+      "sha256": "ab84e7e93f732799530e6f74ba056ce0db176fdf9da6a549561d77b4af4c236d",
+      "contentType": "image/webp",
+      "local": "news/images/0.7/email.webp"
+    },
+    {
+      "path": "/news/images/0.7/veyra.webp",
+      "status": 200,
+      "bytes": 22242,
+      "md5": "c19d9e4814a00a02006f0c6deae036b8",
+      "sha256": "1a9074ba35093ebe7d6b4ffffd423fd48447cc5c5367373c71a4b635bafc8be4",
+      "contentType": "image/webp",
+      "local": "news/images/0.7/veyra.webp"
+    },
+    {
+      "path": "/news/images/daily-tasks.webp",
+      "status": 200,
+      "bytes": 55536,
+      "md5": "f228b41ce12287a2bf4c965cac296642",
+      "sha256": "59470019b5b2e19e8c5c4d2b9700d39cd55a6106b44a1c45964471dbc40a985e",
+      "contentType": "image/webp",
+      "local": "news/images/daily-tasks.webp"
+    },
+    {
+      "path": "/news/images/find-ore.webp",
+      "status": 200,
+      "bytes": 36768,
+      "md5": "b0b8bfedda9e3fd24fcaa60ae3ece3f1",
+      "sha256": "19c2e4d3b74c7ea81571dedb24c93ed9a360e2c097207a8126ec12cd3f1eef71",
+      "contentType": "image/webp",
+      "local": "news/images/find-ore.webp"
     }
   ]
 }

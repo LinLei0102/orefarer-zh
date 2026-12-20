@@ -1,0 +1,9 @@
+{
+  "article": {
+    "id": "release-0-9-1",
+    "title": "0.9.1 Patch Notes",
+    "publishedAt": 1797714000000,
+    "previewHtml": "<h1>0.9.1 Patch Notes</h1>\n<p>Version 0.9.1 is a hotfix based on your feedback regarding the release of 0.9.0</p>",
+    "html": "<h1>0.9.1 Patch Notes</h1>\n<p>Version 0.9.1 is a hotfix based on your feedback regarding the release of 0.9.0</p>\n<ul><li>Hide the map HUD to move travel and mining controls to the sidebar.</li><li>See time until cargo is full on the Ship card when the HUD is hidden.</li><li>Toggle market volume bars in General settings.</li><li>Renamed “Hide grid” and “Hide stars” to “Show grid” and “Show stars”.</li><li>Commission payments now show faction standing earned.</li><li>Fixed cargo displays after delayed or rejected station unloads.</li><li>Kept the mobile map HUD clear of chat and other controls.</li><li>Fixed some server stability issues</li></ul>\n<h2>0.9.1-1 Fixes</h2>\n<ul><li>Collapsable sidebar in lore/wiki</li><li>Fix bug with delivering for commission</li><li>Fix bug with mobile onboarding</li></ul>\n<p>Thanks for reporting the issues and requesting certain settings.</p>"
+  }
+}

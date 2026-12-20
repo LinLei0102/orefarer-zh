@@ -2,10 +2,10 @@ import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import path from 'node:path';
 
-// v1.0.4 DOM regression: render the real upstream v0.8.11 news article through
+// v1.0.5 DOM regression: render the real upstream v0.8.11 news article through
 // the local mirror + userscript, verify the localized table/layout, then switch
 // to the original English and back to Chinese. No upstream writes are made.
-const VERSION = '1.0.4';
+const VERSION = '1.0.5';
 const BASE = 'http://127.0.0.1:8787/';
 const OUT = 'recon/maint8/v0811-dom.json';
 const SHOT = 'report/screenshots/v0811-news-zh.png';
@@ -53,7 +53,7 @@ const consoleErrors = [];
 page.on('pageerror', e => pageErrors.push(String(e).slice(0, 300)));
 page.on('console', m => { if (m.type() === 'error') consoleErrors.push(m.text().slice(0, 240)); });
 async function waitForLanguage(lang) {
-  await page.waitForFunction(l => window.__orefarerZH && window.__orefarerZH.language === l && window.__orefarerZH.version === '1.0.4', lang, { timeout: 20000 });
+  await page.waitForFunction(l => window.__orefarerZH && window.__orefarerZH.language === l && window.__orefarerZH.version === '1.0.5', lang, { timeout: 20000 });
   await page.waitForTimeout(5500);
   const welcome = page.locator('#welcome-dialog');
   if (await welcome.isVisible().catch(() => false)) {
@@ -63,14 +63,15 @@ async function waitForLanguage(lang) {
   const tutorial = page.locator('button.tutorial-toggle');
   if (await tutorial.isVisible().catch(() => false)) { await tutorial.click({ force: true }); await page.waitForTimeout(350); }
 }
-async function openArticle(buttonLabel) {
+async function openArticle(buttonLabel, hint) {
   // After a script-triggered reload the app may restore the news dialog itself;
   // clicking the header shortcut again would toggle it closed.
   const dialog = page.locator('#news-dialog');
   if (!(await dialog.isVisible().catch(() => false))) await page.locator('[data-shortcut="news"]').click();
   await page.waitForSelector('#news-dialog');
   await page.waitForTimeout(550);
-  const button = page.locator('#news-dialog button').filter({ hasText: buttonLabel }).first();
+  const article = page.locator('#news-dialog article.news-entry').filter({ hasText: hint }).first();
+  const button = article.locator('button').filter({ hasText: buttonLabel }).first();
   await button.click();
   await page.waitForSelector('#news-dialog table');
   await page.waitForTimeout(1200);
@@ -94,12 +95,12 @@ async function snapshot() {
 }
 await page.goto(BASE, { waitUntil: 'domcontentloaded', timeout: 60000 });
 await waitForLanguage('zh');
-await openArticle('阅读文章和评论');
+await openArticle('阅读文章和评论', '0.8.11');
 const zh = await snapshot();
 fs.mkdirSync('report/screenshots', { recursive: true });
 await page.screenshot({ path: SHOT });
 const zhText = norm(zh.text);
-check('local mirror boots real app with userscript v1.0.4', zh.version === VERSION && zh.lang === 'zh', { version: zh.version, lang: zh.lang });
+check('local mirror boots real app with userscript v1.0.5', zh.version === VERSION && zh.lang === 'zh', { version: zh.version, lang: zh.lang });
 check('news article title is localized', zh.headings.includes('0.8.11 更新日志 —— 船坞生产线与蓝图耗时调整'), zh.headings);
 check('section headings are localized', zh.headings.includes('蓝图耗时') && zh.headings.includes('交付与空间站'), zh.headings);
 for (const phrase of expectedZhPhrases) check('zh rendered text: ' + phrase.slice(0, 32), zhText.includes(norm(phrase)), zhText.slice(0, 320));
@@ -111,12 +112,12 @@ check('body semantic cells/classes retained', zhBodyCells.length === 20 && zhBod
 const zhLatin = zhText.match(/[A-Za-z]{2,}/g) || [];
 check('no untranslated English words remain in the rendered zh article (Roman tiers and NPC allowed)', sameRows(zhLatin, ['II', 'III', 'IV', 'NPC']), zhLatin);
 check('no raw English labels/cells leak into zh article', !/Release Notes|Blueprint times|Deliveries and stations|Tier I\b|Model\b|\bhours?\b|\bDelver\b|\bAtlas\b|\bNarwhal\b|\bWayfarer\b|\bBoomerang\b|\bSwarmkeeper\b|\bTender\b/.test(zhText), zhText);
-check('zh document title/version footer intact', await page.title() === '星矿远航' && (await page.locator('body').innerText()).includes('v0.8.11'), await page.title());
+check('zh document title/version footer intact', await page.title() === '星矿远航' && (await page.locator('body').innerText()).includes('v0.9.1'), await page.title());
 
 await page.evaluate(() => window.__orefarerZH.setLanguage('en', true));
 await page.reload({ waitUntil: 'domcontentloaded', timeout: 60000 });
 await waitForLanguage('en');
-await openArticle('Read article and comments');
+await openArticle('Read article and comments', '0.8.11');
 const en = await snapshot();
 const enText = norm(en.text);
 check('toggle to English restores the original article', en.lang === 'en' && en.headings.includes('0.8.11 Release Notes') && en.headings.includes('Blueprint times') && en.headings.includes('Deliveries and stations'), { lang: en.lang, headings: en.headings });
@@ -128,7 +129,7 @@ check('English dialog text/cells contain no Chinese artifacts from the localizat
 await page.evaluate(() => window.__orefarerZH.setLanguage('zh', true));
 await page.reload({ waitUntil: 'domcontentloaded', timeout: 60000 });
 await waitForLanguage('zh');
-await openArticle('阅读文章和评论');
+await openArticle('阅读文章和评论', '0.8.11');
 const zh2 = await snapshot();
 check('toggle back to Chinese re-localizes title/table exactly', zh2.lang === 'zh' && sameRows(zh2.headings, zh.headings) && sameRows(zh2.rows, expectedZhRows) && norm(zh2.text) === zhText, { headings: zh2.headings, changed: norm(zh2.text) !== zhText });
 check('wrapper/cells remain identical after round trip', sameRows(zh2.wrapper, zh.wrapper) && sameRows(zh2.cells, zh.cells), zh2.wrapper);

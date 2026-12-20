@@ -4,7 +4,9 @@ const live=fs.existsSync('site/assets')?fs.readdirSync('site/assets').find(x=>/^
 const out=process.argv[3]||'extract/runtime-dictionary.json';
 const src=fs.readFileSync(file,'utf8'); const hash=path.basename(file);
 // Patch a served copy of the bundle so the app exposes its runtime string table.
-const patched=src+'\nglobalThis.__OREFARER_P=p;';
+// The top-level variable holding the dictionary is minified; detect it from its `{pro:{...},lore:{...}}` shape (v0.8.x used `p`, v0.9.x uses `h`).
+const dictVar=(()=>{const m=/([A-Za-z_$][\w$]*)=\{pro:\{[^{}]*report:/.exec(src);if(m)return m[1];const m2=/\b([A-Za-z_$][\w$]*)=\{pro:\{|,([A-Za-z_$][\w$]*)=\{pro:\{/.exec(src);return m2?(m2[1]||m2[2]):'p';})();
+const patched=src+'\nglobalThis.__OREFARER_P='+dictVar+';';
 const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--no-sandbox']});
 const page=await browser.newPage();
 await page.route('**/assets/'+hash, route=>route.fulfill({status:200,contentType:'application/javascript; charset=utf-8',body:patched}));

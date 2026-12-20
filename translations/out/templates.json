@@ -606,8 +606,8 @@
   },
   {
     "id": "dailyTasks.descriptions.drone",
-    "re": "Deliver (.+?) m³ of ore to station storage using drones",
-    "to": "使用无人机将 $1 m³ 矿石运送至空间站仓库"
+    "re": "Deliver (.+?) m³ of ore \\(including Ice\\) to station storage using drones",
+    "to": "使用无人机将 $1 m³ 矿石（含冰）运送至空间站仓库"
   },
   {
     "id": "deliveryDrones.contributed",
@@ -766,8 +766,8 @@
   },
   {
     "id": "client.talents.respecRefund",
-    "re": "Spend 1 free respec to recover (.+?) TP\\.",
-    "to": "消耗 1 次免费洗点以返还 $1 点 TP。"
+    "re": "Spend 1 free respec to recover (.+?) TP\\. This starts a (.+?)-day cooldown\\.",
+    "to": "消耗 1 次免费洗点以返还 $1 点 TP。这将开始 $2 天冷却。"
   },
   {
     "id": "banners.unlockMessage",
@@ -876,8 +876,8 @@
   },
   {
     "id": "dailyTasks.descriptions.buy_ore",
-    "re": "Post buy orders for (.+?) m³ of ore",
-    "to": "发布 $1 m³ 矿石的买单"
+    "re": "Post buy orders for (.+?) m³ of ore yield",
+    "to": "发布 $1 m³ 矿石产出的买单"
   },
   {
     "id": "dailyTasks.descriptions.contract",
@@ -951,8 +951,8 @@
   },
   {
     "id": "dailyTasks.descriptions.sell_ore",
-    "re": "Post sell orders for (.+?) m³ of (.+?)",
-    "to": "发布 $1 m³ $2 的卖单"
+    "re": "Post sell orders for (.+?) m³ of (.+?) yield",
+    "to": "发布 $1 m³ $2 产出的卖单"
   },
   {
     "id": "client.communalProjects.supportsFactionNetwork",
@@ -1973,5 +1973,33 @@
     "id": "shared.ships.t",
     "re": "T([0-9]+)",
     "to": "T$1"
+  },
+  {
+    "id": "client.talents.respecCountdown",
+    "re": "Respec available in (.+?)d (.+?)h (.+?)m",
+    "to": "洗点将在 $1 天 $2 小时 $3 分后可用"
+  },
+  {
+    "id": "client.inventorySlots.wayfarerBayStats",
+    "re": "1 Wayfarer up to T(.+?)",
+    "to": "可搭载 1 艘 T$1 及以下的远行者"
+  },
+  {
+    "id": "shared.notificationCopy.commissionOpened",
+    "re": "(.+?) has opened a manufacturing commission at (.+?) (\\(-?\\d+, -?\\d+\\))\\. Pilots fulfilling production requests will receive a (.+?)% bonus\\.",
+    "to": "$1 已在 $2 $3 开启一项制造委托。完成生产请求的飞行员将获得 $4% 奖励。",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "shared.notificationCopy.commissionCompleted",
+    "re": "(.+?)’s manufacturing commission at (.+?) (\\(-?\\d+, -?\\d+\\)) has concluded\\. Production orders already queued will still receive their full rewards\\.",
+    "to": "$1 在 $2 $3 的制造委托已结束。已排队的生产订单仍将获得全额奖励。",
+    "tr": [
+      1,
+      2
+    ]
   }
 ]

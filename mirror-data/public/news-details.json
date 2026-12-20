@@ -1,6 +1,23 @@
 [
   {
-    "id": "release-0-8-11",
+    "article": {
+      "id": "release-0-9-1",
+      "title": "0.9.1 Patch Notes",
+      "publishedAt": 1797714000000,
+      "previewHtml": "<h1>0.9.1 Patch Notes</h1>\n<p>Version 0.9.1 is a hotfix based on your feedback regarding the release of 0.9.0</p>",
+      "html": "<h1>0.9.1 Patch Notes</h1>\n<p>Version 0.9.1 is a hotfix based on your feedback regarding the release of 0.9.0</p>\n<ul><li>Hide the map HUD to move travel and mining controls to the sidebar.</li><li>See time until cargo is full on the Ship card when the HUD is hidden.</li><li>Toggle market volume bars in General settings.</li><li>Renamed “Hide grid” and “Hide stars” to “Show grid” and “Show stars”.</li><li>Commission payments now show faction standing earned.</li><li>Fixed cargo displays after delayed or rejected station unloads.</li><li>Kept the mobile map HUD clear of chat and other controls.</li><li>Fixed some server stability issues</li></ul>\n<h2>0.9.1-1 Fixes</h2>\n<ul><li>Collapsable sidebar in lore/wiki</li><li>Fix bug with delivering for commission</li><li>Fix bug with mobile onboarding</li></ul>\n<p>Thanks for reporting the issues and requesting certain settings.</p>"
+    }
+  },
+  {
+    "article": {
+      "id": "release-0-9-0",
+      "title": "0.9.0 Releasenotes - Tuning and Quality of Life",
+      "publishedAt": 1797705000000,
+      "previewHtml": "<h1>0.9.0 Releasenotes - Tuning and Quality of Life</h1>\n<p>This is once more a bigger release, with a new core mechanic: Tuning! Tuning allows you to make your mining lasers and engines up to twice as fast. Though that last part might take you a while, or you&#39;re very lucky, it&#39;s RNG afterall</p>\n<p>But not just that, some UI reworks, bugfixes and minor changes.</p>",
+      "html": "<h1>0.9.0 Releasenotes - Tuning and Quality of Life</h1>\n<p>This is once more a bigger release, with a new core mechanic: Tuning! Tuning allows you to make your mining lasers and engines up to twice as fast. Though that last part might take you a while, or you&#39;re very lucky, it&#39;s RNG afterall</p>\n<p>But not just that, some UI reworks, bugfixes and minor changes.</p>\n<h2>Tuning</h2>\n<p>Every station that has Printing, now has a Tuning interface. In this interface you can upgrade any  engine and mining laser to have a rarity. The higher the rarity, the better it becomes. You will always have a guaranteed upgrade to &quot;normal&quot; rarity with just 5 crystals (we&#39;ll get to that), but from then, you&#39;ll have to reroll to get a higher rarity. Normal rarity adds 10% speed bonus to mining and travel, with a limit of 10000m3 ore or 1000 distance. Without too much effort you should be able to get Uncommon rarity (20%, 20.000m3 and 2000 distance), but higher than that and you must ask the Veyran Gods for help, unless you&#39;re hoarding them Crystals. The highest rarity is 50.000m3 and 5000 distance, and gives a 100% boost.</p>\n<p>Because of the rarity mechanic, it&#39;s now possible to trade your tuned (and untuned) mining lasers and engines. However, you will not be able to trade even slightly used tuned engines.</p>\n<p>You can also tune specialized ship lasers, wayfarer and dart engines. However, your ship will be locked for usage during the tuning session.</p>\n<p>This change also discontinues all fueled and nuclear engines. They all have been converted into Uncommon Tier equivalent engines. Also note we went from 2 engines per tier to 1 engine. Simplifying it even more, the &quot;Engine 2&quot; speed has been retained, meaning new players now start with a 27.5s/distance engine instead of 30s/distance.</p>\n<p>Good luck!</p>\n<h2>Crystals</h2>\n<p>Crystals drop from refining ore and ice. But, the lower the quality of ore and ice, the higher the drop chance. So trying to find  the highest quality ore now comes with a downside. Perhaps you&#39;ll want to find the fabled 5% Iron ore next? Well, try to settle for 10! 10 and lower will all yield the highest chance or dropping crystals. At 10% (or lower) the drop rate is 1 crystal per 100m3 ore, at 100% the drop rate is 1 crystal per 5000m3 ore. As this is RNG (Random Number Generator) it is very possible to get zero crystals in either case, or maybe 5. But on average, that is the droprate.</p>\n<p>These crystals have a new crystal inventory at your home station, are 1m3 each, and you require 5 of them per reroll on tuning.</p>\n<h2>Wayfarer bay</h2>\n<p>There&#39;s a new Utility Module, called the Wayfarer bay (Thanks Ket). This bay allows you to bring a Wayfarer with you, and allows you to undock from your active ship. It will stop all mining activities, and your drones must be recalled, but now you can leave your ship in space and fly home in the Wayfarer, fly another ship to join the first, and swap ships again.</p>\n<p>There&#39;s a &quot;Parked in Space&quot; section in the Ships interface where you can see where you lost your ships.</p>\n<h2>UI changes</h2>\n<p>Shuttle dispatch interface is now much more intuitive and easier to use, it remembers your last configurations, has filter options, and loads only what is needed when sending a boomerang to a project. Have fun with this new interface!</p>\n<p>There now also is a Production overview in the top menu. This shows you everything you have refining, printing, fabricating and in the shipyard in one overview. No longer forgetting you had 5000m3 refined iron waiting for collection.</p>\n<p>A minor redesign for the projects, including some tabs to see a subset.</p>\n<p>A completely overhauled market UI, making it easier to find trades and good deals. Ore has also been adjusted so you can buy/sell per yield instead of having to deal with different qualities.</p>\n<h2>New project</h2>\n<p>There&#39;s a new project type: Commissions</p>\n<p>This project pays 50-100% better than reference value (aka other projects or contracts). However, these projects require you to refine, print or fabricate the requested goods AT the station. They will be auto collected by the Directorate or Veyra and you will get your rewards. There&#39;s always one random station asking for this, so check the projects page to see which station needs what! The requirements are personal contribution, so everyone can participate! They reset 00:00UTC every day.</p>\n<h2>Smaller changes</h2>\n<ul><li>There are now Nickel and Tin bees</li><li>Asteroid quality filter (when selecting a material on the bottom) now shows a gradient color</li><li>A slight rebalance on Ice spawning to allow low quality ice to spawn (this boosts the ice/water price slightly)</li><li>NPC Ore now sells at 50% quality. The yield is still the same</li><li>Project requirements now can be clicked so you can instantly craft it from there.</li><li>Broken ship rewards are doubled</li><li>Home equipment inventory space doubled to 40 slots</li><li>Home equipment now stackable up to 5</li><li>Redesigned Tutorial</li><li>Milestones for new accounts, to guide beyond Tutorial</li><li>Free talent respec with a 30-day cooldown</li><li>HUD with quick mining, travel and opening interfaces</li><li>More wiki pages, and a copy-able ID in every page</li><li>Offline activity summary. If you&#39;re away for a while and come back, you&#39;ll see what has happened since you left</li><li>Solutions to help people with a low credit balance to prevent getting stuck</li><li>New player station modules to make them more usable</li><li>New player station interfaces for admins for management and monitoring</li><li>Player stations radars are stackable up-to 5, so the discovery radius can be 8!</li><li>Disposable Drones now fly FAST! 15 seconds per distance!</li><li>Hauling drones can deliver to player stations</li><li>You can now see what is underway to any project by boomerang, and your shuttle scheduling interface blocks double sending. </li><li>Crystals can be traded!</li><li>Laser tier mismatch penalty has been removed.</li><li>All open ore trades have been cancelled and refunded, due to ore market changes.</li><li>Station upgrades now can get any facility, the order is no longer guaranteed.</li></ul>\n<p>There might be more, too much to name. A lot were proposed by you, so thank you for requesting features, submitting bugs and just talking about the game. It helped a lot in crafting this release.</p>\n<p>Oh and don&#39;t forget to play the game on Android too! There&#39;s a native app. We reached 100+ downloads in a few days, keep them coming and review the app so it reaches more people!</p>"
+    }
+  },
+  {
     "article": {
       "id": "release-0-8-11",
       "title": "0.8.11 Release Notes",
@@ -10,7 +27,6 @@
     }
   },
   {
-    "id": "release-0-8-10",
     "article": {
       "id": "release-0-8-10",
       "title": "0.8.10 Release Notes - Shuttles and Station Jobs QoL",
@@ -20,7 +36,6 @@
     }
   },
   {
-    "id": "release-0-8-9",
     "article": {
       "id": "release-0-8-9",
       "title": "0.8.9 Release Notes",
@@ -30,7 +45,6 @@
     }
   },
   {
-    "id": "release-0-8-8",
     "article": {
       "id": "release-0-8-8",
       "title": "0.8.8 Release Notes",
@@ -40,7 +54,6 @@
     }
   },
   {
-    "id": "release-0-8-7",
     "article": {
       "id": "release-0-8-7",
       "title": "0.8.7 Release Notes",
@@ -50,7 +63,6 @@
     }
   },
   {
-    "id": "release-0-8-6",
     "article": {
       "id": "release-0-8-6",
       "title": "0.8.6 Release Notes",
@@ -60,7 +72,6 @@
     }
   },
   {
-    "id": "release-0-8-5",
     "article": {
       "id": "release-0-8-5",
       "title": "0.8.5 Release Notes - Christmas and Pro",
@@ -70,7 +81,6 @@
     }
   },
   {
-    "id": "release-0-8-4",
     "article": {
       "id": "release-0-8-4",
       "title": "0.8.4 Release Notes",
@@ -80,7 +90,6 @@
     }
   },
   {
-    "id": "release-0-8-2",
     "article": {
       "id": "release-0-8-2",
       "title": "0.8.2 Release Notes",
@@ -90,7 +99,6 @@
     }
   },
   {
-    "id": "release-0-8",
     "article": {
       "id": "release-0-8",
       "title": "Release 0.8",
@@ -100,7 +108,6 @@
     }
   },
   {
-    "id": "release-0-7-5",
     "article": {
       "id": "release-0-7-5",
       "title": "0.7.5 Release Notes",
@@ -110,7 +117,6 @@
     }
   },
   {
-    "id": "release-0-7-4",
     "article": {
       "id": "release-0-7-4",
       "title": "0.7.4 Release Notes",
@@ -120,7 +126,6 @@
     }
   },
   {
-    "id": "release-0-7-3",
     "article": {
       "id": "release-0-7-3",
       "title": "0.7.3 Release Notes",
@@ -130,7 +135,6 @@
     }
   },
   {
-    "id": "release-0-7-2",
     "article": {
       "id": "release-0-7-2",
       "title": "0.7.2 Patch Notes",
@@ -140,7 +144,6 @@
     }
   },
   {
-    "id": "release-0-7",
     "article": {
       "id": "release-0-7",
       "title": "Release 0.7 - Another People",
@@ -150,7 +153,6 @@
     }
   },
   {
-    "id": "release-0-6-1",
     "article": {
       "id": "release-0-6-1",
       "title": "Patch Release 0.6.1",
@@ -160,7 +162,6 @@
     }
   },
   {
-    "id": "release-0-6",
     "article": {
       "id": "release-0-6",
       "title": "Release 0.6 - Slingshots & Balancing",
@@ -170,7 +171,6 @@
     }
   },
   {
-    "id": "release-0-5-4",
     "article": {
       "id": "release-0-5-4",
       "title": "Release 0.5.4 - QoL update",
@@ -180,7 +180,6 @@
     }
   },
   {
-    "id": "release-0-5",
     "article": {
       "id": "release-0-5",
       "title": "Release 0.5 - Strange Relic",
@@ -190,7 +189,6 @@
     }
   },
   {
-    "id": "release-0-4-1",
     "article": {
       "id": "release-0-4-1",
       "title": "0.4.1 - A little customization",
@@ -200,7 +198,6 @@
     }
   },
   {
-    "id": "release-0-4",
     "article": {
       "id": "release-0-4",
       "title": "Release 0.4 - Ships and Logistics",
@@ -210,7 +207,6 @@
     }
   },
   {
-    "id": "release-0-3-1",
     "article": {
       "id": "release-0-3-1",
       "title": "Release 0.3.1 - Mining Laser Strategy",
@@ -220,7 +216,6 @@
     }
   },
   {
-    "id": "release-0-3",
     "article": {
       "id": "release-0-3",
       "title": "Release 0.3 - Talents and Drones",
@@ -230,7 +225,6 @@
     }
   },
   {
-    "id": "release-0-2",
     "article": {
       "id": "release-0-2",
       "title": "Orefarer 0.2: The Tasks and Quality of Life update",

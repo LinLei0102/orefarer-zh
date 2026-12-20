@@ -100,6 +100,13 @@
 | runtime / pending / processing / completed | 排队中 / 等待中 / 处理中 / 已完成 | 生产队列状态按界面语气调整 |
 | due / overdue | 到期 / 已逾期 | |
 | Lane / production lane | 生产线 | private lane → 专属生产线；rent a lane → 租用生产线 |
+| Tuning / tune | 调校 | Tuning Facility → 调校设施；Tuning page → 调校页面 |
+| crystal / Crystals | 晶体 | crystal hold → 晶体舱；Iron Crystal → 铁晶体；Engine Crystal → 引擎晶体；matching crystals → 对应晶体 |
+| rarity | 稀有度 | 品质档位选项：普通 / 优良 / 稀有 / 卓越 / 史诗（内部 rank 0 的 Regular 按旧译保留为「常规」） |
+| Wayfarer Bay | 远行者舱 | 可搭载远行者的舱位 |
+| Manufacturing commission | 制造委托 | 开启 / 结束 / 完成均统一用此译名 |
+| Production | 生产 | 生产页、生产作业；production lane 仍为生产线 |
+| Milestone | 里程碑 | 教程与里程碑页 |
 
 ## 4. 标点与排版规范
 - 使用简体中文全角标点：逗号 `，`、句号 `。`、冒号 `：`、分号 `；`、问号 `？`、感叹号 `！`；括号按中文习惯用 `（）`，但数字坐标 `(x, y)` 内的半角括号与逗号可保留，避免破坏模板。
@@ -121,3 +128,4 @@
 - Copper Mining Laser → 铜采矿激光器；X Laser Head 统一为「X激光头」（金／铁／银／铜／钛等，不加「制」）。
 - station inventory → 空间站库存；station storage → 空间站仓库；ship inventory → 飞船库存。
 - Engine changes（指后台/运行引擎）→ 底层改动，避免与飞船引擎混淆。
+- v0.9.x 新增术语：Tuning → 调校；crystal → 晶体（Iron Crystal → 铁晶体、Engine Crystal → 引擎晶体、crystal hold → 晶体舱）；Wayfarer Bay → 远行者舱；Manufacturing commission → 制造委托；Milestone → 里程碑；Production → 生产；matching crystals → 对应晶体。稀有度 Normal / Uncommon / Rare / Exceptional / Epic → 普通 / 优良 / 稀有 / 卓越 / 史诗。

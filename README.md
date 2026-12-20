@@ -27,11 +27,11 @@ node local-server.mjs
 安装脚本管理器（Tampermonkey、ScriptCat 等），新建脚本并粘贴 [dist/orefarer-zh.user.js](dist/orefarer-zh.user.js) 全文后保存，访问 <https://play.orefarer.space/>。
 
 - **ScriptCat 脚本猫在线安装**：[脚本猫发布页](https://scriptcat.org/zh-CN/script-show-page/9643) ｜ [直接安装脚本](https://scriptcat.org/scripts/code/9643/%E3%80%8A%E6%98%9F%E7%9F%BF%E8%BF%9C%E8%88%AA%E3%80%8B%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E6%B1%89%E5%8C%96.user.js)
-- ScriptCat 条目 ID：`9643`，版本 `1.0.4`（2026-12-19 修补动力采矿激光器的整句说明，并跟进 v0.8.11 的更新日志与新版界面；线上直装文件与仓库内 `dist/orefarer-zh.user.js` 的 SHA-256 一致）。脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`。
+- ScriptCat 条目 ID：`9643`，版本 `1.0.5`（2026-12-20 跟进上游 v0.9.1：补齐调校、晶体、远行者舱、制造委托、里程碑与新版教程等界面、指南与公告；线上直装文件与仓库内 `dist/orefarer-zh.user.js` 的 SHA-256 一致）。脚本图标使用原站浏览器标签的橙色小行星标识 `asteroid.svg`。
 - 单文件自包含，游戏功能主体不加载外部资源；仅更新检测通过 `GM_xmlhttpRequest` 访问 ScriptCat 公开元数据。`@match https://play.orefarer.space/*`，`@run-at document-start`。
 - 默认中文，覆盖界面、动态提示、通知、维基指南及知识库/新闻/活动叙事。
 - 语言入口遵循网游覆盖层例外：**脚本管理器菜单显示当前语言 + 快捷键 `Alt+L` 切换中英**；语言切换不注入游戏角落按钮。
-- **更新检测**：脚本启动约 0.9 秒后，通过 `GM_xmlhttpRequest` 读取 ScriptCat 条目 `9643` 的公开元数据，把远端 `version` 与本地 `@version` 按数字段比较（如 `1.0.10 > 1.0.4`）。有更新时在右上角弹出提示，显示当前/最新版本及「前往 ScriptCat 更新」链接；点 `×` 关闭。
+- **更新检测**：脚本启动约 0.9 秒后，通过 `GM_xmlhttpRequest` 读取 ScriptCat 条目 `9643` 的公开元数据，把远端 `version` 与本地 `@version` 按数字段比较（如 `1.0.10 > 1.0.5`）。有更新时在右上角弹出提示，显示当前/最新版本及「前往 ScriptCat 更新」链接；点 `×` 关闭。
 - **更新提示菜单开关**：脚本菜单固定提供「检查更新」和第三条提示开关：
   - 正常状态：`更新提示：已开启（点此关闭）`；点击可暂停自动更新提示。
   - 叉掉提示或手动关闭后：`恢复更新提示（当前已关闭）`；点击恢复，会立即重显已缓存的提示，或重新检查远端。
@@ -45,9 +45,9 @@ node local-server.mjs
 
 | 类别 | 内容 | 位置 |
 |---|---|---|
-| 前端静态镜像 | 入口 HTML、清单、主 JS、CSS、5 个按需加载的 JS/CSS 资源、字体、图标、横幅、知识库配图等 **119 个成功抓取的文件，共 5,776,052 字节** | [site/](site/) |
+| 前端静态镜像 | 入口 HTML、清单、主 JS、CSS、5 个按需加载的 JS/CSS 资源、字体、图标、横幅、知识库配图等 **135 个成功抓取的文件，共 6,537,164 字节** | [site/](site/) |
 | 跟版校验 | 每个镜像文件的 MD5 清单与 JSON 记录（URL、状态、大小、MD5/SHA-256、本地路径） | [site/MIRROR.md5](site/MIRROR.md5)、[site/mirror-manifest.json](site/mirror-manifest.json) |
-| 公开叙事数据 | 知识库原文 2 篇、新闻/更新日志 24 篇、活动快照 1 个、readiness | [mirror-data/public/](mirror-data/public/) |
+| 公开叙事数据 | 知识库原文 2 篇、新闻/更新日志 26 篇（含 0.9.0、0.9.1 公告）、活动快照 1 个、readiness | [mirror-data/public/](mirror-data/public/) |
 | 运行态协议样本 | 仅用于分析定位的访客会话/WS 抓包保存在本地 `recon/`，**不进入版本库、不作为交付数据** | 已列入 [.gitignore](.gitignore) |
 
 提取核对：先由入口与 CSS/JS 引用（含按需加载的相对路径与 `assets/...` 资源映射）发现资源，再由真实无头浏览器遍历各面板捕获按名称引用的图标；最终所有游戏内面板请求的静态资源均为本地 200，清单中 119 项全部成功。
@@ -61,8 +61,8 @@ node local-server.mjs
 1. **运行时覆盖层（路线 O，主路线）**：内置精确词典 + 占位符模板 + 动态正则模板 + 有限安全组合规则；只改展示文本，保留所有逻辑 ID 与网络字段。
 2. **React 节点安全**：文本仅改 `nodeValue`，属性仅改 `title/aria-label/placeholder/alt/data-tooltip`；原文缓存于 WeakMap，`MutationObserver` 微任务内同步补翻，切换英文时逐字还原。
 3. **富文本叙事**：服务端知识库/新闻/活动 HTML 由本地代理按语言改写；油猴模式用原文→译文 HTML 块映射保留按钮与格式；更新日志里的坐标按钮通过富文本块缓存与分段写回，保持可点击与 React 兼容。
-4. **动态拼接**：276 个游戏内插值函数全部覆盖；对 14 个含 `{x}`、`{y}`、`{stationName}`、`{componentName}` 等占位符的模板自动生成运行期规则；对拆分在坐标按钮两侧的教程句生成片段规则。v1.0.4 新增 6 条规则，覆盖动力采矿激光器的标准/合金整句组合、通用材料并列，以及船坞项目的已交付百分比和已取消待取回组数。
-5. **维基指南**：使用游戏自己的 Markdown 渲染器在构建期把译文渲染为 HTML 并注入，13 篇指南全部覆盖；维基参考资料页走通用词典/生成名规则。
+4. **动态拼接**：新版运行时词典 2,128 个叶子字符串（较上版新增 26、改 15），函数模板 399 条、占位符模板 16 条、手工补充规则 244 条，共 659 条动态规则；对 `{x}`、`{y}`、`{stationName}`、`{componentName}` 等占位符自动生成运行期规则，并为坐标按钮两侧的教程片段生成规则。v1.0.5 补齐调校页费用/耗时、晶体概率、远行者舱、制造委托、生产作业分组与调校面板说明等新界面规则，收录 4 条新增函数模板并更新 4 条旧模板。
+5. **维基指南**：使用游戏自己的 Markdown 渲染器在构建期把译文渲染为 HTML 并注入，16 篇指南全部覆盖（新增矿石品质、如何使用无人机、如何获取晶体）；维基参考资料页走通用词典/生成名规则。
 6. **用户数据保护**：玩家名、自定义飞船名、聊天、评论不做词典匹配；地图标记模板只翻已知的飞船类型，保留自建名称。
 
 ## 目录结构
@@ -81,7 +81,7 @@ node local-server.mjs
 │  ├─ chunks/                    # 翻译分片输入（14 片）
 │  ├─ out/                       # 界面分片、动态模板、叙事译文
 │  ├─ manual-overrides.json      # 术语统一与人工修订
-│  └─ wiki-guides.zh.json        # 13 篇中文维基指南（含原渲染 HTML）
+│  └─ wiki-guides.zh.json        # 16 篇中文维基指南（含原渲染 HTML）
 ├─ src/engine-core.js            # 汉化引擎源码
 ├─ src/rules-extra.json          # 手工补充规则（捕获组翻译、名称组合、教程片段）
 ├─ glossary.md                   # 术语表（唯一权威）
@@ -118,7 +118,8 @@ node tools/generate_wiki_zh.mjs
 - `node tools/test_v0810_translations.mjs`：断言新版 `v0.8.10` 的个人项目、精炼交付、租赁与通知译文共 31 例。
 - `node tools/test_v0810_dom.mjs`：通知中心历史记录的富文本夹具，验证坐标按钮不丢失、可点击，并完成中→英→中往返。
 - `node tools/test_v0811_translations.mjs`：在本地镜像的真实页面引擎中验证 32 例，涵盖动力/无动力、标准/合金采矿激光器说明，以及 v0.8.11 新增的船坞状态句与公告术语。
-- `node tools/test_v0811_dom.mjs`：打开真实本地镜像的新闻弹窗与 0.8.11 详情，校验中文标题、正文、表格结构和 25 个单元格，再做中→英→中往返（30/30，并生成 `report/screenshots/v0811-news-zh.png`）。
+- `node tools/test_v0811_dom.mjs`：从新版新闻列表精确定位 0.8.11 公告详情，校验中文标题、正文、表格结构和 25 个单元格，再做中→英→中往返（30/30，并生成 `report/screenshots/v0811-news-zh.png`）。
+- `node tools/test_v091_translations.mjs`：新版 `v0.9.1` 专项 57 例，覆盖调校/晶体/远行者舱/制造委托/里程碑/生产页及新增动态规则（57/57）。
 - `node tools/probe_notifications.mjs`：打开真实通知中心「管理局」分类，导出 DOM 与截图供排查。
 - `node tools/test_update_checker.mjs`：独立本地测试页 + GM 模拟，验证 39 项更新检测断言（启动检测、版本比较、手动检查/错误反馈、叉掉持久化、刷新不弹、恢复重显、关闭开关、新版本覆盖旧忽略、英文界面及 API URL）。
 - `node tools/wiki_tabs.mjs`：17 个维基页签逐页审计。

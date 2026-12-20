@@ -969,7 +969,7 @@
   },
   {
     "id": "extra.qtyM3",
-    "re": "([\\d,.]+) m³ (?!input\\b)(.+)",
+    "re": "([\\d,.]+) m³ (?!input\\b|in \\d+ slots|at [\\d,.]+%)(.+)",
     "to": "$1 m³ $2",
     "tr": [
       2
@@ -1311,5 +1311,373 @@
     "id": "extra.cancelledStacksToWithdraw",
     "re": "Cancelled · ([0-9][0-9,.]*) stacks to withdraw",
     "to": "已取消 · $1 组物资待取回"
+  },
+  {
+    "id": "extra.crystalChancePerM3",
+    "re": "(.+?) chance per m³",
+    "to": "$1每 m³ 概率",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.chanceAtLeastOne",
+    "re": "Chance of at least one (.+)",
+    "to": "至少获得一枚$1的概率",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.byQualityRange",
+    "re": "([\\d,.]+)%–([\\d,.]+)% by quality",
+    "to": "按品质 $1%–$2%"
+  },
+  {
+    "id": "extra.crystalStackInHold",
+    "re": "Look for the (.+?) stack in your (.+?)\\. (.+)",
+    "to": "在你的$2中寻找$1堆叠。$3",
+    "tr": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "extra.openInventoryFindStack",
+    "re": "Open Inventory in the station menu to find your (.+?) stack\\.",
+    "to": "在空间站菜单中打开库存，找到你的$1堆叠。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.tuningHelpFull",
+    "re": "(Choose a laser or engine to see which crystals it needs\\.|This refinery has no Tuning page\\. Look for Tuning at an NPC station with Printing\\.) Each try costs (\\d+) matching crystals and takes (\\d+) minutes\\. You keep the best result\\. The bonus wears off as you mine or travel\\.",
+    "to": "$1每次尝试消耗 $2 枚对应晶体，耗时 $3 分钟。你将保留最佳结果。加成会随着采矿或航行逐渐消退。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.tuningTryCostDuration",
+    "re": "Each try takes (\\d+) minutes and costs (\\d+) (.+?)\\.",
+    "to": "每次尝试耗时 $1 分钟，消耗 $2 枚$3。",
+    "tr": [
+      3
+    ]
+  },
+  {
+    "id": "extra.tuningGetBack",
+    "re": "You’ll get back ([\\d,.]+) (.+?) for unstarted tries\\.",
+    "to": "你将收回 $1 $2（针对尚未开始的尝试）。",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.tuningOpenAtCollect",
+    "re": "Open Tuning at (.+?) to collect your result\\. You can run one tuning job at a time\\.",
+    "to": "在$1打开调校以收取结果。同时只能进行一项调校作业。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.tuningOpenAtManage",
+    "re": "Open Tuning at (.+?) to manage your active job\\. You can run one tuning job at a time\\.",
+    "to": "在$1打开调校以管理当前作业。同时只能进行一项调校作业。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.dockWayfarerWith",
+    "re": "Dock Wayfarer with T(\\d+) (.+)",
+    "to": "停靠远行者（T$1 $2）",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.deployBayAria",
+    "re": "Deploy T(\\d+) (.+?) from (.+)",
+    "to": "从$3部署 T$1 $2",
+    "tr": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "extra.unloadBayAria",
+    "re": "Unload T(\\d+) (.+?) from (.+)",
+    "to": "从$3卸载 T$1 $2",
+    "tr": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "extra.wayfarerForBay",
+    "re": "Wayfarer for (.+)",
+    "to": "$1的远行者",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.loadWayfarerInto",
+    "re": "Load Wayfarer into (.+)",
+    "to": "将远行者装入$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.dockToLoadWayfarer",
+    "re": "Dock at a station to load a Wayfarer up to T(\\d+)\\.",
+    "to": "停靠到空间站以装载一艘不超过 T$1 的远行者。"
+  },
+  {
+    "id": "extra.fitsUtilityWayfarer",
+    "re": "Fits a T(\\d+) Utility Slot\\. Carries one Wayfarer up to T(\\d+)\\. Deploy to leave your ship parked in space\\. Designed by Ket",
+    "to": "适配 T$1 功能槽位。可搭载一艘不超过 T$2 的远行者。部署后可将你的飞船停靠在太空。由 Ket 设计。"
+  },
+  {
+    "id": "extra.tierWayfarer",
+    "re": "T(\\d+) Wayfarer Bay",
+    "to": "T$1 远行者舱"
+  },
+  {
+    "id": "extra.tierEngine",
+    "re": "T(\\d+) Engine",
+    "to": "T$1 引擎"
+  },
+  {
+    "id": "extra.addsLane",
+    "re": "Adds one (.+?) lane\\. All matching lanes refine (.+?) ore at normal speed\\. Identical bonuses do not stack\\.",
+    "to": "增加一条$1生产线。所有匹配的生产线都会以正常速度精炼$2矿石。相同加成不叠加。",
+    "tr": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "extra.commissionDetailsProduced",
+    "re": "View commission details for (.+?): ([\\d,.]+) / ([\\d,.]+) produced",
+    "to": "查看$1的委托详情：已生产 $2 / $3",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.productionAt",
+    "re": "Production at (.+)",
+    "to": "生产地点：$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.manufacturingCommissionBonus",
+    "re": "Manufacturing commission · (.+?) \\(\\+(\\d+)%\\)",
+    "to": "制造委托 · $1（+$2%）",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.amountOfRemaining",
+    "re": "([\\d,.]+) of ([\\d,.]+)( m³)? remaining",
+    "to": "剩余 $1 / $2$3"
+  },
+  {
+    "id": "extra.openStationMenuSelect",
+    "re": "Open the station menu and select (.+)\\.",
+    "to": "打开空间站菜单并选择$1。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.tapOpenStationFind",
+    "re": "Tap Open Station to find (.+)\\.",
+    "to": "点击“打开空间站”以找到$1。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.revokeRadarAccess",
+    "re": "Revoke free radar access for (.+?)\\? Updates stop immediately\\. They can subscribe again at the current price\\.",
+    "to": "撤销$1的免费雷达访问权限？更新将立即停止。他们可以按当前价格重新订阅。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.grantRadarAccess",
+    "re": "Grant (.+?) free radar access\\? This replaces any current subscription\\.",
+    "to": "授予$1免费雷达访问权限？这将替换当前订阅。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.creditsPer24h",
+    "re": "([\\d,.]+) credits / 24h",
+    "to": "$1 信用点 / 24 小时"
+  },
+  {
+    "id": "extra.noBuyOrders",
+    "re": "No buy orders",
+    "to": "没有买单"
+  },
+  {
+    "id": "extra.noSellOrders",
+    "re": "No sell orders",
+    "to": "没有卖单"
+  },
+  {
+    "id": "extra.stationOwnerReceives",
+    "re": "Station owner receives ([\\d,.]+) credits per m³ of refined output when queued\\.",
+    "to": "空间站所有者将获得每 m³ 精炼产出 $1 信用点（排队时计）。"
+  },
+  {
+    "id": "extra.tuneCrystalsPerAttempt",
+    "re": "Tune equipment at a Tuning Facility for (\\d+) crystals per attempt\\.",
+    "to": "在调校设施调校设备，每次尝试消耗 $1 枚晶体。"
+  },
+  {
+    "id": "extra.refineForChanceCrystal",
+    "re": "Refine (.+?) for a chance to get this crystal\\.",
+    "to": "精炼$1即有几率获得该晶体。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.refineChanceCrystalHtml",
+    "re": "<p>Refine (.+?) for a chance to get this crystal\\.</p>",
+    "to": "<p>精炼$1即有几率获得该晶体。</p>",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.modelHtml",
+    "re": "<p>Model: (.+)</p>",
+    "to": "<p>型号：$1</p>",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.assignmentQuota",
+    "re": "Assignment quota · ([\\d,.]+) / 5 m³",
+    "to": "分配配额 · $1 / 5 m³"
+  },
+  {
+    "id": "extra.quotaIn",
+    "re": "([\\d,.]+) m³/s · Quota in (.+)",
+    "to": "$1 m³/s · 配额倒计时 $2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.cargoFullIn",
+    "re": "Cargo full in (.+)",
+    "to": "货舱装满倒计时 $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.chargeSummary",
+    "re": "([\\d,.]+) / ([\\d,.]+) · ([\\d,.]+)% total charge",
+    "to": "$1 / $2 · 总充能 $3%"
+  },
+  {
+    "id": "extra.chargePercent",
+    "re": "([\\d,.]+)% charge",
+    "to": "充能 $1%"
+  },
+  {
+    "id": "extra.loadFrom",
+    "re": "Load from (.+)",
+    "to": "装载自$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.unloadFuel",
+    "re": "Unload (.+)",
+    "to": "卸载$1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.propulsionLabel",
+    "re": "Propulsion · (.+)",
+    "to": "推进 · $1",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.baySlot",
+    "re": "Bay (\\d+)",
+    "to": "舱位 $1"
+  },
+  {
+    "id": "extra.m3AtQuality",
+    "re": "([\\d,.]+) m³ at ([\\d,.]+)%",
+    "to": "$1 m³（品质 $2%）"
+  },
+  {
+    "id": "extra.m3InSlots",
+    "re": "([\\d,.]+) m³ in (\\d+) slots",
+    "to": "$1 m³，共 $2 个槽位"
+  },
+  {
+    "id": "extra.aboard",
+    "re": "Aboard · T(\\d+) (.+)",
+    "to": "搭载 · T$1 $2",
+    "tr": [
+      2
+    ]
+  },
+  {
+    "id": "extra.tuningMinutes",
+    "re": "(\\d+) min",
+    "to": "$1 分钟"
+  },
+  {
+    "id": "extra.tuningHoursMinutes",
+    "re": "(\\d+) h (\\d+) min",
+    "to": "$1 小时 $2 分钟"
+  },
+  {
+    "id": "extra.tuningHours",
+    "re": "(\\d+) h",
+    "to": "$1 小时"
+  },
+  {
+    "id": "extra.workShownCount",
+    "re": "(\\d+) of (\\d+) shown",
+    "to": "已显示 $1 / $2"
+  },
+  {
+    "id": "extra.productionByStation",
+    "re": "Production by station",
+    "to": "按空间站"
+  },
+  {
+    "id": "extra.productionByStatus",
+    "re": "Production by status",
+    "to": "按状态"
   }
 ]

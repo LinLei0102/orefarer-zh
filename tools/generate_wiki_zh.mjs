@@ -1,18 +1,50 @@
-import { chromium } from 'playwright-core'; import fs from 'node:fs';
-const src=fs.readFileSync('recon/index-CimZglF5.js','utf8');
-let patched=src.replace('function Un(e,t,i){const r=', 'function Un(e,t,i){(globalThis.__OREFARER_UN=globalThis.__OREFARER_UN||[]).push({id:e,title:t,body:i});const r=');
-if(patched===src)throw new Error('Un patch failed');
-patched += '\nwindow.__OREFARER_Q5=Q5;window.__OREFARER_MD=$5;';
-const dict={}; for(let i=1;i<=14;i++){const f=`translations/out/ui-${String(i).padStart(2,'0')}.zh.json`;Object.assign(dict,JSON.parse(fs.readFileSync(f,'utf8')));} Object.assign(dict,JSON.parse(fs.readFileSync('translations/manual-overrides.json','utf8')));
-const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--no-sandbox']});const ctx=await browser.newContext({viewport:{width:1600,height:1000},locale:'zh-CN'});const page=await ctx.newPage();
-await page.route('**/assets/index-CimZglF5.js',route=>route.fulfill({status:200,contentType:'application/javascript; charset=utf-8',body:patched}));
-await page.goto('http://127.0.0.1:8787/',{waitUntil:'domcontentloaded',timeout:60000});await page.waitForFunction(()=>window.__OREFARER_Q5&&window.__OREFARER_UN,{timeout:30000});
-const raw=await page.evaluate(()=>({q5:window.__OREFARER_Q5,un:window.__OREFARER_UN}));
-fs.mkdirSync('translations/source/wiki',{recursive:true});fs.writeFileSync('translations/source/wiki/raw-guides.json',JSON.stringify(raw,null,2));
-const missing=[]; const out=[]; const wikiExtra=JSON.parse(fs.readFileSync('translations/wiki-extra.json','utf8'));
-for(const rec of raw.un){const id=rec.id,title=rec.title; let titleZh=dict[title]||null; let bodyZh=null; let miss=[]; if(typeof rec.body==='string'){bodyZh=dict[rec.body]||null; if(!titleZh)miss.push('title:'+title); if(bodyZh==null)miss.push('body:'+rec.body.slice(0,70));}else if(Array.isArray(rec.body)){const items=[]; for(const it of rec.body){const z=dict[it]; if(z==null){miss.push('item:'+it.slice(0,70));items.push(it);}else items.push(z);} bodyZh=items; if(!titleZh)miss.push('title:'+title);}else miss.push('unknown-body');
- if(wikiExtra[id]){titleZh=wikiExtra[id].titleZh||titleZh;bodyZh=wikiExtra[id].bodyZh||bodyZh;miss=[];}
- let htmlZh=null; if(titleZh&&bodyZh!=null&&!miss.length){let md;if(Array.isArray(bodyZh))md='# '+titleZh+'\n\n'+bodyZh.map((l,c)=>`${c+1}. ${l}`).join('\n');else md='# '+titleZh+'\n\n'+bodyZh; htmlZh=await page.evaluate(m=>window.__OREFARER_MD(m),md);} else if(titleZh&&bodyZh!=null){ // partial: render what is translated, report missing item
-   if(Array.isArray(bodyZh)){missing.push({id,title,miss}); md='# '+titleZh+'\n\n'+bodyZh.map((l,c)=>`${c+1}. ${l}`).join('\n'); htmlZh=await page.evaluate(m=>window.__OREFARER_MD(m),md);} else missing.push({id,title,miss}); } else missing.push({id,title,miss});
- out.push({id,title,titleZh,origHtml:(raw.q5.find(x=>x.id===id)||{}).html||null,htmlZh,missing:miss});}
-fs.writeFileSync('translations/wiki-guides.zh.json',JSON.stringify(out,null,2));console.log('guides',out.length,'translated',out.filter(x=>x.htmlZh&&!x.missing.length).length);for(const x of out)console.log(x.id,'titleZh=',x.titleZh,'htmlZh=',x.htmlZh?.length||0,'missing=',x.missing.length,x.missing.slice(0,2));if(missing.length){fs.writeFileSync('recon/wiki-missing.json',JSON.stringify(missing,null,2));}await browser.close();
+// 从当前 site/ 主 bundle 抽出游戏内维基指南，并用游戏自带 Markdown 渲染器把中文源稿渲染成 HTML。
+// 输入：translations/source/wiki/zh-guides.json（{ id: { titleZh, mdZh } }）
+// 输出：translations/source/wiki/raw-guides.json、translations/wiki-guides.zh.json
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const assets = fs.readdirSync('site/assets').filter(x => /^index-.*\.js$/.test(x));
+if (!assets.length) throw new Error('site/assets 中没有主 bundle，请先运行 node tools/mirror_assets.mjs');
+const bundle = 'site/assets/' + assets[0];
+const src0 = fs.readFileSync(bundle, 'utf8');
+
+const mapMatch = /([A-Za-z_$][\w$]*)=Object\.assign\(\{"\.\.\/wiki\/guides\//.exec(src0);
+const mdMatch = /html:([A-Za-z_$][\w$]*)\([A-Za-z_$][\w$]*,\{wikiPages:/.exec(src0);
+if (!mapMatch || !mdMatch) throw new Error('未能定位指南映射或 Markdown 渲染函数（bundle 结构已变化）');
+const mapVarName = mapMatch[1], mdFnName = mdMatch[1];
+const patched = src0 + `\nwindow.__OREFARER_GUIDES=${mapVarName};window.__OREFARER_MD=${mdFnName};`;
+
+const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', args: ['--no-sandbox'] });
+const page = await browser.newPage();
+await page.route('**/assets/' + path.basename(bundle), route => route.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body: patched }));
+await page.goto('https://play.orefarer.space/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+await page.waitForFunction(() => window.__OREFARER_GUIDES && window.__OREFARER_MD, { timeout: 30000 });
+
+const raw = await page.evaluate(() => {
+  const out = [];
+  for (const [key, mdRaw] of Object.entries(window.__OREFARER_GUIDES)) {
+    const id = key.split('/').pop().replace(/^\d+-/, '').replace(/\.md$/, '');
+    const md = mdRaw.replaceAll('{{DISCOVERY_RADIUS}}', '4');
+    out.push({ id, title: (/^# (.+)/.exec(md) || [])[1]?.trim(), md, html: window.__OREFARER_MD(md, { wikiPages: new Map() }) });
+  }
+  return out;
+});
+fs.mkdirSync('translations/source/wiki', { recursive: true });
+fs.writeFileSync('translations/source/wiki/raw-guides.json', JSON.stringify({ guides: raw }, null, 2));
+
+const zh = JSON.parse(fs.readFileSync('translations/source/wiki/zh-guides.json', 'utf8'));
+const out = [];
+for (const g of raw) {
+  const z = zh[g.id] || {};
+  const titleZh = z.titleZh || null;
+  const mdZh = z.mdZh || null;
+  let htmlZh = null;
+  if (mdZh) htmlZh = await page.evaluate(m => window.__OREFARER_MD(m, { wikiPages: new Map() }), mdZh);
+  out.push({ id: g.id, title: g.title, titleZh, origHtml: g.html, htmlZh, missing: htmlZh ? [] : ['missing zh-guides entry'] });
+}
+fs.writeFileSync('translations/wiki-guides.zh.json', JSON.stringify(out, null, 2));
+console.log('guides', out.length, 'translated', out.filter(x => x.htmlZh && !x.missing.length).length);
+for (const x of out) console.log(x.id, 'titleZh=', x.titleZh, 'md=', (zh[x.id]?.mdZh || '').length, 'htmlZh=', x.htmlZh?.length || 0, 'missing=', x.missing.length);
+await browser.close();
