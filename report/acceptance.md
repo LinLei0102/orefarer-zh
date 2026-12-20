@@ -232,6 +232,8 @@
 | 空间站/生产页定向巡检 | 通过，错误 0 | 逐页审计库存、精炼、打印、制造、调校、合同、市场、飞船、船坞、小行星发现及顶栏「生产」「合同」「里程碑」；发现并修复调校页 `matching crystals`/`5 min`、生产页 `N of M shown` 与 `Production by station/status` 残留；复测仅剩玩家名/动态新闻文本。截图 [v091-tuning-zh.png](screenshots/v091-tuning-zh.png)、[v091-production-zh.png](screenshots/v091-production-zh.png)、[v091-main-zh.png](screenshots/v091-main-zh.png) |
 | 真实浏览器语言往返 | 通过 | `verify_switching.mjs` 中文 ↔ English 本地设置与油猴菜单往返，标题/属性/菜单一致，页面错误 0；`audit_local` 与巡检 0 控制台错误 |
 
+- **发布与一致性（v1.0.5）**：提交 `766726f39db07b0badd99d96b9741eb5770bd826` 已推送至 GitHub `main`；远端 `contents` API 回读 `dist/orefarer-zh.user.js` 为 1,209,233 字节、Git blob SHA `18a26d1bc0076802bfcabd0ab26a7a7b39628e34`，与本地 `git hash-object` 一致。ScriptCat 条目 [9643](https://scriptcat.org/zh-CN/script-show-page/9643) 随主分支自动同步，回读公开元数据（`/api/v2/scripts/9643`）版本已为 `1.0.5`。
+
 **回归结论**：v0.9.1 的镜像、词典/静态字符串 diff、两篇公告、16 篇指南、新界面与调校/生产面板全部通过专项与实屏审计；历史 0.8.10/0.8.11 回归与更新检测保持通过。已知限制同 §6：新版高阶进度入口（远行者舱实机装配、调校实际作业、制造委托进行中状态等）仍通过真实引擎期望串与规则夹具覆盖，未用高进度账号完成全部点击流程。
 
 ## 5. 验收清单
