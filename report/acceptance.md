@@ -255,6 +255,7 @@
 - **修复**：`translations/out/ui-03.zh.json` 补 `5 lowest quality → 品质最低的 5 个`（与既有 `5 highest quality` 成对）；`translations/manual-overrides.json` 补 `the original station → 原空间站`、`Select → 请选择`、`per → /`；`src/test-091-expected.json` 增加 4 条期望。
 - **验证**：`tools/test_v091_translations.mjs` **61/61**（v1.0.7）；`test_select_values.mjs` **9/9**；`test_update_checker.mjs` **39/39**；v0.8.11 32/32、v0.8.10 31/31、公告 DOM 30/30；`qa_translations`、`validate_narrative`、中英切换、主界面/玩家四页签/面板/深层审计 0 错误。全量扫描复核 3 处新词已翻译。
 - **产物**：升至 `1.0.7`；`dist/orefarer-zh.user.js` 为 1,209,946 字节、SHA-256 `a24839576ba13636dd68c1d7a9d24b18b8a715b316ce7b7a44f90dfe7ecdbfd1`；`dist/orefarer-zh.js` 为 1,208,629 字节、SHA-256 `7714130f6e641ceafa24c8ed4a9494e2ff7915ad73b510cd05f8b02d5feb83a3`。实屏截图 [v107-tuning-zh.png](screenshots/v107-tuning-zh.png)、[v107-milestones-zh.png](screenshots/v107-milestones-zh.png)。
+- **发布与一致性（v1.0.7）**：提交 `a626f50fcc2422989916a5ab2492ef0e7bbc81e1` 已推送至 GitHub `main`；远端 `dist/orefarer-zh.user.js` 的 Git blob SHA 为 `58c11235e2336e5ed37524313077b332b4632f83`，与本地 `git hash-object` 一致。ScriptCat 条目 `9643` 公开接口回读版本为 `1.0.7`。
 
 **v1.0.7 结论**：截图所指词条在现行版本已覆盖；同类扫描另修复 4 处真实漏翻，全部专项与历史回归通过。
 **回归结论**：v0.9.1 的镜像、词典/静态字符串 diff、两篇公告、16 篇指南、新界面与调校/生产面板全部通过专项与实屏审计；历史 0.8.10/0.8.11 回归与更新检测保持通过。已知限制同 §6：新版高阶进度入口（远行者舱实机装配、调校实际作业、制造委托进行中状态等）仍通过真实引擎期望串与规则夹具覆盖，未用高进度账号完成全部点击流程。
