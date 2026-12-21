@@ -226,5 +226,21 @@
   {
     "input": "Production by status",
     "expected": "按状态"
+  },
+  {
+    "input": "5 lowest quality",
+    "expected": "品质最低的 5 个"
+  },
+  {
+    "input": "the original station",
+    "expected": "原空间站"
+  },
+  {
+    "input": "Select ",
+    "expected": "请选择 "
+  },
+  {
+    "input": " per ",
+    "expected": " / "
   }
 ]

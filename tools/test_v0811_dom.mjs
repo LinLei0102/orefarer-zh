@@ -2,10 +2,10 @@ import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import path from 'node:path';
 
-// v1.0.6 DOM regression: render the real upstream v0.8.11 news article through
+// v1.0.7 DOM regression: render the real upstream v0.8.11 news article through
 // the local mirror + userscript, verify the localized table/layout, then switch
 // to the original English and back to Chinese. No upstream writes are made.
-const VERSION = '1.0.6';
+const VERSION = '1.0.7';
 const BASE = 'http://127.0.0.1:8787/';
 const OUT = 'recon/maint8/v0811-dom.json';
 const SHOT = 'report/screenshots/v0811-news-zh.png';
@@ -53,7 +53,7 @@ const consoleErrors = [];
 page.on('pageerror', e => pageErrors.push(String(e).slice(0, 300)));
 page.on('console', m => { if (m.type() === 'error') consoleErrors.push(m.text().slice(0, 240)); });
 async function waitForLanguage(lang) {
-  await page.waitForFunction(l => window.__orefarerZH && window.__orefarerZH.language === l && window.__orefarerZH.version === '1.0.6', lang, { timeout: 20000 });
+  await page.waitForFunction(l => window.__orefarerZH && window.__orefarerZH.language === l && window.__orefarerZH.version === '1.0.7', lang, { timeout: 20000 });
   await page.waitForTimeout(5500);
   const welcome = page.locator('#welcome-dialog');
   if (await welcome.isVisible().catch(() => false)) {
@@ -100,7 +100,7 @@ const zh = await snapshot();
 fs.mkdirSync('report/screenshots', { recursive: true });
 await page.screenshot({ path: SHOT });
 const zhText = norm(zh.text);
-check('local mirror boots real app with userscript v1.0.6', zh.version === VERSION && zh.lang === 'zh', { version: zh.version, lang: zh.lang });
+check('local mirror boots real app with userscript v1.0.7', zh.version === VERSION && zh.lang === 'zh', { version: zh.version, lang: zh.lang });
 check('news article title is localized', zh.headings.includes('0.8.11 更新日志 —— 船坞生产线与蓝图耗时调整'), zh.headings);
 check('section headings are localized', zh.headings.includes('蓝图耗时') && zh.headings.includes('交付与空间站'), zh.headings);
 for (const phrase of expectedZhPhrases) check('zh rendered text: ' + phrase.slice(0, 32), zhText.includes(norm(phrase)), zhText.slice(0, 320));

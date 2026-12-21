@@ -753,5 +753,8 @@
   "This refinery has no Tuning page. Look for Tuning at an NPC station with Printing. Each try costs 5 matching crystals and takes 5 minutes. You keep the best result. The bonus wears off as you mine or travel.": "该精炼设施没有调校页面。请前往设有打印设施的 NPC 空间站寻找调校。每次尝试消耗 5 枚对应晶体，耗时 5 分钟。你将保留最佳结果。加成会随着采矿或航行逐渐消退。",
   "With enough matching crystals, you can make a laser mine faster or an engine travel faster. Open Tuning in the station menu.": "拥有足够多的对应晶体后，你可以让激光器采矿更快，或让引擎航行更快。在空间站菜单中打开调校。",
   "matching crystals": "枚对应晶体",
-  "matching crystals.": "枚对应晶体。"
+  "matching crystals.": "枚对应晶体。",
+  "the original station": "原空间站",
+  "Select ": "请选择",
+  " per ": "/"
 }
