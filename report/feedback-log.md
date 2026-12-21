@@ -14,6 +14,7 @@
 
 | 2026-12-20（跟版 v0.9.1） | 上游发布 0.9.1：新增调校/晶体/远行者舱/制造委托/里程碑/新版教程与生产页；要求刷新翻译并推送 GitHub | ① 新 bundle 将运行时词典变量由 `p` 改为 `h`，旧抓取脚本注入失败；② 新界面大量文案位于词典新增键、React 内联模板与函数模板（`respecCountdown`、`commissionOpened/Completed`、`wayfarerBayStats` 等），旧版未覆盖；③ 实屏审计发现调校摘要动态片段 `matching crystals` 与 `N min`、生产页 `N of M shown` 与 `Production by station/status` 未命中；④ 人工覆盖中 `" Wayfarer Bay"` 等 4 组首尾空格键在归一化后与正式键冲突，导致正式译文被带空格版本覆盖；⑤ 通用 `extra.qtyM3` 先于 `m³ in N slots`/`m³ at N%` 命中，吞掉后半英文 | `tools/dump_dict.mjs` 自动探测词典变量；`manual-overrides.json` 93→755 条（新增 662 条并清理 4 组归一化重复）；`templates.json` 395→399（4 条更新 + 4 条新增）；`rules-extra.json` 190→244 条（调校耗时/晶体概率/委托/远行者舱/生产分组等，`qtyM3` 加负向先行排除）；`news-10` 两篇公告全文；16 篇维基指南重写渲染；新增 `src/test-091-expected.json` 与 `tools/test_v091_translations.mjs`（57 例） | 新界面 581 条提取译文全量复核；运行态词典 2,128 叶新增 26/改 15；公告 26 篇与 16 篇指南全量对拍；实屏逐页审计空间站 10 页 + 顶栏「生产/合同/里程碑」 | PASS：`test_v091_translations` **57/57**（pageErrors 0）；`test_v0811_translations` 32/32、`test_v0810_translations` 31/31、`test_v0811_dom` 30/30、`test_v0810_dom` 3/3、`test_update_checker` 39/39；`qa_translations` 残留仅白名单；`validate_narrative` 0 差异；`audit_local`/`audit_player_tabs`/`verify_switching` 0 错误；调校页与生产页复测残留仅玩家名/动态新闻 | 证据 `recon/panels-v091/`、`report/screenshots/v091-tuning-zh.png`、`v091-production-zh.png`、`v091-main-zh.png`、`recon/maint9/v091-translations.json`；最终词典 3,768、总规则 659 |
 
+| 2026-12-21（v1.0.6 恶性 BUG） | 手机端截图：空间站「制造」面板「分类」下拉不能正常使用；用户圈出的「全部分类」选择后无效果 | 新版制造/精炼/筛选控件用 `<option>{English label}</option>`，未显式写 `value`，浏览器用显示文本作为提交值；汉化层只改文本节点，导致 `onChange` 收到中文分类名，游戏按英文枚举匹配失败 | `src/engine-core.js` `processText`：翻译无 `value` 的 `<option>` 前先写入原文 `value`；版本升至 `1.0.6` | 同族扫描制造分类 9 项、精炼分类 4 项、精炼子分类 4 项及舰队/库存筛选全部无显式 value 的 option；显式 value 的等级选项不受影响 | PASS：`tools/test_select_values.mjs` 9/9（连续 3 次稳定）；手机端选择「采矿激光器」后标题/卡片同步；v0.9.1 57/57、v0.8.11 32/32、v0.8.10 31/31、更新检测 39/39，0 pageErrors | 截图 `report/screenshots/v106-dropdown-zh.png`、`recon/maint9/select-values.json`；用户截图中的 `Queue`/`New job` 为 v1.0.5 发布前旧版状态，当前成品显示「制造队列/添加制造」 |
 ## 根因说明
 
 游戏的展示文本并非全部来自 `p` 对象的函数。以下两族绕过了首轮提取器：
@@ -21,10 +22,13 @@
 1. React JSX 中的直接模板字符串，例如天赋摘要：`${ae(i.scrapRecoveryPercent)}% recovery`、`+${ae(...)} capacity`。
 2. JSX `aria-label` 与地图标记中的行为内联模板，例如 `` `${l ? "Pro coin slot" : "Wallet"}: ${balance} / ${capacity} Silver Coins.` ``、`name · Specialization ShipType`。
 3. 多个展示函数的运行时拼接：例如动力采矿激光器把「基础说明函数」与「燃料消耗函数」直接相连，合金分支则由内联模板生成整段说明后再拼同一个后缀。片段词典和锚定规则只能各自解释子句，必须为整句组合补规则。
+4. 无显式 `value` 的 `<option>` 以显示文本作为表单值；只翻文本会把 `onChange` 的事件值也改成中文，破坏按英文枚举比较的筛选逻辑。v1.0.6 在翻译前固化原文 `value`，显示与提交值解耦。
 
 首轮已验证 `p` 的 276 个函数和常见面板，但玩家窗口的「钱包 / 技能 / 天赋」三个页签未进入自动点击清单，形成覆盖盲区。
 
 ## 防复发措施
+
+- 第九轮（v1.0.6）：新增 `tools/test_select_values.mjs`，把「显示中文、提交值保持英文」作为通用不变量；跟版时凡出现 `<option>` 都必须检查是否显式声明 `value`。
 
 - 第八轮：截图原串直接取自真实卡片文本；穷举生成器的「标准/合金 × 有动力/无动力」全部分支并固定成 `src/test-0811-expected.json`。跟版同时比较运行时词典 diff、bundle 静态字符串 diff 与生成器源码；本轮证明「每个子句各自有译文」不等于「拼接后的整句有译文」。
 

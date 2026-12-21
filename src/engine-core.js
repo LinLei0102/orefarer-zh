@@ -429,6 +429,15 @@ function installOrefarerZH(env) {
       // The framework rewrote the node; trust the new English source.
       rec.orig = cur;
     }
+    // Some selects (station job categories, fleet filters, inventory filters) render
+    // <option>{label}</option> without an explicit value, so the browser derives the
+    // value from the visible text. Translating that text alone would send a Chinese
+    // value to handlers that compare against the original English name and silently
+    // break the dropdown. Pin the original label as an explicit value first.
+    if (state.lang === 'zh' && parent && parent.nodeName === 'OPTION' &&
+        !parent.hasAttribute('value') && rec.orig) {
+      parent.setAttribute('value', rec.orig);
+    }
     state.textStats.examined++;
     var desired;
     if (state.lang === 'en') desired = rec.orig;

@@ -1,5 +1,5 @@
 import fs from 'node:fs'; import path from 'node:path'; import { parse } from 'node-html-parser';
-const VERSION='1.0.5';
+const VERSION='1.0.6';
 const readJSON=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const dict={}; const conflicts=[]; let dictFiles=0;
 for(let i=1;i<=14;i++){const f=`translations/out/ui-${String(i).padStart(2,'0')}.zh.json`; if(!fs.existsSync(f))continue; dictFiles++; const obj=readJSON(f); for(const [k,v] of Object.entries(obj)){if(typeof v!=='string'||!v.trim())continue; if(dict[k]&&dict[k]!==v)conflicts.push({key:k,old:dict[k],next:v,file:f}); dict[k]=v;}}

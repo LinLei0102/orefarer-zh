@@ -1,9 +1,9 @@
 # 《星矿远航》（Orefarer）汉化验收报告
 
-- 验收版本：汉化层 `1.0.5`（跟进上游 `v0.9.1`：新增调校、晶体、远行者舱、制造委托、里程碑、新版教程/生产页与 3 篇指南；保留 `v1.0.4` 更新检测与既有全部修复）
+- 验收版本：汉化层 `1.0.6`（在 `v0.9.1` 跟版基础上修复手机端「制造」分类下拉选择失效；保留 `v1.0.4` 更新检测与既有全部修复）
 - 上游：<https://play.orefarer.space/>（页面版本 `v0.9.1`、运行时 `v0.9.1-1`，主 bundle `index-j140y4PF.js` / 样式 `index-GGjZabBb.css`；最新原文公告为 `0.9.1 Patch Notes`，公开新闻总数 26，含 `0.9.0`、`0.9.1`）
-- 验收日期：2026-12-20（Asia/Shanghai）
-- 发布状态：本地镜像与 `dist/` 成品已更新为 `1.0.5`；`dist/orefarer-zh.user.js` 为 1,209,233 字节、SHA-256 `2e976e9723782f4cceab3c55b4929f1eaeb4608fab550e7edde60034020639ad`，`dist/orefarer-zh.js` 为 1,207,916 字节、SHA-256 `452cb7bb024d3f361ace8eb825955e0d367b00f043911df33c49f07264185f54`，沿用 `@grant GM_xmlhttpRequest` 更新检测。GitHub 推送与 ScriptCat 条目 `9643` 自动同步记录见 §4.10。
+- 验收日期：2026-12-20（Asia/Shanghai），2026-12-21 补充 v1.0.6 恶性 BUG 修复验收
+- 发布状态：本地镜像与 `dist/` 成品已更新为 `1.0.6`；`dist/orefarer-zh.user.js` 为 1,209,831 字节、SHA-256 `e320af35af77ba9a5e6cf57ae9896ce3d835fa10af79ec24b0ac20993af1caf9`，`dist/orefarer-zh.js` 为 1,208,514 字节、SHA-256 `f5a255cdd3e859cc3daf5e24bdef3f2937f1a9924a4380203ebb53891288ee20`，沿用 `@grant GM_xmlhttpRequest` 更新检测。GitHub 推送与 ScriptCat 条目 `9643` 自动同步记录见 §4.10、§4.11。
 - 结论：**通过**。135 个静态前端文件全量刷新至上游 `v0.9.1`；新增 `0.9.0`/`0.9.1` 两篇公告全文、16 篇指南全量中文重写（新增矿石品质、如何使用无人机、如何获取晶体）、人工覆盖 93 → 755 条、补充规则 190 → 244 条；v0.9.1 专项 57/57、v0.8.11 32/32、v0.8.10 31/31、公告 DOM 30/30、通知 DOM 3/3、更新检测 39/39 全部通过，全量巡检 0 错误。人工复核后未发现待处理界面漏翻。
 
 ## 1. 交付物
@@ -11,8 +11,8 @@
 | 交付物 | 说明 |
 |---|---|
 | [local-server.mjs](../local-server.mjs) + [site/](../site/) | 可启动的本地汉化镜像与 135 个原始静态文件（6,537,164 字节） |
-| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，1,209,233 字节（v1.0.5，含更新检测） |
-| [dist/orefarer-zh.js](../dist/orefarer-zh.js) | 本地镜像运行时，1,207,916 字节 |
+| [dist/orefarer-zh.user.js](../dist/orefarer-zh.user.js) | 原站油猴脚本，单文件自包含，1,209,831 字节（v1.0.6，含更新检测） |
+| [dist/orefarer-zh.js](../dist/orefarer-zh.js) | 本地镜像运行时，1,208,514 字节 |
 | [translations/](../translations/) | 分片译文、动态模板、叙事译文、维基 HTML 与人工修订 |
 | [glossary.md](../glossary.md) | 术语表与排版约定 |
 | [README.md](../README.md) | 使用、构建、跟版与限制说明 |
@@ -101,7 +101,7 @@
 - **新版词典与静态字符串 diff**：运行时词典由 `p` 改为 `h`，`tools/dump_dict.mjs` 改为自动探测词典变量并注入；新旧各 2,128 / 2,113 个叶子，新增 26、删除 11、改 15 个字符串（含 `Show HUD`、`Show grid`、`Show stars`、`Show market volume bars`、`Show asteroid gradients`、`Wayfarer Bay`、`Tuning`、`Parked in space`、`Disposable Delivery Drones`、`Job time`、`NO ENGINE`、`No manufacturing commission is active.`、`Empty your crystal hold before changing home stations.` 等）；4 个函数语义变化（制造委托通知、`wayfarerBayStats`、`respecCountdown` 等）。`extract/` 与 `recon/v090/` 保存新旧对照。
 - **公告与叙事**：`mirror-data/public/news.json` / `news-details.json` 更新为 26 篇（新增 `release-0-9-0`、`release-0-9-1`），`translations/source/news/news-10.json` 与 `translations/out/news/news-10.zh.json` 完成两篇公告全文（标题 `0.9.1 补丁说明`、`0.9.0 更新日志 —— 调校与体验优化`，含小标题、列表、HTML 结构与原文逐项对拍 0 差异）；`validate_narrative` 显示知识库 2、新闻 26、活动 1、错误 0。`translations/source/wiki/raw-guides.json` 与原渲染结果更新为 16 篇（新增 `ore-quality` 矿石品质、`drones` 如何使用无人机、`crystals` 如何获取晶体），`translations/source/wiki/zh-guides.json` 与 `translations/wiki-guides.zh.json` 全部中文重写并渲染成功（missing 0）。
 - **界面与规则补译**：`translations/manual-overrides.json` 93 → 755 条（新增约 662 条，覆盖设置项/提示、稀有度与晶体、远行者舱、调校页、制造委托、里程碑、新版教程、生产页与大量整句）；`translations/out/templates.json` 395 → 399 条（更新 `dailyTasks.descriptions.buy_ore`/`sell_ore`/`drone`、`client.talents.respecRefund`，新增 `client.talents.respecCountdown`、`client.inventorySlots.wayfarerBayStats`、`shared.notificationCopy.commissionOpened`/`commissionCompleted`）；`src/rules-extra.json` 190 → 244 条（调校费用/耗时、晶体概率与品质区间、委托通知、远行者舱装配/卸载、生产分组、通用数量规则防吞等）；`manual-overrides` 中 4 组归一化重复键与 `extra.qtyM3` 拦截问题已清理。构建统计：词典条目 3,768、模板/占位符/补充规则共 659、占位符缺失 0、词典冲突 0、叙事块规则 681、HTML 块 686、维基 16、新闻 26。
-- **版本与测试基线**：`tools/build_runtime.mjs`、`package.json` 与 `tools/test_update_checker.mjs` 期望版本升至 `1.0.5`，`tools/test_v0811_dom.mjs` 同步版本并要求从新版新闻列表精确打开 0.8.11 公告；新增 `src/test-091-expected.json` 与 `tools/test_v091_translations.mjs`（57 例真实页面引擎校验）。
+- **版本与测试基线**：`tools/build_runtime.mjs`、`package.json` 与 `tools/test_update_checker.mjs` 期望版本升至 `1.0.5`（v1.0.6 修复时同步升至 `1.0.6`），`tools/test_v0811_dom.mjs` 同步版本并要求从新版新闻列表精确打开 0.8.11 公告；新增 `src/test-091-expected.json` 与 `tools/test_v091_translations.mjs`（57 例真实页面引擎校验）。
 
 ### 3.2 独立审校与集中修订
 
@@ -234,6 +234,18 @@
 
 - **发布与一致性（v1.0.5）**：提交 `766726f39db07b0badd99d96b9741eb5770bd826` 已推送至 GitHub `main`；远端 `contents` API 回读 `dist/orefarer-zh.user.js` 为 1,209,233 字节、Git blob SHA `18a26d1bc0076802bfcabd0ab26a7a7b39628e34`，与本地 `git hash-object` 一致。ScriptCat 条目 [9643](https://scriptcat.org/zh-CN/script-show-page/9643) 随主分支自动同步，回读公开元数据（`/api/v2/scripts/9643`）版本已为 `1.0.5`。
 
+### 4.11 v1.0.6 下拉菜单恶性 BUG 修复（2026-12-21）
+
+- **用户反馈**：手机端空间站「制造」面板「分类」下拉菜单不能正常使用（截图 `Clipboard_Screenshot.png`、`c2224f677468001d89330c758253a7bc.jpg`）。
+- **复现**：以 412×915 触摸视口打开「制造」面板，分类 `<select>` 显示中文，但每个 `<option>` 没有显式 `value`，浏览器把显示文本当作提交值；选择「引擎」后 `onChange` 收到中文 `引擎`，游戏按英文分类名 `Engines` 查找，匹配失败并回退到首个分类，筛选视觉上「点了没反应」。
+- **根因**：汉化层此前只改文本节点。对 `<option>{label}</option>` 这类无显式 `value` 的控件，改显示文本会同时改变表单值，破坏以英文枚举作为事件参数的应用逻辑。显式带 `value` 的等级选项（T1–T4）不受影响。
+- **修复**：`src/engine-core.js` 的 `processText` 在中文模式下，对没有 `value` 属性的 `<option>` 先把原文写入 `value`，再翻译显示文本；英文模式恢复原文，事件值始终为游戏期望的原始英文。
+- **同族扫描**：制造分类 9 项、精炼分类 4 项、精炼子分类 4 项，以及舰队/库存筛选中所有无显式 `value` 的 `<option>` 均纳入保护；有显式 `value` 的选项保持原样。
+- **专项验证**：新增 `tools/test_select_values.mjs`，9/9 通过并连续 3 次稳定：中文显示「引擎」但提交值为 `Engines`、选择后标题与卡片同步、等级筛选值 `2` 生效、隐藏精炼分类 4 组值保留为原始英文。手机端实屏选择「采矿激光器」后标题/卡片一致，见 [v106-dropdown-zh.png](screenshots/v106-dropdown-zh.png)。
+- **版本与产物**：升至 `1.0.6`；`dist/orefarer-zh.user.js` 为 1,209,831 字节、SHA-256 `e320af35af77ba9a5e6cf57ae9896ce3d835fa10af79ec24b0ac20993af1caf9`；`dist/orefarer-zh.js` 为 1,208,514 字节、SHA-256 `f5a255cdd3e859cc3daf5e24bdef3f2937f1a9924a4380203ebb53891288ee20`。
+- **回归**：v0.9.1 专项 57/57、v0.8.11 32/32、v0.8.10 31/31、公告 DOM 30/30、更新检测 39/39；`qa_translations` 残留仅白名单，`validate_narrative` 0 差异，`verify_switching`、主界面/玩家四页签/面板/深层审计 0 错误。
+
+**回归结论**：v1.0.6 修复了「显示中文、提交值被同步翻译成英文枚举」这一通用下拉故障，v0.9.1 跟版成果与全部历史回归保持不变。
 **回归结论**：v0.9.1 的镜像、词典/静态字符串 diff、两篇公告、16 篇指南、新界面与调校/生产面板全部通过专项与实屏审计；历史 0.8.10/0.8.11 回归与更新检测保持通过。已知限制同 §6：新版高阶进度入口（远行者舱实机装配、调校实际作业、制造委托进行中状态等）仍通过真实引擎期望串与规则夹具覆盖，未用高进度账号完成全部点击流程。
 
 ## 5. 验收清单
