@@ -16,6 +16,7 @@
 
 | 2026-12-21（v1.0.6 恶性 BUG） | 手机端截图：空间站「制造」面板「分类」下拉不能正常使用；用户圈出的「全部分类」选择后无效果 | 新版制造/精炼/筛选控件用 `<option>{English label}</option>`，未显式写 `value`，浏览器用显示文本作为提交值；汉化层只改文本节点，导致 `onChange` 收到中文分类名，游戏按英文枚举匹配失败 | `src/engine-core.js` `processText`：翻译无 `value` 的 `<option>` 前先写入原文 `value`；版本升至 `1.0.6` | 同族扫描制造分类 9 项、精炼分类 4 项、精炼子分类 4 项及舰队/库存筛选全部无显式 value 的 option；显式 value 的等级选项不受影响 | PASS：`tools/test_select_values.mjs` 9/9（连续 3 次稳定）；手机端选择「采矿激光器」后标题/卡片同步；v0.9.1 57/57、v0.8.11 32/32、v0.8.10 31/31、更新检测 39/39，0 pageErrors | 截图 `report/screenshots/v106-dropdown-zh.png`、`recon/maint9/select-values.json`；用户截图中的 `Queue`/`New job` 为 v1.0.5 发布前旧版状态，当前成品显示「制造队列/添加制造」 |
 | 2026-12-21（v1.0.7 漏翻补修） | 截图：调校面板 Tuning/Current tuning/Attempts/Order preview/Rare，里程碑列表 Milestones/Inspect a communal project/Automation 等英文 | 截图词条在 1.0.5/1.0.6 已覆盖，来自未更新脚本；全量扫描 3,460 条候选后发现 4 处当前版本真实漏翻：`the original station`、`Select `、` per `、`5 lowest quality` | `ui-03.zh.json` 补 `5 lowest quality`；`manual-overrides.json` 补 3 条片段/回退名；`test-091-expected.json` 新增 4 例；版本升至 1.0.7 | 调校/里程碑代码区 162 条字面量、bundle 3,460 条 UI 候选逐条经引擎翻译；复核未翻译 537 项均为 CSS/调试/脏词过滤表，部分翻译 38 项均为技术标记/占位符 | PASS：`test_v091_translations` 61/61、`test_select_values` 9/9、更新检测 39/39、v0.8.11 32/32、v0.8.10 31/31、公告 DOM 30/30；全量审计 0 错误 | 截图 `report/screenshots/v107-tuning-zh.png`、`v107-milestones-zh.png`；`recon/maint9/all-missing-scan.json` |
+| 2026-12-24（跟版 v0.10.0，v1.1.0） | 上游发布 0.10：维拉原住民公民、阵营选择、主题、尘埃/容器/矿石净化器、空间站扩建重做、2027 首光庆典与 0.10 公告；要求跟进翻译并上传 GitHub | ① API/WS 从 `play.orefarer.space` 拆到 `api.orefarer.space` 且需要 `X-Player-Instance` ticket，本地镜像卡在「正在连接」；② 词典 74 新增/53 改动、bundle 候选 1,924 新增；③ `ui-01.zh.json` 的前导空格键 `" Cargo Expansion"` 归一化后遮蔽正式译文；④ 维基中文标题未进精确词典，侧栏 3 项英文；⑤ `extra.projectAt` 抢先匹配 `Collect at (x, y)`；⑥ 市场挂单 aria-label 与首页 Google Play aria 未覆盖 | `local-server.mjs` API 路径分流 + JS 常量重写 + WS 上游探测；`manual-overrides.json` 755→983、`templates.json` 399→412（更新 `cancelProjectWarning` 适配新文案）、`rules-extra.json` 244→251（新增 `extra.contractPickupLocation`、`extra.dustCollectorRate`、`extra.orePurifierDesc`、`extra.prepareSale/Purchase*`）；删除冲突前导空格键；`build_runtime.mjs` 并入维基中文标题与新闻 11；版本升至 1.1.0 | 运行态词典 2,092 叶逐键 diff；bundle 候选 6,094 条（UI-like 1,452、非城市 221）补漏翻；`release-0-9-1` 上游新增 `0.9.1-2/-3/-4 Fixes` 同步原文与译文；维基 18 篇全量中文渲染；空间站 10 面板逐页巡检 | PASS：`test_v010_translations` **61/61**、`test_v091_translations` 61/61、`test_select_values` 9/9、更新检测 39/39、v0.8.11 32/32、v0.8.10 31/31、公告 DOM 30/30；`qa_translations` 重复 0、`validate_narrative` 0 差异；`verify_switching`、主界面/玩家四页签/面板/深层审计 0 错误；空间站面板巡检 ERRORS 0 | 截图 `v110-main-zh.png`、`v110-station-zh.png`、`v110-news-010-zh.png`、`v110-wiki-zh.png`；`recon/v100/`、`src/test-010-expected.json`、`tools/test_v010_translations.mjs` |
 ## 根因说明
 
 游戏的展示文本并非全部来自 `p` 对象的函数。以下两族绕过了首轮提取器：
@@ -25,11 +26,14 @@
 3. 多个展示函数的运行时拼接：例如动力采矿激光器把「基础说明函数」与「燃料消耗函数」直接相连，合金分支则由内联模板生成整段说明后再拼同一个后缀。片段词典和锚定规则只能各自解释子句，必须为整句组合补规则。
 4. 无显式 `value` 的 `<option>` 以显示文本作为表单值；只翻文本会把 `onChange` 的事件值也改成中文，破坏按英文枚举比较的筛选逻辑。v1.0.6 在翻译前固化原文 `value`，显示与提交值解耦。
 5. 成对/近义标签容易只提取一个（如 `5 highest quality` 已译而 `5 lowest quality` 未译）；短片段和回退名（`Select `、` per `、`the original station`）也不会进入整句词典，需要单独扫描字面量。
+6. 上游拆分 API 域名并要求会话 ticket 时，本地代理不能只透传 `/api/*`：必须按路径分流、改写 bundle 内的绝对 API 常量、同步把 `/ws` 指向新的 WebSocket 上游，否则页面停在「正在连接」。
+7. 归一化词典中首尾空格键会遮蔽同内容的正式键；维基中文标题若只进文章内容映射而不进精确词典，侧栏标题仍会残留英文；通用正则规则须让更具体的句型（如合同取货点 `Collect at (x, y)`）排在前面。
 
 首轮已验证 `p` 的 276 个函数和常见面板，但玩家窗口的「钱包 / 技能 / 天赋」三个页签未进入自动点击清单，形成覆盖盲区。
 
 ## 防复发措施
 
+- 第十一轮（v1.1.0）：新增 `tools/test_v010_translations.mjs` 与 `src/test-010-expected.json` 固定 61 条 v0.10.0 真实页面引擎期望；跟版时先按运行态词典 diff、bundle 字面量 diff 与 API/WS 入口变化同步代理，再检查归一化词典冲突、维基标题入词典与通用规则优先级。
 - 第十轮（v1.0.7）：新增全量字面量扫描流程，把 bundle 候选逐条送入真实引擎，区分「未翻译」「部分翻译」与 CSS/调试/占位符；成对标签与短片段必须成对补译。
 
 - 第九轮（v1.0.6）：新增 `tools/test_select_values.mjs`，把「显示中文、提交值保持英文」作为通用不变量；跟版时凡出现 `<option>` 都必须检查是否显式声明 `value`。

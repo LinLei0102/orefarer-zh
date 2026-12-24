@@ -260,6 +260,26 @@
 **v1.0.7 结论**：截图所指词条在现行版本已覆盖；同类扫描另修复 4 处真实漏翻，全部专项与历史回归通过。
 **回归结论**：v0.9.1 的镜像、词典/静态字符串 diff、两篇公告、16 篇指南、新界面与调校/生产面板全部通过专项与实屏审计；历史 0.8.10/0.8.11 回归与更新检测保持通过。已知限制同 §6：新版高阶进度入口（远行者舱实机装配、调校实际作业、制造委托进行中状态等）仍通过真实引擎期望串与规则夹具覆盖，未用高进度账号完成全部点击流程。
 
+### 4.13 v1.1.0 跟版上游 v0.10.0（2026-12-24）
+
+- **上游变更**：入口切换为 `/assets/index-B2ozkpcE.js`、`/assets/index-BaCkfocL.css`；静态镜像刷新为 **188 个文件、20,229,205 字节**（v0.9.1 为 135 个、6,537,164 字节），188 项全部 200，旧哈希资源已清理；新增 0.10 发布公告与 2 篇维基指南。
+- **API/WS 迁移适配**：v0.10.0 将玩家/世界 API 从 `play.orefarer.space` 拆到 `api.orefarer.space`，并要求 `play.orefarer.space/api/session/assignment` 返回的 `ticket` 作为 `X-Player-Instance` 请求头。`local-server.mjs` 按路径分流 API、重写 JS 内 `const uv="https://api.orefarer.space"` 为 `const uv=location.origin`，并自动探测 bundle 将 `/ws` 转发至 `wss://api.orefarer.space/ws`，修复本地镜像卡在「正在连接」的问题。
+- **语料与规则**：运行态词典 2,092 叶（较上版新增 74、删除 3、改动 53）；bundle 候选 6,094 条（较上版新增 1,924、删除 53）；`manual-overrides.json` 983 条、`templates.json` 412 条（新增 13、更新 1）、`src/rules-extra.json` 251 条；清理 `ui-01.zh.json` 中遮蔽正式译文的前导空格键 `" Cargo Expansion"`；`tools/build_runtime.mjs` 将维基中文标题并入精确词典，修复侧栏 3 处英文标题；新闻循环扩至 `i<=11`。
+- **叙事**：新增 `news-11`《0.10 Release - Veyran Citizens, Industrial Expansion & Visual Depth》全文中译（含统计表标签结构对齐）；上游修订的 `release-0-9-1` 新增 `0.9.1-2/-3/-4 Fixes` 已同步原文与译文；维基 16→18 篇全部由游戏自身 Markdown 渲染器生成中文 HTML（新增「收集小行星尘埃」「调校引擎与激光器」）。
+- **构建统计（v1.1.0）**：dictFiles 14、dictEntries 3,999、rules 680、placeholderRules 17（placeholderMisses 0）、blockRules 754、htmlBlocks 758、wikiGuides 18、dictConflicts 0、blockConflicts 4（已知良性）、loreTranslated 2、newsTranslated 27、eventTranslated true。
+- **核心回归**：
+  | 检查 | 结果 |
+  |---|---|
+  | `test_v010_translations.mjs`（新增 61 例 v0.10.0 专项） | **61/61，failed 0，pageErrors 0** |
+  | `test_v091_translations.mjs`、`test_select_values.mjs` | **61/61**；**9/9** |
+  | `test_update_checker.mjs`（期望 1.1.0） | **39/39** |
+  | `test_v0811_translations.mjs`、`test_v0810_translations.mjs`、`test_v0811_dom.mjs` | **32/32**；**31/31**；**30/30** |
+  | `qa_translations.mjs`、`validate_narrative.mjs` | duplicates 0，leftoverLatin 仅白名单 11；lore 2 / news 27 / event true，errors 0 |
+  | `verify_switching.mjs`、`audit_local.mjs`、`audit_player_tabs.mjs`、`audit_panels.mjs header/tools`、`audit_deep.mjs` | 中英往返通过；主界面/玩家四页签/顶栏与工具/深层审计 0 错误（`audit_deep` 出现 1 次上游临时 429，无页面错误） |
+  | `recon/v100/audit_v010.mjs` | 空间站 10 个面板逐页巡检，ERRORS 0 |
+- **实屏证据**：[v110-main-zh.png](screenshots/v110-main-zh.png)、[v110-station-zh.png](screenshots/v110-station-zh.png)、[v110-news-010-zh.png](screenshots/v110-news-010-zh.png)、[v110-wiki-zh.png](screenshots/v110-wiki-zh.png)。
+- **产物与三处一致性（v1.1.0）**：`dist/orefarer-zh.user.js` 1,335,733 字节、SHA-256 `d604ecdc4f57f8242536898d1e6013d5afe035b1402774f9b2d2ad343ceef294`；`dist/orefarer-zh.js` 1,334,416 字节、SHA-256 `66deaf489b868fc064becde172de2efa4993bb9aef12b8e316a958592059715e`。发布提交 `5f9701903fa0d4f686a5b60d7ab7e93ae946f649` 已推送 GitHub `main`；远端 `dist/orefarer-zh.user.js` 的 Git blob SHA `9796ffa0020aa6a39e6bb29f4a9711e90510b233` 与本地 `git hash-object` 一致；GitHub raw 与 ScriptCat 直装脚本回读 SHA-256 均与本地一致；ScriptCat 条目 `9643` 公开接口回读版本 `1.1.0`、状态 1、公开、非预发布。
+
 ## 5. 验收清单
 
 - [x] 原版静态基线完整：119 个 200 文件 + MD5/SHA-256 清单，源文件未被改写。
@@ -272,7 +292,8 @@
 - [x] v0.8.10 新增公告、展示文案与动态组合通过专项期望测试（31/31）及 DOM 往返（3/3）。
 - [x] v1.0.3 更新检测、版本比较、启动/手动检查、提示关闭持久化、恢复开关及中英文提示通过专项测试（39/39）；v1.0.4 同步测试基线后仍 39/39，通过。
 - [x] v0.8.11 跟版完成：119 文件全量刷新；采矿激光器标准/合金、无动力/有动力整句通过专项 **32/32**；更新公告真实 DOM 与中英往返 **30/30**；v0.8.10 富文本回归 **31/31** 与 **3/3** 变体保持通过。
-- [x] v0.9.1 跟版完成：135 文件全量刷新（6,537,164 字节）；0.9.0/0.9.1 公告 26 篇对拍 0 差异；维基 16 篇全量中文渲染；v0.9.1 新界面专项 **57/57**；调校/生产页实屏残留清零。
+- [x] v0.9.1 跟版完成：135 文件全量刷新（6,537,164 字节）；0.9.0/0.9.1 公告 26 篇对拍 0 差异；维基 16 篇全量中文渲染；v0.9.1 新界面专项 **61/61**（v1.0.7 补漏后）；调校/生产页实屏残留清零。
+- [x] v0.10.0 跟版完成：188 文件全量刷新（20,229,205 字节）；API/WS 分流与 `X-Player-Instance` 代理适配；0.10 公告与 0.9.1 补充段落共 27 篇对拍 0 差异；维基 18 篇全量中文渲染且侧栏标题入词典；v0.10.0 专项 **61/61**、空间站 10 面板巡检 0 错误；1.1.0 成品三处哈希一致、ScriptCat 同步 1.1.0。
 - [x] 残余英文经白名单分类后，待处理界面漏翻 0。
 - [x] 玩家名、自定义飞船名、聊天、评论按用户数据保留；模板只在已知型号/字段上翻译。
 - [x] 本地设置面板中英切换与油猴菜单/`Alt+L` 往返均通过。
@@ -283,7 +304,7 @@
 ## 6. 已知限制与维护
 
 - 服务端进度、账号与动态世界不随静态镜像分发；本地镜像启动时需可访问上游。
-- 初始访客可打开的面板、公告、知识库、通知中心真实记录已全量实测；v0.8.10–v0.9.1 的个人项目、搬运者精炼交付、个人空间站槽位租赁、船坞生产线并发、蓝图作业占用、材料交付与拆解回收、调校实际作业与远行者舱装配等高进度入口无法用新游客直接打开，采用「运行时词典/静态字符串 diff + 新代码范围 AST 字符串清点 + 真实引擎期望输出（v0.8.10 31 条、v0.8.11 32 条、v0.9.1 57 条）+ 真实 DOM 夹具（分别 3 个变体、30 条断言）」覆盖，未用高进度账号做这些新入口的完整点击回归。v0.8.11 的普通采矿激光器/合金说明由生成器源码的两条分支构造期望串，归类为运行时模板而非实机点击到的高阶装备卡。
+- 初始访客可打开的面板、公告、知识库、通知中心真实记录已全量实测；v0.8.10–v0.10.0 的个人项目、搬运者精炼交付、个人空间站槽位租赁、船坞生产线并发、蓝图作业占用、材料交付与拆解回收、调校实际作业、远行者舱装配、阵营加入与高阶容器/矿石净化器作业等高进度入口无法用新游客直接打开，采用「运行时词典/静态字符串 diff + 新代码范围 AST 字符串清点 + 真实引擎期望输出（v0.8.10 31 条、v0.8.11 32 条、v0.9.1 61 条、v0.10.0 61 条）+ 真实 DOM 夹具（分别 3 个变体、30 条断言）」覆盖，未用高进度账号做这些新入口的完整点击回归。v0.8.11 的普通采矿激光器/合金说明由生成器源码的两条分支构造期望串，归类为运行时模板而非实机点击到的高阶装备卡。
 - 游戏未来新增的文本不在本次语料中；上游发版后按 README「构建与复跑」重抓镜像、重跑巡检并将新残留补入 `manual-overrides.json` 或 `src/rules-extra.json`。
 - 维基指南重渲染后自动词条链接可能少于英文版，不影响阅读与操作。
 - 维护期从 bundle 静态扫出的内联模板候选中，管理后台专用文案（如封禁、遥测、管理员改名）不在玩家端交付范围；玩家可见的已纳入的新规则以 `report/feedback-log.md` 台账为准。
