@@ -1,0 +1,246 @@
+[
+  {
+    "input": "Theme",
+    "expected": "主题"
+  },
+  {
+    "input": "Directorate Gold",
+    "expected": "管理局金"
+  },
+  {
+    "input": "Veyra Green",
+    "expected": "维拉绿"
+  },
+  {
+    "input": "Show travel line",
+    "expected": "显示航行线"
+  },
+  {
+    "input": "Show talent point reminders",
+    "expected": "显示天赋点提醒"
+  },
+  {
+    "input": "DATA SAVER ACTIVE",
+    "expected": "省流模式已启用"
+  },
+  {
+    "input": "Choose your faction",
+    "expected": "选择你的阵营"
+  },
+  {
+    "input": "Starting faction",
+    "expected": "初始阵营"
+  },
+  {
+    "input": "Dust Collector",
+    "expected": "尘埃收集器"
+  },
+  {
+    "input": "Cargo Expansion",
+    "expected": "货舱扩容"
+  },
+  {
+    "input": "Ore Purifier",
+    "expected": "矿石净化器"
+  },
+  {
+    "input": "Directorate Station",
+    "expected": "管理局空间站"
+  },
+  {
+    "input": "Veyra Station",
+    "expected": "维拉空间站"
+  },
+  {
+    "input": "You’ll take contracts at Directorate full stations. You can change factions later by moving home.",
+    "expected": "你将在管理局的满编空间站承接合同。之后可通过迁移母港更换阵营。"
+  },
+  {
+    "input": "2 slots",
+    "expected": "2 个槽位"
+  },
+  {
+    "input": "Join Veyra?",
+    "expected": "加入维拉？"
+  },
+  {
+    "input": "View Buscador I details",
+    "expected": "查看搜寻者 I详情"
+  },
+  {
+    "input": "Container",
+    "expected": "容器"
+  },
+  {
+    "input": "Containers cannot be nested or moved while installed.",
+    "expected": "容器不可嵌套，安装后也无法移动。"
+  },
+  {
+    "input": "Rename container",
+    "expected": "重命名容器"
+  },
+  {
+    "input": "Unpackage",
+    "expected": "拆包"
+  },
+  {
+    "input": "Packaged container",
+    "expected": "打包后的容器"
+  },
+  {
+    "input": "Move to container",
+    "expected": "移入容器"
+  },
+  {
+    "input": "Only unlocked, packaged containers can be transferred.",
+    "expected": "只有未上锁且已打包的容器可以转运。"
+  },
+  {
+    "input": "Asteroid Dust",
+    "expected": "小行星尘埃"
+  },
+  {
+    "input": "Dust Cloud",
+    "expected": "尘埃云"
+  },
+  {
+    "input": "Open Dust Cloud",
+    "expected": "打开尘埃云"
+  },
+  {
+    "input": "Dust statistics unavailable.",
+    "expected": "暂无尘埃统计数据。"
+  },
+  {
+    "input": "Equip a Dust Collector in a utility slot to gather ore fragments here.",
+    "expected": "在功能槽中装备尘埃收集器，即可在此收集矿石碎屑。"
+  },
+  {
+    "input": "Discards 15% of the waste in freshly mined ore and Bee deliveries. Saves cargo space while preserving refined yield. Fits one Utility Slot on a matching-tier ship. Limit one per ship.",
+    "expected": "丢弃新采矿矿石及采矿蜂送货中 15% 的废料。节省货舱空间，同时保持精炼产出。占用同等级飞船的 1 个功能槽，每艘飞船限装 1 个。"
+  },
+  {
+    "input": "Fits a Utility Slot. Collects asteroid dust as raw ore at 2.5 m³/s. Requires Mining level 12. Cannot be tuned.",
+    "expected": "占用 1 个功能槽。以 2.5 m³/s 的速度将小行星尘埃作为原矿收集。需要采矿等级 12。不可调校。"
+  },
+  {
+    "input": "New job",
+    "expected": "添加制造"
+  },
+  {
+    "input": "Queue (3)",
+    "expected": "队列（3）"
+  },
+  {
+    "input": "Production",
+    "expected": "生产"
+  },
+  {
+    "input": "Completed",
+    "expected": "已完成"
+  },
+  {
+    "input": "Collect at (1, 2)",
+    "expected": "在 (1, 2) 领取"
+  },
+  {
+    "input": "Update in progress",
+    "expected": "更新进行中"
+  },
+  {
+    "input": "Maintenance in progress",
+    "expected": "维护进行中"
+  },
+  {
+    "input": "A server update or maintenance may be in progress. Your internet connection may also have dropped. We’ll reconnect you automatically.",
+    "expected": "服务器可能正在更新或维护，也可能是你的网络连接中断。系统会自动重新连接。"
+  },
+  {
+    "input": "Welcome to Veyra",
+    "expected": "欢迎来到维拉"
+  },
+  {
+    "input": "Welcome to the Directorate",
+    "expected": "欢迎来到管理局"
+  },
+  {
+    "input": "First Light 2027",
+    "expected": "2027 首光庆典"
+  },
+  {
+    "input": "Celebration Drone",
+    "expected": "庆典无人机"
+  },
+  {
+    "input": "All rarities",
+    "expected": "全部稀有度"
+  },
+  {
+    "input": "Spectacular",
+    "expected": "壮观"
+  },
+  {
+    "input": "Statistic",
+    "expected": "统计项"
+  },
+  {
+    "input": "Distance flown by ships",
+    "expected": "飞船飞行距离"
+  },
+  {
+    "input": "Total cartridges consumed",
+    "expected": "弹匣总消耗量"
+  },
+  {
+    "input": "Changing fuel affects future refills only. Each departure needs enough fuel for the round trip. Drones refuel automatically on installation, departure and arrival. Return trips always finish safely.",
+    "expected": "更改燃料设置仅影响之后的自动补充。每次出发都需要备足往返所需的燃料。无人机在安装、出发和抵达时会自动补充燃料。返程总会安全完成。"
+  },
+  {
+    "input": "You can build one ship, shuttle, deployable or container at a time at this shipyard.",
+    "expected": "每座船坞一次只能建造一艘飞船、穿梭机、可部署设施或容器。"
+  },
+  {
+    "input": "Cancel Foo? You can withdraw delivered materials at this station. Your fee is refunded immediately.",
+    "expected": "取消 Foo？你可以在本空间站取回已交付的材料。费用将立即退还。"
+  },
+  {
+    "input": "No active Veyra station is available. Choose another faction or try again later.",
+    "expected": "当前没有可用的维拉空间站。请选择其他阵营或稍后重试。"
+  },
+  {
+    "input": "Center map on selected tile (3, 4)",
+    "expected": "将地图居中至所选格子 (3, 4)"
+  },
+  {
+    "input": "Measure distance",
+    "expected": "测量距离"
+  },
+  {
+    "input": "Travel here",
+    "expected": "前往此处"
+  },
+  {
+    "input": "Use local ore directly. This facility will refine it before printing.",
+    "expected": "直接消耗本地原矿。该设施会先将其精炼再打印。"
+  },
+  {
+    "input": "Prepare sale of Iron at 32 credits per m³, 333.48 available",
+    "expected": "准备以每 m³ 32 信用点卖出铁，当前可用 333.48"
+  },
+  {
+    "input": "Prepare purchase of Ice at 10 credits per m³, unlimited available",
+    "expected": "准备以每 m³ 10 信用点买入冰，数量不限"
+  },
+  {
+    "input": "How to use drones",
+    "expected": "如何使用无人机"
+  },
+  {
+    "input": "How to get crystals",
+    "expected": "如何获取晶体"
+  },
+  {
+    "input": "Tune engines and lasers",
+    "expected": "调校引擎与激光器"
+  }
+]

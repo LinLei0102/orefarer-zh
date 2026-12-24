@@ -798,6 +798,11 @@
     ]
   },
   {
+    "id": "extra.contractPickupLocation",
+    "re": "^Collect at \\((-?\\d+, -?\\d+)\\)$",
+    "to": "在 ($1) 领取"
+  },
+  {
     "id": "extra.projectAt",
     "re": "(.+?) at (\\([^)]+\\))",
     "to": "位于 $2 的$1",
@@ -1679,5 +1684,47 @@
     "id": "extra.productionByStatus",
     "re": "Production by status",
     "to": "按状态"
+  },
+  {
+    "id": "extra.dustCollectorRate",
+    "re": "Fits a Utility Slot\\. Collects asteroid dust as raw ore at ([\\d,.]+) m³/s\\. Requires Mining level ([\\d,.]+)\\. Cannot be tuned\\.",
+    "to": "占用 1 个功能槽。以 $1 m³/s 的速度将小行星尘埃作为原矿收集。需要采矿等级 $2。不可调校。"
+  },
+  {
+    "id": "extra.orePurifierDesc",
+    "re": "Discards ([\\d,.]+)% of the waste in freshly mined ore and Bee deliveries\\. Saves cargo space while preserving refined yield\\. Fits one Utility Slot on a matching-tier ship\\. Limit one per ship\\.",
+    "to": "丢弃新采矿矿石及采矿蜂送货中 $1% 的废料。节省货舱空间，同时保持精炼产出。占用同等级飞船的 1 个功能槽，每艘飞船限装 1 个。"
+  },
+  {
+    "id": "extra.prepareSale",
+    "re": "Prepare sale of (.+?) at ([\\d,.]+) credits per (.+?), ([\\d,.]+) available",
+    "to": "准备以每 $3 $2 信用点卖出 $1，当前可用 $4",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.preparePurchase",
+    "re": "Prepare purchase of (.+?) at ([\\d,.]+) credits per (.+?), ([\\d,.]+) available",
+    "to": "准备以每 $3 $2 信用点买入 $1，当前可用 $4",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.prepareSaleUnlimited",
+    "re": "Prepare sale of (.+?) at ([\\d,.]+) credits per (.+?), unlimited available",
+    "to": "准备以每 $3 $2 信用点卖出 $1，数量不限",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "extra.preparePurchaseUnlimited",
+    "re": "Prepare purchase of (.+?) at ([\\d,.]+) credits per (.+?), unlimited available",
+    "to": "准备以每 $3 $2 信用点买入 $1，数量不限",
+    "tr": [
+      1
+    ]
   }
 ]

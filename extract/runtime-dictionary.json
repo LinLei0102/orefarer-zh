@@ -169,6 +169,11 @@
   "settings": {
     "title": "Settings",
     "general": "General",
+    "theme": "Theme",
+    "themes": {
+      "gold": "Directorate Gold",
+      "green": "Veyra Green"
+    },
     "control": "Control",
     "keybindings": "Key bindings",
     "useProductionShortcut": "Use the submit key in production dialogs",
@@ -220,6 +225,8 @@
     "showGrid": "Show grid",
     "showStars": "Show stars",
     "showMarketVolumeBars": "Show market volume bars",
+    "showTalentReminders": "Show talent point reminders",
+    "talentReminderHint": "Your name will still highlight when you earn new talent points.",
     "showHud": "Show HUD",
     "hudHint": "When disabled, mining and travel controls appear in the sidebar.",
     "showAsteroidGradients": "Show asteroid gradients",
@@ -239,6 +246,8 @@
     "shuttleDestinationSort": "Sort shuttle destinations by",
     "distanceFromShuttle": "Distance from shuttle",
     "distanceFromShip": "Distance from your ship",
+    "showTravelLine": "Show travel line",
+    "openOnLongPress": "Open asteroid/station on long press",
     "openOnSingleClick": "Open Asteroid/Station on single click"
   },
   "shipAppearance": {
@@ -629,10 +638,10 @@
     "noCancel": "Porter is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Porter Docked",
     "arrival": {
-      "$fn": "(e,t,a,s,o=\"Porter\",l=`(${t}, ${a})`,c=\"\")=>De`${o} docked at ${e} ${l}${c?` and unloaded ${c}`:\"\"}.${s?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
+      "$fn": "(e,t,n,s,r=\"Porter\",l=`(${t}, ${n})`,c=\"\")=>Pe`${r} docked at ${e} ${l}${c?` and unloaded ${c}`:\"\"}.${s?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
     },
     "marker": {
-      "$fn": "(e,t,a=\"Porter\")=>`${e}${t?` - ${t}`:\"\"} · ${a}`"
+      "$fn": "(e,t,n=\"Porter\")=>`${e}${t?` - ${t}`:\"\"} · ${n}`"
     }
   },
   "boomerang": {
@@ -657,17 +666,17 @@
     "noCancel": "Boomerang is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Boomerang Docked",
     "arrival": {
-      "$fn": "(e,t,a,s,o=\"Boomerang\",l=`(${t}, ${a})`)=>De`${o} docked at ${e} ${l}.${s?\" Cargo remains aboard; use Unload.\":\"\"}`"
+      "$fn": "(e,t,n,s,r=\"Boomerang\",l=`(${t}, ${n})`)=>Pe`${r} docked at ${e} ${l}.${s?\" Cargo remains aboard; use Unload.\":\"\"}`"
     },
     "returning": "Boomerang Returning",
     "delivered": {
-      "$fn": "(e,t,a,s,o,l,c,d=\"Boomerang\",m=`(${t}, ${a})`)=>De`${d} delivered ${s} m³ ${o} to ${e} ${m}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>Pe`${u} delivered ${s} m³ ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
     },
     "deliveredItems": {
-      "$fn": "(e,t,a,s,o,l,c,d=\"Boomerang\",m=`(${t}, ${a})`)=>De`${d} delivered ${s} × ${o} to ${e} ${m}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>Pe`${u} delivered ${s} × ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
     },
     "marker": {
-      "$fn": "(e,t,a=\"Boomerang\")=>`${e}${t?` - ${t}`:\"\"} · ${a}`"
+      "$fn": "(e,t,n=\"Boomerang\")=>`${e}${t?` - ${t}`:\"\"} · ${n}`"
     },
     "roundTripFuel": "round-trip cell charge",
     "oneWayFuel": "cell charge",
@@ -726,19 +735,19 @@
     "needFuel": "Station storage needs enough Fuel for this top-up.",
     "arrived": "Delivery Drone Arrived",
     "arrivedAt": {
-      "$fn": "(e,t,a,s=`(${t}, ${a})`)=>De`Delivery drone arrived at ${e} ${s}.`"
+      "$fn": "(e,t,n,s=`(${t}, ${n})`)=>Pe`Delivery drone arrived at ${e} ${s}.`"
     },
     "delivered": {
-      "$fn": "(e,t,a)=>` Unloaded ${e}${t} ${a} into your storage.`"
+      "$fn": "(e,t,n)=>` Unloaded ${e}${t} ${n} into your storage.`"
     },
     "contributed": {
-      "$fn": "(e,t,a,s)=>` Contributed ${e} m³ ${t}; earned ${a} credits and ${s} standing.`"
+      "$fn": "(e,t,n,s)=>` Contributed ${e} m³ ${t}; earned ${n} credits and ${s} standing.`"
     },
     "contributedItems": {
-      "$fn": "(e,t,a,s)=>` Contributed ${e} × ${t}; earned ${a} credits and ${s} standing.`"
+      "$fn": "(e,t,n,s)=>` Contributed ${e} × ${t}; earned ${n} credits and ${s} standing.`"
     },
     "trashed": {
-      "$fn": "(e,t,a)=>` Trashed ${e}${t} ${a}: storage could not accept it or the project no longer needed it.`"
+      "$fn": "(e,t,n)=>` Trashed ${e}${t} ${n}: storage could not accept it or the project no longer needed it.`"
     },
     "marker": {
       "$fn": "e=>`${e} · Disposable Delivery Drone`"
@@ -771,7 +780,7 @@
       "$fn": "(e,t)=>`Complete all 10 tasks for ${e} days in a row to earn ${t} bonus Silver Coins.`"
     },
     "streakDay": {
-      "$fn": "(e,t,a)=>`Day ${e}, ${t?\"completed\":\"pending\"}${a?`, ${a} bonus Silver Coins`:\"\"}`"
+      "$fn": "(e,t,n)=>`Day ${e}, ${t?\"completed\":\"pending\"}${n?`, ${n} bonus Silver Coins`:\"\"}`"
     },
     "completedTitle": "Daily task complete",
     "completedMessage": {
@@ -968,8 +977,12 @@
           "text": "Compare cargo space, speed, equipment slots and fuel capacity. Hover over equipment headers for their names. Choose the ship that best fits your purpose."
         },
         {
-          "title": "No refunds",
-          "text": "Delivered materials are never refunded. One active project is allowed at each shipyard."
+          "title": "Three project slots",
+          "text": "At each shipyard you can run one construction project, one blueprint job and one scrapping job at the same time. Ships, shuttles, deployables and containers share the construction slot."
+        },
+        {
+          "title": "Cancelling projects",
+          "text": "Cancel before work starts to recover your materials and any fees paid."
         }
       ],
       "market": [
@@ -997,7 +1010,7 @@
       },
       "available": "Available Talent Points",
       "respecCountdown": {
-        "$fn": "(e,t,a)=>`Respec available in ${e}d ${t}h ${a}m`"
+        "$fn": "(e,t,n)=>`Respec available in ${e}d ${t}h ${n}m`"
       },
       "freeRespec": {
         "$fn": "e=>`Free respec: ${e}`"
@@ -1072,7 +1085,7 @@
     },
     "asteroidSummary": {
       "mQuality": {
-        "$fn": "(e,t,a)=>`${e}: ${t} m³, ${a}% quality`"
+        "$fn": "(e,t,n)=>`${e}: ${t} m³, ${n}% quality`"
       },
       "asteroidDetails": "ASTEROID DETAILS"
     },
@@ -1128,7 +1141,7 @@
       "deployHereThenAddFuelToActivate": "Deploy here, then add Liquid Hydrogen to activate your claim.",
       "bringAClaimAnchorInShipCargo": "Bring a Claim Anchor in ship cargo.",
       "mFuelMHour": {
-        "$fn": "(e,t,a)=>`${e} / ${t} m³ Fuel · ${a} m³/hour`"
+        "$fn": "(e,t,n)=>`${e} / ${t} m³ Fuel · ${n} m³/hour`"
       },
       "yourAnchorIsHereTravelHereTo": "Your anchor is here. Travel here to inspect it.",
       "emptyMiningIsPublicUnlessAnotherClaim": "Empty · mining is public unless another claim is active.",
@@ -1167,7 +1180,7 @@
         "$fn": "e=>`Supports the ${e===\"Veyra\"?\"Veyran\":\"Directorate\"} network.`"
       },
       "surveyDescription": {
-        "$fn": "e=>`${wt(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
+        "$fn": "e=>`${$t(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
       },
       "addsGenericRefiningAtNormalStationSpeed": "Transforms this Storage Outpost into a Refining Outpost.",
       "addsFiveSharedPrintingLanes": "Adds five shared printing lanes.",
@@ -1209,6 +1222,7 @@
       "siteToBeSelected": " · Site to be selected",
       "projectStatusIntro": "Every delivery helps its project reach completion.",
       "completedProjects": "Completed projects",
+      "loadingCompleted": "Loading completed projects…",
       "goodReplicants": "Good replicants",
       "uniqueContributors": "Unique contributors",
       "featuredProject": "Featured project",
@@ -1229,8 +1243,12 @@
       "done": "DONE"
     },
     "connectionStatus": {
+      "updatingTitle": "Update in progress",
+      "updatingMessage": "Gameplay is paused while the server updates. You’ll reconnect automatically. Updates usually take no more than a few minutes. If this takes longer, check Discord for news. You’ll find the link in the in-game menu.",
+      "maintenanceTitle": "Maintenance in progress",
+      "maintenanceMessage": "Gameplay is paused for maintenance. You’ll reconnect automatically.",
       "interruptedTitle": "Connection interrupted",
-      "interruptedMessage": "We can’t connect to the server. Your internet connection may be interrupted, or the server may be updating or experiencing issues. Please wait while we reconnect automatically.",
+      "interruptedMessage": "A server update or maintenance may be in progress. Your internet connection may also have dropped. We’ll reconnect you automatically.",
       "progressSafe": "Your progress is safe. No work has been lost.",
       "dismiss": "OK",
       "showActivePlayers": "Show active players",
@@ -1259,6 +1277,9 @@
       "noPlayersVisible": "No players visible."
     },
     "coordinatePopover": {
+      "recenter": {
+        "$fn": "e=>`Center map on selected tile ${e}`"
+      },
       "selectedCoordinate": {
         "$fn": "e=>`Selected coordinate ${e}`"
       },
@@ -1319,14 +1340,15 @@
       }
     },
     "display": {
+      "lastVisitedNever": "Last visited: Never",
       "lastVisitedLessThanAnHourAgo": "Last visited: less than an hour ago",
       "day": "day",
       "hour": "hour",
       "lastVisitedAgo": {
-        "$fn": "(e,t,a)=>`Last visited: ${e} ${t}${a} ago`"
+        "$fn": "(e,t,n)=>`Last visited: ${e} ${t}${n} ago`"
       },
       "hMS": {
-        "$fn": "(e,t,a)=>`${e}h ${t}m ${a}s`"
+        "$fn": "(e,t,n)=>`${e}h ${t}m ${n}s`"
       },
       "mS": {
         "$fn": "(e,t)=>`${e}m ${t}s`"
@@ -1338,25 +1360,25 @@
     "fabricationDescription": {
       "t4DroneBayPerks": " Supports Auto Launch when mining starts and manual dispatch of partial loads.",
       "bee": {
-        "$fn": "(e,t,a,s,o)=>`T4 mining drone for Swarmkeeper I. Mines ${e} at ${t} m³/s and returns to the carrier to unload. Base cargo ${a} m³ · Base travel time ${s} seconds per distance. Flight uses ${o}% of one full Nuclear Fuel Cartridge per distance per Bee, drawn from the carrier’s Fuel slots. Mining uses no fuel.`"
+        "$fn": "(e,t,n,s,r)=>`T4 mining drone for Swarmkeeper I. Mines ${e} at ${t} m³/s and returns to the carrier to unload. Base cargo ${n} m³ · Base travel time ${s} seconds per distance. Flight uses ${r}% of one full Nuclear Fuel Cartridge per distance per Bee, drawn from the carrier’s Fuel slots. Mining uses no fuel.`"
       },
       "tMiningLaserMinesAtMS": {
-        "$fn": "(e,t,a,s)=>`T${e} mining laser · Mines ${t} at ${a} m³/s. Requires a T${s} or higher ship.`"
+        "$fn": "(e,t,n,s)=>`T${e} mining laser · Mines ${t} at ${n} m³/s. Requires a T${s} or higher ship.`"
       },
       "tEngineMovesYourShipAtSeconds": {
-        "$fn": "(e,t,a)=>`T${e} engine · Moves your ship at ${t} seconds per distance. Requires a T${a} or higher ship.`"
+        "$fn": "(e,t,n)=>`T${e} engine · Moves your ship at ${t} seconds per distance. Requires a T${n} or higher ship.`"
       },
       "tCargoExpansion": {
         "$fn": "e=>`T${e} Cargo Expansion · Fits one Utility Slot on a matching-tier ship. Each fitted expansion adds 100% of base cargo slot depth and 50% of base travel time.`"
       },
       "tDroneBayHoldsHaulingDroneRequires": {
-        "$fn": "(e,t,a,s)=>`T${e} drone bay · Holds ${t} hauling drone${a}. Requires a T${s} or higher ship and accepts drones up to the bay’s tier.`"
+        "$fn": "(e,t,n,s)=>`T${e} drone bay · Holds ${t} hauling drone${n}. Requires a T${s} or higher ship and accepts drones up to the bay’s tier.`"
       },
       "tHaulingDroneAutomaticallyDeliversFullLoads": {
-        "$fn": "(e,t,a,s,o,l)=>`T${e} hauling drone · Automatically delivers full loads of raw ore or Ice from your ship to a station and returns. Cargo ${t} m³ · ${a} seconds per distance · Fuel tank ${s} m³ · Uses ${o} m³ Fuel per distance. Requires a T${l} or higher drone bay and ship.`"
+        "$fn": "(e,t,n,s,r,l)=>`T${e} hauling drone · Automatically delivers full loads of raw ore or Ice from your ship to a station and returns. Cargo ${t} m³ · ${n} seconds per distance · Fuel tank ${s} m³ · Uses ${r} m³ Fuel per distance. Requires a T${l} or higher drone bay and ship.`"
       },
       "surveysTilesWithinATileRadiusWhile": {
-        "$fn": "(e,t,a)=>`Surveys tiles within a radius of ${e} distance while fueled. Holds ${t} Nuclear Fuel Cartridges · Each powers it for ${a} hours. One deployed Radar per player; cannot be recovered.`"
+        "$fn": "(e,t,n)=>`Surveys tiles within a radius of ${e} distance while fueled. Holds ${t} Nuclear Fuel Cartridges · Each powers it for ${n} hours. One deployed Radar per player; cannot be recovered.`"
       },
       "whileFueledReservesNewAsteroidMiningFor": {
         "$fn": "(e,t)=>`While fueled, reserves new asteroid mining for you and invited players and pauses asteroid expiry. Fuel tank ${e} m³ · Uses ${t} m³ Fuel/hour. One deployed Anchor per player; can be recovered and reused.`"
@@ -1430,11 +1452,68 @@
       "dragEquipmentToStationStorageOrSelect": "Drag equipment to station storage, or select it then its destination.",
       "integratedDrivePrefix": "Integrated drive · "
     },
+    "factionSelection": {
+      "choose": "Choose faction",
+      "checking": "Checking username…",
+      "title": "Choose your faction",
+      "introduction": "Your faction determines your home, ship and contracts.",
+      "tabs": "Starting faction",
+      "description": {
+        "Directorate": "A network of industrial stations built by miners, haulers and shipbuilders.",
+        "Veyra": "An independent civilization known for its alloy foundries and adaptable mining ships."
+      },
+      "perk": {
+        "Directorate": "Carry more ore between trips to the refinery.",
+        "Veyra": "Fit two utility modules at the same time."
+      },
+      "change": "You can change factions later by moving home. You can fly ships from either faction.",
+      "home": {
+        "$fn": "e=>`${e} Station`"
+      },
+      "contracts": {
+        "$fn": "e=>`You’ll take contracts at ${e} full stations. You can change factions later by moving home.`"
+      },
+      "ship": "Starter ship",
+      "capacity": "Cargo capacity",
+      "utility": "Utility",
+      "slots": {
+        "$fn": "e=>`${e} ${e===1?\"slot\":\"slots\"}`"
+      },
+      "mounts": "1 mining laser · 1 engine · 1 drone bay mount",
+      "fittings": "Your ship comes with an Iron mining laser and an engine fitted.",
+      "details": "View details",
+      "detailsLabel": {
+        "$fn": "e=>`View ${e} details`"
+      },
+      "join": {
+        "$fn": "e=>`Join ${Gc(e)}?`"
+      },
+      "creating": "Creating account…",
+      "confirm": "Confirm",
+      "back": "Back to faction selection",
+      "registration": "Back to registration",
+      "help": "What are utility modules?",
+      "modules": "Utility modules",
+      "upgrades": {
+        "$fn": "(e,t)=>t===1?`The ${e} starts with one empty utility slot. Fit one optional upgrade at a time.`:`The ${e} starts with two empty utility slots. Fit one optional upgrade in each slot to combine their benefits.`"
+      },
+      "examples": "These three modules are good starting choices. You’ll find more utility modules as you play.",
+      "radar": "Automatically reveals the eight tiles around your ship as you travel.",
+      "collector": "Dust Collector",
+      "dust": "Stop in an asteroid dust cloud to collect ore. You can run the collector alongside your mining laser, but they share power.",
+      "expansion": "Cargo Expansion",
+      "expand": {
+        "$fn": "([e,t,n],s)=>`One expansion raises your capacity from ${e} to ${t} m³.${n?` Two give you ${n} m³.`:\"\"} Each expansion adds ${s}% of your base travel time.`"
+      },
+      "close": "Close"
+    },
     "main": {
       "productionRequestFailed": "Production order could not be verified by the server. Apologies, please try again.",
       "invalidProductionRequest": "Choose a new request for different production orders.",
       "connecting": "Connecting",
       "ignoredInvalidMmoSocketEvent": "Ignored invalid MMO socket event.",
+      "maintenance": "Maintenance",
+      "updating": "Updating",
       "reconnecting": "Reconnecting",
       "sessionExpiredChooseAName": "Session expired. Choose a name.",
       "accessKeyNotRecognizedOnThisServer": "Access key not recognized on this server. Check the key and try again.",
@@ -1443,7 +1522,6 @@
       "enterTheGrid": "Enter the grid",
       "chooseANameToStartOrUse": "Choose a name to start, or use your access key to return.",
       "displayName": "DISPLAY NAME",
-      "enterWorld": "ENTER WORLD",
       "pasteAccessKey": "Log in with Access Key",
       "copyYourAccessKeyFromThePlayer": "Copy your access key from the player page to play the same account on another computer connected to this server. Keep it secret: anyone with the key can access your account, and both computers stay signed in.",
       "accessKey": "ACCESS KEY",
@@ -1460,7 +1538,7 @@
         "$fn": "(e,t)=>`, ${e} stationary player${t}`"
       },
       "coordinate": {
-        "$fn": "(e,t,a,s,o,l,c,d)=>`Coordinate ${e}${t}${a}${s}${o}${l}${c}${d}`"
+        "$fn": "(e,t,n,s,r,l,c,u)=>`Coordinate ${e}${t}${n}${s}${r}${l}${c}${u}`"
       },
       "openSpaceStationAt00": "Open space station at (0, 0)",
       "openSpaceStation": "Open space station",
@@ -1501,6 +1579,16 @@
       "here": "here"
     },
     "mapView": {
+      "travelHere": "Travel here",
+      "measureDistance": "Measure distance",
+      "stationServices": {
+        "regular": "Ore refining",
+        "alloy": "Alloy refining",
+        "storage": "Storage rental",
+        "radar": "Radar access"
+      },
+      "dataSaver": "DATA SAVER ACTIVE",
+      "worldPaused": "Your activities continue as usual. World updates are paused to save bandwidth. Move the mouse or tap to resume.",
       "updateAvailable": "UPDATE AVAILABLE",
       "updateRequired": "A new version is required. Refresh to update.",
       "coordinateMap": "Coordinate map",
@@ -1520,7 +1608,7 @@
       "dismiss": {
         "$fn": "e=>`Dismiss ${e}`"
       },
-      "releaseVersion": "v0.9.1-1",
+      "releaseVersion": "v0.10.0",
       "findShip": "FIND SHIP",
       "highlightAsteroidsByRawMaterial": "Highlight asteroids by raw material",
       "allMaterials": "All materials",
@@ -1548,6 +1636,8 @@
     },
     "marketProductPicker": {
       "allProducts": "All products",
+      "availableInStorage": "Available in storage",
+      "emptyStorage": "No tradable items in this station’s storage.",
       "chooseAProduct": "Choose a product",
       "products": {
         "$fn": "e=>`${e} products`"
@@ -1564,7 +1654,7 @@
     },
     "marketSelection": {
       "alloys": "Alloys",
-      "nonAlloys": "Non-alloys",
+      "other": "Other",
       "refinedMaterials": "Refined materials",
       "machinedProducts": "Machined products",
       "printedComponents": "Printed components"
@@ -1648,7 +1738,7 @@
       "personalCoordinateDiscoveryRadius": "Personal coordinate discovery · radius ",
       "noDiscoveryXp": " · no discovery XP.",
       "cartridgeSlotsOccupiedRemaining": {
-        "$fn": "(e,t,a)=>`${e} / ${t} cartridge slots occupied · ${a} remaining`"
+        "$fn": "(e,t,n)=>`${e} / ${t} cartridge slots occupied · ${n} remaining`"
       },
       "emptyAddFuelCartridgesToResumeDiscovery": "Empty · add Nuclear Fuel Cartridges to resume discovery.",
       "addFuelCartridges": "ADD NUCLEAR FUEL CARTRIDGES",
@@ -1691,7 +1781,7 @@
         "$fn": "e=>`${e} of`"
       },
       "haveInYourStationInventory": {
-        "$fn": "(e,t,a)=>`Have ${e} ${t} ${a} in your station inventory.`"
+        "$fn": "(e,t,n)=>`Have ${e} ${t} ${n} in your station inventory.`"
       }
     },
     "shipOperations": {
@@ -1746,7 +1836,7 @@
       "selectOre": "Select ore",
       "allOres": "All",
       "droneOreHelp": "Drones pick up full loads while your ship is stopped at an asteroid. All picks the last eligible ore in cargo slot order. Drones take the last matching stacks first and average their ore quality.",
-      "droneFuelHelp": "Each departure needs enough fuel for the round trip. Drones refuel automatically on installation, departure and arrival. Return trips always finish safely.",
+      "droneFuelHelp": "Changing fuel affects future refills only. Each departure needs enough fuel for the round trip. Drones refuel automatically on installation, departure and arrival. Return trips always finish safely.",
       "haulingShipsHaveNoDroneBaySlot": "Hauling ships have no Drone Bay slot.",
       "equipADroneBayAtAStation": "Equip a Drone Bay at a station.",
       "droneBaySlot": {
@@ -1754,7 +1844,7 @@
       },
       "emptyDroneBaySlot": "Empty Drone Bay slot",
       "droneFuelOfCubicMeters": {
-        "$fn": "(e,t,a)=>`Drone ${e} Fuel: ${t} of ${a} cubic meters`"
+        "$fn": "(e,t,n)=>`Drone ${e} Fuel: ${t} of ${n} cubic meters`"
       },
       "droneCargo": {
         "$fn": "(e,t)=>`Drone ${e} cargo: ${t}`"
@@ -1789,17 +1879,16 @@
       "noDockedShips": "You have no completed ships docked at this station.",
       "swapShip": "Fly",
       "shipConstructionProject": "SHIP CONSTRUCTION PROJECT",
-      "oneActiveShipProjectPerPlayerAt": "You can build one ship, shuttle or deployable at a time at this shipyard.",
+      "oneActiveShipProjectPerPlayerAt": "You can build one ship, shuttle, deployable or container at a time at this shipyard.",
       "label1ShipOutput": "1 ship output",
       "allResourcesDeliveredConstructionIsUnderwayAnd": "All resources delivered. Construction is underway.",
       "cancelProject": "CANCEL PROJECT",
       "cancelProjectWarning": {
-        "$fn": "e=>`Cancel ${e}? You lose all delivered inputs and any fees paid.`"
+        "$fn": "(e,t)=>`Cancel ${e}? You can withdraw delivered materials at this station.${t?\" Your fee is refunded immediately.\":\"\"}`"
       },
-      "copySourceReleased": "Your original is released intact. You receive no blueprint.",
+      "copySourceReleased": "Your original is released intact once no materials remain. You receive no copy.",
       "keepProject": "KEEP PROJECT",
       "cargoSlots": " cargo slots · ",
-      "mEachT": " m³ each · T",
       "equipment": " equipment ·",
       "daysConstruction": " days construction",
       "start": "START ",
@@ -2036,6 +2125,14 @@
     },
     "stationPages": {
       "readyToDeliver": "Ready to deliver",
+      "contractPickupHint": "Free up station storage to collect your remaining reward. This contract slot stays reserved until collected.",
+      "collectContractReward": {
+        "$fn": "e=>`Collect ${e}`"
+      },
+      "contractPickupLocation": {
+        "$fn": "(e,t)=>`Collect at (${e}, ${t})`"
+      },
+      "contractCompleted": "Completed",
       "contractDeliveryInstructions": "Each contract lists the goods it needs and the rewards it offers. Click a reward to claim it.",
       "mineARawMaterialOnceToUnlock": "Mining unlocks requests for refined goods and products made from their ingredients. Uranium and Uranium components are never requested.",
       "factionIsReviewingStationReserves": {
@@ -2071,6 +2168,11 @@
       "addRefining": "ADD REFINING",
       "addPrint": "ADD PRINT",
       "addFabrication": "ADD FABRICATION",
+      "productionTabs": "Production",
+      "productionQueue": {
+        "$fn": "e=>`Queue (${e})`"
+      },
+      "newJob": "New job",
       "refiningQueue": "REFINING QUEUE",
       "fuel": "Liquid Hydrogen",
       "queueRefining": "QUEUE REFINING",
@@ -2094,7 +2196,7 @@
       "noResults": "No stored items match your filters.",
       "loadingFavorites": "Loading favorites…",
       "item": {
-        "$fn": "(e,t,a)=>`${e}: ${t} ${a}`"
+        "$fn": "(e,t,n)=>`${e}: ${t} ${n}`"
       }
     },
     "stationsDirectory": {
@@ -2181,7 +2283,7 @@
       "shipEngine": "Ship Engine",
       "flyingSpeed": "Flying speed",
       "sharedMiningRate": {
-        "$fn": "(e,t,a)=>`${e} m³/s (${t}% speed; power shared by ${a} lasers).`"
+        "$fn": "(e,t,n)=>`${e} m³/s (${t}% speed; power shared by ${n} lasers).`"
       },
       "shipCargoUsed": "Ship cargo used"
     },
@@ -2448,21 +2550,21 @@
     },
     "notificationCopy": {
       "commissionOpened": {
-        "$fn": "(e,t,a,s)=>De`${wt(e)} has opened a manufacturing commission at ${t} ${a}. Pilots fulfilling production requests will receive a ${s}% bonus.`"
+        "$fn": "(e,t,n,s)=>Pe`${$t(e)} has opened a manufacturing commission at ${t} ${n}. Pilots fulfilling production requests will receive a ${s}% bonus.`"
       },
       "commissionCompleted": {
-        "$fn": "(e,t,a)=>De`${wt(e)}’s manufacturing commission at ${t} ${a} has concluded. Production orders already queued will still receive their full rewards.`"
+        "$fn": "(e,t,n)=>Pe`${$t(e)}’s manufacturing commission at ${t} ${n} has concluded. Production orders already queued will still receive their full rewards.`"
       },
       "directorateProjectClosed": "Directorate Project Closed",
       "projectClosures": [
         {
-          "$fn": "e=>De`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
+          "$fn": "e=>Pe`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
         },
         {
-          "$fn": "e=>De`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
+          "$fn": "e=>Pe`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
         },
         {
-          "$fn": "e=>De`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
+          "$fn": "e=>Pe`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
         }
       ],
       "buildAFullStation": "Build a full station",
@@ -2486,94 +2588,94 @@
       "stationFuelResupply": "Fuel Resupply",
       "projectOrders": [
         {
-          "$fn": "(e,t)=>De`${wt(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
         },
         {
-          "$fn": "(e,t)=>De`By order of ${tm(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
+          "$fn": "(e,t)=>Pe`By order of ${Gc(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
         },
         {
-          "$fn": "(e,t)=>De`Your next contribution has been selected by ${tm(t)}: ${e}. The burden of choice has been removed.`"
+          "$fn": "(e,t)=>Pe`Your next contribution has been selected by ${Gc(t)}: ${e}. The burden of choice has been removed.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
         },
         {
-          "$fn": "(e,t)=>De`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
+          "$fn": "(e,t)=>Pe`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
         },
         {
-          "$fn": "(e,t)=>De`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
+          "$fn": "(e,t)=>Pe`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
         }
       ],
       "projectCompletions": [
         {
-          "$fn": "(e,t)=>De`${wt(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
         },
         {
-          "$fn": "(e,t)=>De`By authority of ${tm(t)}, ${e} is complete. Your collective compliance has been recorded.`"
+          "$fn": "(e,t)=>Pe`By authority of ${Gc(t)}, ${e} is complete. Your collective compliance has been recorded.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
         },
         {
-          "$fn": "(e,t)=>De`Completion certified: ${e}. ${wt(t)} acknowledges this satisfactory execution of its plans.`"
+          "$fn": "(e,t)=>Pe`Completion certified: ${e}. ${$t(t)} acknowledges this satisfactory execution of its plans.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
         },
         {
-          "$fn": "(e,t)=>De`Mission accomplished for ${tm(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
+          "$fn": "(e,t)=>Pe`Mission accomplished for ${Gc(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
         },
         {
-          "$fn": "(e,t)=>De`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
+          "$fn": "(e,t)=>Pe`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
         },
         {
-          "$fn": "(e,t)=>De`Thanks to your deliveries, ${e} is complete. ${wt(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
+          "$fn": "(e,t)=>Pe`Thanks to your deliveries, ${e} is complete. ${$t(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
         },
         {
-          "$fn": "(e,t)=>De`${wt(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
+          "$fn": "(e,t)=>Pe`${$t(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
         }
       ],
       "directorateProject": "Directorate project",
       "at": {
-        "$fn": "(e,t,a,s=`(${t}, ${a})`)=>De`${e} at ${s}`"
+        "$fn": "(e,t,n,s=`(${t}, ${n})`)=>Pe`${e} at ${s}`"
       },
       "contributor": "contributor",
       "contributors": "contributors",
       "commendsLeadingContributors": {
-        "$fn": "(e,t,a)=>` ${wt(e)} commends its leading ${t}: ${a}. Their service sets the required standard.`"
+        "$fn": "(e,t,n)=>` ${$t(e)} commends its leading ${t}: ${n}. Their service sets the required standard.`"
       },
       "surveyResultsWithinTenUnitsHaveBeen": {
-        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${wt(e)} approves of your curiosity now that it has been authorized.`"
+        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${$t(e)} approves of your curiosity now that it has been authorized.`"
       },
       "skillLevelUp": "Skill Level Up",
       "congratulationsYourSkillReachedLevel": {
@@ -2583,7 +2685,7 @@
       "shipConstruction": "Ship construction",
       "stationJobComplete": "Station Job Complete",
       "completeReadyToCollectAt": {
-        "$fn": "(e,t,a,s,o,l,c,d=`(${l}, ${c})`)=>De`${e} complete: ${t}${a} ${s} ready to collect at ${o} ${d}.`"
+        "$fn": "(e,t,n,s,r,l,c,u=`(${l}, ${c})`)=>Pe`${e} complete: ${t}${n} ${s} ready to collect at ${r} ${u}.`"
       },
       "marketTradeCompleted": "Market Trade Completed",
       "bought": "Bought",
@@ -2592,7 +2694,7 @@
         "$fn": "(e,t)=>`${e} (${t}% quality)`"
       },
       "atCAt": {
-        "$fn": "(e,t,a,s,o,l,c,d,m=`(${c}, ${d})`)=>De`${e} ${t}${a} ${s} at ${o}c/${l} at ${m}.`"
+        "$fn": "(e,t,n,s,r,l,c,u,f=`(${c}, ${u})`)=>Pe`${e} ${t}${n} ${s} at ${r}c/${l} at ${f}.`"
       },
       "projectComplete": {
         "$fn": "e=>`${e} Project Complete`"
@@ -2676,6 +2778,7 @@
         "$fn": "e=>`Drone Operator capacity: ${e} hauling drones.`"
       },
       "miningShip": "Delver",
+      "buscadorDescription": "A Veyran mining ship with two utility slots and two fewer cargo slots than the same-tier Delver.",
       "delverDescription": "A basic mining ship that can equip one mining laser of your choice.",
       "atlasDescription": "A cargo hauler with three utility slots. Fit Cargo Expansions to carry more in each cargo slot.",
       "specializedAtlasDescription": {
@@ -2684,7 +2787,7 @@
       "wayfarerDescription": "A single-seat ship for personal travel. Its built-in drive runs without fuel cartridges. It has no cargo hold.",
       "dartDescription": "A light mining ship with an integrated engine, one 50 m³ cargo slot and one mining laser mount. The Dart can be packaged.",
       "veinseeker": "Veinseeker",
-      "swarmkeeperDescription": "A mining carrier with a bay for two Bees. Fabricate and install them separately, then deploy them to mine asteroids and bring ore back to your ship. Each Bee can work a different asteroid while you pilot the carrier nearby.",
+      "swarmkeeperDescription": "A mining carrier with a bay for two Bees. Fabricate and install them separately, then deploy them to mine asteroids and bring ore back to your ship. Each Bee can work a different asteroid while you pilot nearby. Each slot holds its full volume of ore or Ice. For all other cargo, capacity is 40% of the slot volume after Cargo Expansion and Cargo Management bonuses.",
       "pioneerDescription": "A heavy transport for building and expanding player bases. Its dedicated cradle carries one module at a time. Deploy a station to establish a base, then bring additional modules to expand it.",
       "tenderDescription": "A reusable refueling shuttle. Launch it from a station to deliver up to five fuel cartridges to your active ship. It returns to the launch station with any cartridges your ship could not accept.",
       "veinseekerDescription": "A mining ship with two unpowered laser mounts. Run one laser at full speed or mine two deposits at once with each laser at half speed.",
@@ -2699,7 +2802,7 @@
         "$fn": "e=>`T${e} Nuclear Powered Engine`"
       },
       "fuelEngineDescription": {
-        "$fn": "(e,t,a,s)=>`Consumes ${a}% of a ${s} per distance: ${e} s/distance fueled, ${t} s/distance without fuel. Slows down when fuel runs out.`"
+        "$fn": "(e,t,n,s)=>`Consumes ${n}% of a ${s} per distance: ${e} s/distance fueled, ${t} s/distance without fuel. Slows down when fuel runs out.`"
       },
       "tEngine": {
         "$fn": "(e,t)=>`T${e} Engine ${t}`"
@@ -2786,10 +2889,12 @@
       "acknowledgeOrders": "ACKNOWLEDGE ORDERS",
       "retryTransmission": "RETRY",
       "transmissionFailedRetryToRecordYourOrders": "Could not save tutorial progress. Try again.",
-      "welcomeReplicant": "Welcome, replicant",
-      "youHaveBeenChosenToServeThe": "The Directorate has assigned you your first mining vessel.\n\nAutomate your operation with drones, manufacture equipment, trade with other players and help build stations across the galaxy.\n\nMining, travel and production continue while you’re offline.\n\nFirst assignment\nFulfill an Iron contract for the Directorate and earn your first credits.",
+      "welcomeReplicant": "Welcome to the Directorate",
+      "welcomeVeyra": "Welcome to Veyra",
+      "veyraAssignment": "You’ve been assigned your first mining vessel, the Buscador I.\n\nMine asteroids, automate your operation with drones, manufacture equipment and help expand Veyra’s presence among the stars.\n\nFirst assignment\nFulfill an Iron contract for Veyra and earn your first credits.",
+      "youHaveBeenChosenToServeThe": "The Directorate has assigned you your first mining vessel, the Delver I.\n\nAutomate your operation with drones, manufacture equipment, trade with other players and help build stations across the galaxy.\n\nMining, travel and production continue while you’re offline.\n\nFirst assignment\nFulfill an Iron contract for the Directorate and earn your first credits.",
       "overviewTitle": "Your first contract",
-      "overviewText": "Open Contracts at your home station and inspect the highlighted request. The Directorate needs refined Iron.",
+      "overviewText": "Open Contracts at your home station and inspect the highlighted request. {factionName} needs refined Iron.",
       "locateIron": "Find Iron",
       "theDirectorateIsSurveyingTheAreaAround": "Travel to an asteroid with Iron so you can start mining.\n\nSearching near {stationName} for an Iron deposit. Your destination will appear here.",
       "theDirectorateHasRevealedAnIronDeposit": "Travel to an asteroid with Iron so you can start mining.\n\nIron found at ({x}, {y}).\nSelect the coordinate.\nClick TRAVEL HERE.",
@@ -2920,7 +3025,7 @@
       "collectOneProductTypeAtATime": "Collect one product type at a time.",
       "enterAValidCollectionQuantity": "Enter a valid collection quantity.",
       "stationStorageIsFullCollectedRemainReady": {
-        "$fn": "(e,t,a)=>`Station storage is full. Collected ${e} ${t}; ${a} remain ready to collect.`"
+        "$fn": "(e,t,n)=>`Station storage is full. Collected ${e} ${t}; ${n} remain ready to collect.`"
       }
     },
     "notifications": {
@@ -3119,6 +3224,10 @@
       "chooseWayfarer": "Choose one of your Wayfarers or Darts."
     },
     "store": {
+      "chooseFaction": "Choose the Directorate or Veyra.",
+      "noStartingStation": {
+        "$fn": "e=>`No active ${e} station is available. Choose another faction or try again later.`"
+      },
       "chooseAValidAsteroid": "Choose a valid asteroid.",
       "shipHasNoMiningLaserEquipped": "Ship has no mining laser equipped.",
       "shipLaserCannotMineThisMaterial": "Ship laser cannot mine this material.",

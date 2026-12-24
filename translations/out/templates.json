@@ -546,8 +546,8 @@
   },
   {
     "id": "client.shipOperations.cancelProjectWarning",
-    "re": "Cancel (.+?)\\? You lose all delivered inputs and any fees paid\\.",
-    "to": "取消 $1？你将失去所有已交付的投入物资，以及已支付的费用。"
+    "re": "Cancel (.+?)\\? You can withdraw delivered materials at this station\\.(?: Your fee is refunded immediately\\.)?",
+    "to": "取消 $1？你可以在本空间站取回已交付的材料。费用将立即退还。"
   },
   {
     "id": "shared.market.priceExceedsListingLimit",
@@ -2001,5 +2001,70 @@
       1,
       2
     ]
+  },
+  {
+    "id": "client.factionSelection.contracts",
+    "re": "You’ll take contracts at (.+?) full stations\\. You can change factions later by moving home\\.",
+    "to": "你将在$1的满编空间站承接合同。之后可通过迁移母港更换阵营。"
+  },
+  {
+    "id": "client.factionSelection.slots",
+    "re": "^([\\d,.]+) slots?$",
+    "to": "$1 个槽位"
+  },
+  {
+    "id": "client.factionSelection.detailsLabel",
+    "re": "View (.+?) details",
+    "to": "查看$1详情"
+  },
+  {
+    "id": "client.factionSelection.join",
+    "re": "^Join (.+?)\\?$",
+    "to": "加入$1？"
+  },
+  {
+    "id": "client.factionSelection.upgrades.1",
+    "re": "The (.+?) starts with one empty utility slot\\. Fit one optional upgrade at a time\\.",
+    "to": "$1 初始带有 1 个空功能槽，一次可装备 1 个可选升级模块。"
+  },
+  {
+    "id": "client.factionSelection.upgrades.2",
+    "re": "The (.+?) starts with two empty utility slots\\. Fit one optional upgrade in each slot to combine their benefits\\.",
+    "to": "$1 初始带有 2 个空功能槽，每个槽位各可装备 1 个可选升级模块，效果可叠加。"
+  },
+  {
+    "id": "client.factionSelection.expand.two",
+    "re": "One expansion raises your capacity from ([\\d,.]+) to ([\\d,.]+) m³\\. Two give you ([\\d,.]+) m³\\. Each expansion adds ([\\d,.]+)% of your base travel time\\.",
+    "to": "一次扩容可将容量从 $1 m³ 提升至 $2 m³；两次扩容可达 $3 m³。每次扩容会使基础航行时间增加 $4%。"
+  },
+  {
+    "id": "client.factionSelection.expand.one",
+    "re": "One expansion raises your capacity from ([\\d,.]+) to ([\\d,.]+) m³\\. Each expansion adds ([\\d,.]+)% of your base travel time\\.",
+    "to": "一次扩容可将容量从 $1 m³ 提升至 $2 m³。每次扩容会使基础航行时间增加 $3%。"
+  },
+  {
+    "id": "client.stationPages.productionQueue",
+    "re": "^Queue \\((\\d+)\\)$",
+    "to": "队列（$1）"
+  },
+  {
+    "id": "client.stationPages.collectContractReward",
+    "re": "^Collect (.+?)$",
+    "to": "领取$1"
+  },
+  {
+    "id": "client.stationPages.contractPickupLocation",
+    "re": "^Collect at \\((-?\\d+, -?\\d+)\\)$",
+    "to": "在 ($1) 领取"
+  },
+  {
+    "id": "server.store.noStartingStation",
+    "re": "No active (.+?) station is available\\. Choose another faction or try again later\\.",
+    "to": "当前没有可用的$1空间站。请选择其他阵营或稍后重试。"
+  },
+  {
+    "id": "client.coordinatePopover.recenter",
+    "re": "^Center map on selected tile (.+?)$",
+    "to": "将地图居中至所选格子 $1"
   }
 ]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 220">
+  <title>Wayfarer concept 1 — Needle</title>
+  <path fill="#d7eee0" fill-rule="evenodd" d="
+    M0 94 12 85h10v50H12L0 126Z
+    M30 76h40v68H42l-12-12Z
+    M78 23h11v44H78Z
+    M97 16h30l63 52h-58L97 42Z
+    M78 153h11v44H78Z
+    M97 178l35-26h58l-63 52H97Z
+    M78 76h91v68H78Z
+    M177 76l21-16h40l88 39 18 11-18 11-88 39h-40l-21-16Z
+    M103 87h35v8h-35Z
+    M103 125h35v8h-35Z
+    M211 80h25l32 14h-57Z
+    M211 126h57l-32 14h-25Z
+    M295 102l22 8-22 8Z
+  "/>
+</svg>

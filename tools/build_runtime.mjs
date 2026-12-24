@@ -1,5 +1,5 @@
 import fs from 'node:fs'; import path from 'node:path'; import { parse } from 'node-html-parser';
-const VERSION='1.0.7';
+const VERSION='1.1.0';
 const readJSON=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const dict={}; const conflicts=[]; let dictFiles=0;
 for(let i=1;i<=14;i++){const f=`translations/out/ui-${String(i).padStart(2,'0')}.zh.json`; if(!fs.existsSync(f))continue; dictFiles++; const obj=readJSON(f); for(const [k,v] of Object.entries(obj)){if(typeof v!=='string'||!v.trim())continue; if(dict[k]&&dict[k]!==v)conflicts.push({key:k,old:dict[k],next:v,file:f}); dict[k]=v;}}
@@ -29,8 +29,8 @@ if(fs.existsSync('translations/out/templates.json')){const r=readJSON('translati
 }
 const loreOrig=readJSON('translations/source/lore.json'); const loreZh=fs.existsSync('translations/out/lore.zh.json')?readJSON('translations/out/lore.zh.json'):{};
 const eventOrig=readJSON('translations/source/event.json'); const eventZh=fs.existsSync('translations/out/event.zh.json')?readJSON('translations/out/event.zh.json'):{};
-const newsList=[]; for(let i=1;i<=10;i++){const f=`translations/source/news/news-${String(i).padStart(2,'0')}.json`; if(fs.existsSync(f))newsList.push(...readJSON(f));}
-const newsZh={}; for(let i=1;i<=10;i++){const f=`translations/out/news/news-${String(i).padStart(2,'0')}.zh.json`; if(fs.existsSync(f)){const o=readJSON(f); Object.assign(newsZh,Array.isArray(o)?Object.fromEntries(o.map(x=>[x.id,x])):o);}}
+const newsList=[]; for(let i=1;i<=11;i++){const f=`translations/source/news/news-${String(i).padStart(2,'0')}.json`; if(fs.existsSync(f))newsList.push(...readJSON(f));}
+const newsZh={}; for(let i=1;i<=11;i++){const f=`translations/out/news/news-${String(i).padStart(2,'0')}.zh.json`; if(fs.existsSync(f)){const o=readJSON(f); Object.assign(newsZh,Array.isArray(o)?Object.fromEntries(o.map(x=>[x.id,x])):o);}}
 // Plain titles participate in the ordinary text dictionary as a fallback.
 for(const p of loreOrig){const z=loreZh[p.id]; if(z){if(typeof z==='string'){if(z)dict[p.title]=z;}else{if(z.title)dict[p.title]=z.title;if(z.html)dict[p.html]=z.html;}}}
 if(eventZh){if(eventZh.name)dict[eventOrig.name]=eventZh.name;if(eventZh.html)dict[eventOrig.html]=eventZh.html;}
@@ -48,7 +48,7 @@ if(eventZh&&eventZh.html)addBlockRules(eventOrig.html,eventZh.html,'event');
 for(const a of newsList){const z=newsZh[a.id]; if(z&&z.html)addBlockRules(a.html,z.html,a.id);}
 const core=fs.readFileSync('src/engine-core.js','utf8');
 const envBase={version:VERSION,dict,rules,blockRules,htmlBlocks};
-const wikiMap={}; if(fs.existsSync('translations/wiki-guides.zh.json')){for(const g of readJSON('translations/wiki-guides.zh.json')){if(g.id&&g.htmlZh)wikiMap[g.id]={title:g.titleZh||g.title,html:g.htmlZh};}}
+const wikiMap={}; if(fs.existsSync('translations/wiki-guides.zh.json')){for(const g of readJSON('translations/wiki-guides.zh.json')){if(g.title&&g.titleZh&&g.title!==g.titleZh){if(dict[g.title]&&dict[g.title]!==g.titleZh)conflicts.push({key:g.title,old:dict[g.title],next:g.titleZh,file:'wiki-guides.zh.json'});dict[g.title]=g.titleZh;}if(g.id&&g.htmlZh)wikiMap[g.id]={title:g.titleZh||g.title,html:g.htmlZh};}}
 fs.mkdirSync('dist',{recursive:true});
 const localScript='/* Orefarer ZH runtime '+VERSION+' — local mirror */\n(function(){\n'+core+'\nwindow.__orefarerZH = installOrefarerZH({win:window,pageWin:window,doc:document,mirrored:true,version:'+JSON.stringify(VERSION)+',dict:'+JSON.stringify(dict)+',rules:'+JSON.stringify(rules)+',blockRules:'+JSON.stringify(blockRules)+',htmlBlocks:'+JSON.stringify(htmlBlocks)+',wikiMap:'+JSON.stringify(wikiMap)+'});\n})();\n';
 fs.writeFileSync('dist/orefarer-zh.js',localScript);
