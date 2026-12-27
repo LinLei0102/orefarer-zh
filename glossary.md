@@ -118,6 +118,12 @@
 | Station Expansion Overhaul / Works / Industrial Complex | 空间站扩建重做 / 加工厂 / 工业综合体 | 0.10 公告术语 |
 | Starter ship / Choose your faction | 初始飞船 / 选择你的阵营 | v0.10.0 开局界面 |
 | New job / Completed / Production Queue | 添加制造 / 已完成 / 制造队列 | v0.10.0 生产页 |
+| Upgrade existing ship / Upgrade existing container | 升级现有飞船 / 升级现有容器 | v0.10.1 船坞升级 |
+| Upgrade returns / Additional returns | 升级返还 / 额外返还 | v0.10.1 拆解/升级回收 |
+| Storage Unit I–IV | 存储单元 I–IV | v0.10.1 容器型号 |
+| Daily task streak bonus | 每日任务连胜奖励 | v0.10.1 通知 |
+| Use numeric keypad for station jobs | 空间站作业使用数字键盘 | v0.10.1 通用设置 |
+| Search goods / No goods match your search. | 搜索货物 / 没有符合搜索条件的货物。 | v0.10.1 穿梭机装货 |
 
 ## 4. 标点与排版规范
 - 使用简体中文全角标点：逗号 `，`、句号 `。`、冒号 `：`、分号 `；`、问号 `？`、感叹号 `！`；括号按中文习惯用 `（）`，但数字坐标 `(x, y)` 内的半角括号与逗号可保留，避免破坏模板。
@@ -141,3 +147,4 @@
 - Engine changes（指后台/运行引擎）→ 底层改动，避免与飞船引擎混淆。
 - v0.9.x 新增术语：Tuning → 调校；crystal → 晶体（Iron Crystal → 铁晶体、Engine Crystal → 引擎晶体、crystal hold → 晶体舱）；Wayfarer Bay → 远行者舱；Manufacturing commission → 制造委托；Milestone → 里程碑；Production → 生产；matching crystals → 对应晶体。稀有度 Normal / Uncommon / Rare / Exceptional / Epic → 普通 / 优良 / 稀有 / 卓越 / 史诗。
 - v0.10.0 新增术语：Veyran Native Citizens → 维拉原住民公民；Buscador / Buscador I → 搜寻者 / 搜寻者 I；Dust / Asteroid Dust / Dust Collector → 尘埃 / 小行星尘埃 / 尘埃收集器；Container → 容器；Ore Purifier → 矿石净化器；Cargo Expansion → 货舱扩容；Utility Slot → 功能槽；Directorate Gold / Veyra Green → 管理局金 / 维拉绿；First Light 2027 → 2027 首光庆典；Celebration Drone → 庆典无人机；Measure distance → 测量距离；Station Expansion Overhaul / Works / Industrial Complex → 空间站扩建重做 / 加工厂 / 工业综合体。
+- v0.10.1 新增术语：Upgrade existing ship / Upgrade existing container → 升级现有飞船 / 升级现有容器；Upgrade returns / Additional returns → 升级返还 / 额外返还；Storage Unit I–IV → 存储单元 I–IV；Daily task streak bonus → 每日任务连胜奖励；Use numeric keypad for station jobs → 空间站作业使用数字键盘；Search goods → 搜索货物；Scrap container → 拆解容器。

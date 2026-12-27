@@ -280,6 +280,26 @@
 - **实屏证据**：[v110-main-zh.png](screenshots/v110-main-zh.png)、[v110-station-zh.png](screenshots/v110-station-zh.png)、[v110-news-010-zh.png](screenshots/v110-news-010-zh.png)、[v110-wiki-zh.png](screenshots/v110-wiki-zh.png)。
 - **产物与三处一致性（v1.1.0）**：`dist/orefarer-zh.user.js` 1,335,733 字节、SHA-256 `d604ecdc4f57f8242536898d1e6013d5afe035b1402774f9b2d2ad343ceef294`；`dist/orefarer-zh.js` 1,334,416 字节、SHA-256 `66deaf489b868fc064becde172de2efa4993bb9aef12b8e316a958592059715e`。发布提交 `5f9701903fa0d4f686a5b60d7ab7e93ae946f649` 已推送 GitHub `main`；远端 `dist/orefarer-zh.user.js` 的 Git blob SHA `9796ffa0020aa6a39e6bb29f4a9711e90510b233` 与本地 `git hash-object` 一致；GitHub raw 与 ScriptCat 直装脚本回读 SHA-256 均与本地一致；ScriptCat 条目 `9643` 公开接口回读版本 `1.1.0`、状态 1、公开、非预发布。
 
+### 4.14 v1.2.0 跟版上游 v0.10.1 与 503 连接问题排查（2026-12-27）
+
+- **玩家侧 503 排查**：用户反馈更新后本人可玩、其他玩家控制台出现 `/api/session/assignment` 503 且卡在「正在连接」（截图页脚显示旧版 v0.9.1）。用全新访客会话 + 手机视口（412×915）+ 成品脚本在真实原站复跑：`/api/session/assignment` 200、`/api/news` 200、实时 (95) 正常连接、全中文。汉化脚本不调用也不拦截任何游戏 API，503 来自上游会话分配服务的瞬时故障或旧会话/旧缓存客户端；本地镜像增加幂等 GET 对上游 503 的最多 4 次重试。另发现 v0.10.1 压缩变量由 `uv` 改为 `cv`，`local-server.mjs` 改为按变量名正则重写所有 `const <var>="https://api.orefarer.space"` 为 `location.origin`，消除 `api.orefarer.space` 直连导致的 CORS 报错。
+- **上游变更**：入口切换为 `/assets/index-DqeyM8h1.js`、`/assets/index-CG6LU5HI.css`；静态镜像刷新为 **188 个文件、20,258,486 字节**，188 项全部 200，旧哈希资源已清理；新增 0.10.1 补丁公告（共 28 篇新闻）。
+- **语料与规则**：运行态词典 2,094 叶（新增 2、删除 0、改动 29，其中 28 项为压缩变量名改写，可见文案变化仅 `releaseVersion`、`ship_constructor` 技能说明与 `scrapHandler` 天赋说明）；bundle 候选 6,129 条（新增 46、删除 11）；`manual-overrides.json` 983→1,010 条、`templates.json` 412→416 条、`src/rules-extra.json` 251→253 条；新增 `src/engine-core.js` 升级面板同级文本节点 DOM 上下文规则；收紧 `client.requestTracking.m2` 通用 m³ 规则并修正 `extra.qtyM3` 负向先行，避免吞掉「已返还」句型；补 `extra.storageUnitTier` 与 `extra.m3Returned`。
+- **叙事**：`news-12`《0.10.1 Patch Notes》全文中译（飞船与容器升级、采矿/货舱/无人机、移动端），标签结构对拍 0 差异；维基 18 篇与知识库 2 篇无改动。
+- **构建统计（v1.2.0）**：dictFiles 14、dictEntries 4,029、rules 686、placeholderRules 17（placeholderMisses 0）、blockRules 773、htmlBlocks 777、wikiGuides 18、dictConflicts 0、blockConflicts 4（已知良性）、loreTranslated 2、newsTranslated 28、eventTranslated true。
+- **核心回归**：
+  | 检查 | 结果 |
+  |---|---|
+  | `test_v101_translations.mjs`（新增 39 例 v0.10.1 专项，含 6 组同级文本节点 DOM 夹具） | **39/39，failed 0，pageErrors 0** |
+  | `test_v010_translations.mjs`、`test_v091_translations.mjs`、`test_select_values.mjs` | **61/61**；**61/61**；**9/9**（连续 3 次稳定） |
+  | `test_update_checker.mjs`（期望 1.2.0） | **39/39** |
+  | `test_v0811_translations.mjs`、`test_v0810_translations.mjs`、`test_v0811_dom.mjs` | **32/32**；**31/31**；**30/30** |
+  | `qa_translations.mjs`、`validate_narrative.mjs` | duplicates 0，leftoverLatin 仅白名单；lore 2 / news 28 / event true，errors 0 |
+  | `verify_switching.mjs`、`audit_local.mjs`、`audit_player_tabs.mjs`、`audit_panels.mjs header/tools`、`recon/v101/audit_v101.mjs` | 中英往返通过；主界面/玩家四页签/顶栏与工具/空间站 10 面板巡检 0 错误 |
+- **上游已知缺陷（非汉化引起）**：在 v0.10.1 原版英文界面点击「SHIP DETAILS / 飞船详情」会触发游戏 bundle 自身 `TypeError: Cannot read properties of null (reading 'self')` 并清空页面；已用不带汉化脚本的 `orefarer-zh-lang=en` 复现确认，因此 `audit_deep.mjs` 的 `ship-details` 项不计为汉化回归错误。
+- **实屏证据**：[v120-main-zh.png](screenshots/v120-main-zh.png)、[v120-shipyard-zh.png](screenshots/v120-shipyard-zh.png)、[v120-news-0101-zh.png](screenshots/v120-news-0101-zh.png)、[v120-wiki-zh.png](screenshots/v120-wiki-zh.png)。
+- **产物与三处一致性（v1.2.0）**：`dist/orefarer-zh.user.js` 1,356,375 字节、SHA-256 `c94cd14b205a1054e7d6aebab352ac529161d498cead9c18188f330d189eca62`；`dist/orefarer-zh.js` 1,355,058 字节、SHA-256 `79b48794ad9c8adbdcebd5cc3a6621b80223a90bcd2c45bd22f967625a211924`。发布提交 `5d112a8`（`feat: follow upstream v0.10.1 and harden proxy (v1.2.0)`）已推送 GitHub `main`；远端 `dist/orefarer-zh.user.js` Git blob SHA `f6beaf50242b43fa84f6e7f6c3de76b9802520b9` 与本地 `git hash-object` 一致，远端 Git 对象内容与 ScriptCat 直装脚本回读 SHA-256 均与本地一致；ScriptCat 条目 `9643` 公开接口回读版本 `1.2.0`、状态 1、公开稳定版。
+
 ## 5. 验收清单
 
 - [x] 原版静态基线完整：119 个 200 文件 + MD5/SHA-256 清单，源文件未被改写。
@@ -294,6 +314,7 @@
 - [x] v0.8.11 跟版完成：119 文件全量刷新；采矿激光器标准/合金、无动力/有动力整句通过专项 **32/32**；更新公告真实 DOM 与中英往返 **30/30**；v0.8.10 富文本回归 **31/31** 与 **3/3** 变体保持通过。
 - [x] v0.9.1 跟版完成：135 文件全量刷新（6,537,164 字节）；0.9.0/0.9.1 公告 26 篇对拍 0 差异；维基 16 篇全量中文渲染；v0.9.1 新界面专项 **61/61**（v1.0.7 补漏后）；调校/生产页实屏残留清零。
 - [x] v0.10.0 跟版完成：188 文件全量刷新（20,229,205 字节）；API/WS 分流与 `X-Player-Instance` 代理适配；0.10 公告与 0.9.1 补充段落共 27 篇对拍 0 差异；维基 18 篇全量中文渲染且侧栏标题入词典；v0.10.0 专项 **61/61**、空间站 10 面板巡检 0 错误；1.1.0 成品三处哈希一致、ScriptCat 同步 1.1.0。
+- [x] v0.10.1 跟版完成：188 文件全量刷新（20,258,486 字节）；API 变量改名自动重写与上游 503 重试；0.10.1 公告共 28 篇对拍 0 差异；v0.10.1 专项 **39/39**、空间站 10 面板巡检 0 错误；1.2.0 成品三处哈希一致、ScriptCat 同步 1.2.0。
 - [x] 残余英文经白名单分类后，待处理界面漏翻 0。
 - [x] 玩家名、自定义飞船名、聊天、评论按用户数据保留；模板只在已知型号/字段上翻译。
 - [x] 本地设置面板中英切换与油猴菜单/`Alt+L` 往返均通过。
@@ -309,3 +330,4 @@
 - 维基指南重渲染后自动词条链接可能少于英文版，不影响阅读与操作。
 - 维护期从 bundle 静态扫出的内联模板候选中，管理后台专用文案（如封禁、遥测、管理员改名）不在玩家端交付范围；玩家可见的已纳入的新规则以 `report/feedback-log.md` 台账为准。
 - 运行时词典 diff 只发现 `p` 树的变化；生成器把多个已翻译的函数或内联模板首尾拼接时仍可能漏出整段英文。排查须同时看实机原串、生成器分支与静态字符串差异，不能以「两个子句各自有译文」或「词典键无新增」判定无漏翻。
+- v0.10.1 原版英文界面「SHIP DETAILS / 飞船详情」存在游戏 bundle 自身崩溃（`Cannot read properties of null (reading 'self')`），非汉化覆盖层引起；客户端遇到上游 `/api/session/assignment` 503 时请等待或刷新，本地镜像已对该接口做 503 幂等重试。
