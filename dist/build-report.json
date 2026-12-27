@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "dictFiles": 14,
-  "dictEntries": 3999,
-  "rules": 680,
+  "dictEntries": 4029,
+  "rules": 686,
   "placeholderRules": 17,
   "placeholderMisses": 0,
-  "blockRules": 754,
-  "htmlBlocks": 758,
+  "blockRules": 773,
+  "htmlBlocks": 777,
   "wikiGuides": 18,
   "dictConflicts": 0,
   "blockConflicts": 4,
   "loreTranslated": 2,
-  "newsTranslated": 27,
+  "newsTranslated": 28,
   "eventTranslated": true
 }

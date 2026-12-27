@@ -1951,7 +1951,7 @@
   },
   {
     "id": "client.requestTracking.m2",
-    "re": "(.+?) m³ (.+?)",
+    "re": "(.+?) m³ (?!returned\\b)(.+?)",
     "to": "$1 m³ $2"
   },
   {
@@ -2066,5 +2066,34 @@
     "id": "client.coordinatePopover.recenter",
     "re": "^Center map on selected tile (.+?)$",
     "to": "将地图居中至所选格子 $1"
+  },
+  {
+    "id": "shared.notificationCopy.dailyStreak",
+    "re": "You earned (\\d+) bonus Silver Coins for completing all daily tasks (\\d+) days in a row\\.",
+    "to": "连续 $2 天完成全部每日任务，额外获得 $1 银币。"
+  },
+  {
+    "id": "client.shipyard.upgradeMissing",
+    "re": "You don't have an existing (.+?) available to upgrade\\.",
+    "to": "你没有可供升级的现有$1。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "client.shipyard.upgradePlaceContainer",
+    "re": "Place a packaged (.+?) in station storage to upgrade it\\.",
+    "to": "将打包后的$1 放入空间站仓库即可升级。",
+    "tr": [
+      1
+    ]
+  },
+  {
+    "id": "client.shipyard.upgradeDockShip",
+    "re": "Dock an empty, inactive (.+?) here to upgrade it\\.",
+    "to": "将一艘空载且停泊中的$1 停靠在此处即可升级。",
+    "tr": [
+      1
+    ]
   }
 ]

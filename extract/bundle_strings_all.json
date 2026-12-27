@@ -1,10 +1,10 @@
 {
-  "file": "recon/v100/index-B2ozkpcE.js",
-  "totalOccurrences": 25493,
-  "unique": 10196,
+  "file": "recon/v101/index-DqeyM8h1.js",
+  "totalOccurrences": 25728,
+  "unique": 10333,
   "strings": [
     {
-      "value": "/assets/canvas-line-chart-Cs3DVQ5Z.js",
+      "value": "/assets/canvas-line-chart-Cr6ZF8wL.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "value": "/assets/mobile-launch-DmXxJvWa.js",
+      "value": "/assets/mobile-launch-BbqNzrmU.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "value": "/assets/mobile-push-BKStIAyf.js",
+      "value": "/assets/mobile-push-VOfUvzcy.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -229,10 +229,10 @@
     },
     {
       "value": "",
-      "count": 2080,
+      "count": 2085,
       "kinds": {
-        "string": 811,
-        "template": 1269
+        "string": 815,
+        "template": 1270
       },
       "locs": [
         2,
@@ -403,9 +403,9 @@
     },
     {
       "value": "iron",
-      "count": 56,
+      "count": 55,
       "kinds": {
-        "string": 56
+        "string": 55
       },
       "locs": [
         2,
@@ -462,9 +462,9 @@
     },
     {
       "value": "refined",
-      "count": 86,
+      "count": 87,
       "kinds": {
-        "string": 86
+        "string": 87
       },
       "locs": [
         2,
@@ -535,9 +535,9 @@
     },
     {
       "value": "tin",
-      "count": 8,
+      "count": 7,
       "kinds": {
-        "string": 8
+        "string": 7
       },
       "locs": [
         2,
@@ -571,9 +571,9 @@
     },
     {
       "value": "nickel",
-      "count": 9,
+      "count": 8,
       "kinds": {
-        "string": 9
+        "string": 8
       },
       "locs": [
         2,
@@ -780,9 +780,9 @@
     },
     {
       "value": "boomerang",
-      "count": 25,
+      "count": 26,
       "kinds": {
-        "string": 25
+        "string": 26
       },
       "locs": [
         2,
@@ -825,9 +825,9 @@
     },
     {
       "value": "ship",
-      "count": 138,
+      "count": 151,
       "kinds": {
-        "string": 138
+        "string": 151
       },
       "locs": [
         2,
@@ -851,9 +851,9 @@
     },
     {
       "value": "station",
-      "count": 121,
+      "count": 129,
       "kinds": {
-        "string": 121
+        "string": 129
       },
       "locs": [
         2,
@@ -968,10 +968,10 @@
     },
     {
       "value": " ",
-      "count": 313,
+      "count": 315,
       "kinds": {
         "template": 108,
-        "string": 205
+        "string": 207
       },
       "locs": [
         2,
@@ -993,18 +993,6 @@
       ]
     },
     {
-      "value": "fueled_",
-      "count": 3,
-      "kinds": {
-        "string": 3
-      },
-      "locs": [
-        2,
-        106,
-        106
-      ]
-    },
-    {
       "value": "Directorate",
       "count": 28,
       "kinds": {
@@ -1021,16 +1009,16 @@
     },
     {
       "value": "printed",
-      "count": 224,
+      "count": 226,
       "kinds": {
-        "string": 224
+        "string": 226
       },
       "locs": [
         2,
         2,
         2,
+        2,
         98,
-        106,
         106
       ]
     },
@@ -1066,9 +1054,9 @@
     },
     {
       "value": "Veyra",
-      "count": 31,
+      "count": 57,
       "kinds": {
-        "string": 31
+        "string": 57
       },
       "locs": [
         2,
@@ -1243,10 +1231,10 @@
     },
     {
       "value": " · ",
-      "count": 100,
+      "count": 102,
       "kinds": {
-        "template": 50,
-        "string": 50
+        "template": 51,
+        "string": 51
       },
       "locs": [
         2,
@@ -1459,9 +1447,9 @@
     },
     {
       "value": ", ",
-      "count": 73,
+      "count": 74,
       "kinds": {
-        "template": 36,
+        "template": 37,
         "string": 37
       },
       "locs": [
@@ -1475,9 +1463,9 @@
     },
     {
       "value": ")",
-      "count": 53,
+      "count": 55,
       "kinds": {
-        "template": 34,
+        "template": 36,
         "string": 19
       },
       "locs": [
@@ -2831,10 +2819,10 @@
     },
     {
       "value": ".",
-      "count": 51,
+      "count": 52,
       "kinds": {
         "template": 30,
-        "string": 21
+        "string": 22
       },
       "locs": [
         2,
@@ -3468,6 +3456,16 @@
     },
     {
       "value": "Show stars",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "Use numeric keypad for station jobs",
       "count": 1,
       "kinds": {
         "string": 1
@@ -4905,9 +4903,9 @@
     },
     {
       "value": " m³",
-      "count": 38,
+      "count": 39,
       "kinds": {
-        "string": 30,
+        "string": 31,
         "template": 8
       },
       "locs": [
@@ -6024,9 +6022,9 @@
     },
     {
       "value": "Project",
-      "count": 10,
+      "count": 11,
       "kinds": {
-        "string": 10
+        "string": 11
       },
       "locs": [
         2,
@@ -8923,9 +8921,9 @@
     },
     {
       "value": "1",
-      "count": 30,
+      "count": 29,
       "kinds": {
-        "string": 30
+        "string": 29
       },
       "locs": [
         2,
@@ -13175,7 +13173,7 @@
       ]
     },
     {
-      "value": "v0.10.0",
+      "value": "v0.10.1",
       "count": 1,
       "kinds": {
         "string": 1
@@ -14099,7 +14097,7 @@
       ]
     },
     {
-      "value": "Build ships and infrastructure, scrap ships, and create blueprints.",
+      "value": "Build ships and infrastructure, scrap ships and packaged containers, and create blueprints.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -18549,7 +18547,7 @@
       ]
     },
     {
-      "value": "+1 percentage point of ship scrapping recovery per rank, from 30% up to 75%. The recovery percentage is also the chance to recover its blueprint.",
+      "value": "+1 percentage point of material recovery per rank when scrapping or upgrading ships and containers, from 30% up to 75%. This is also the chance to recover the original blueprint.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -19478,6 +19476,46 @@
       "count": 1,
       "kinds": {
         "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "Daily task streak bonus",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "You earned ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": " bonus Silver Coins for completing all daily tasks ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": " days in a row.",
+      "count": 1,
+      "kinds": {
+        "template": 1
       },
       "locs": [
         2
@@ -20527,9 +20565,9 @@
     },
     {
       "value": " (",
-      "count": 25,
+      "count": 27,
       "kinds": {
-        "template": 16,
+        "template": 18,
         "string": 9
       },
       "locs": [
@@ -25193,9 +25231,9 @@
     },
     {
       "value": ":",
-      "count": 69,
+      "count": 70,
       "kinds": {
-        "string": 26,
+        "string": 27,
         "template": 43
       },
       "locs": [
@@ -25375,9 +25413,9 @@
     },
     {
       "value": "delivery_drone",
-      "count": 11,
+      "count": 12,
       "kinds": {
-        "string": 11
+        "string": 12
       },
       "locs": [
         98,
@@ -26276,9 +26314,9 @@
     },
     {
       "value": "p",
-      "count": 480,
+      "count": 487,
       "kinds": {
-        "string": 480
+        "string": 487
       },
       "locs": [
         98,
@@ -26383,9 +26421,9 @@
     },
     {
       "value": "Enter",
-      "count": 18,
+      "count": 19,
       "kinds": {
-        "string": 18
+        "string": 19
       },
       "locs": [
         98,
@@ -26472,9 +26510,9 @@
     },
     {
       "value": "splitStack",
-      "count": 9,
+      "count": 10,
       "kinds": {
-        "string": 9
+        "string": 10
       },
       "locs": [
         98,
@@ -27243,9 +27281,9 @@
     },
     {
       "value": "input",
-      "count": 77,
+      "count": 79,
       "kinds": {
-        "string": 77
+        "string": 79
       },
       "locs": [
         105,
@@ -27258,9 +27296,9 @@
     },
     {
       "value": "checkbox",
-      "count": 16,
+      "count": 17,
       "kinds": {
-        "string": 16
+        "string": 17
       },
       "locs": [
         105,
@@ -29122,9 +29160,9 @@
     },
     {
       "value": "select",
-      "count": 66,
+      "count": 67,
       "kinds": {
-        "string": 66
+        "string": 67
       },
       "locs": [
         105,
@@ -29854,9 +29892,9 @@
     },
     {
       "value": "div",
-      "count": 568,
+      "count": 571,
       "kinds": {
-        "string": 568
+        "string": 571
       },
       "locs": [
         105,
@@ -29928,24 +29966,24 @@
     },
     {
       "value": "text",
-      "count": 14,
+      "count": 15,
       "kinds": {
-        "string": 14
+        "string": 15
       },
       "locs": [
         105,
         105,
         106,
         106,
-        107,
+        106,
         107
       ]
     },
     {
       "value": "search",
-      "count": 13,
+      "count": 14,
       "kinds": {
-        "string": 13
+        "string": 14
       },
       "locs": [
         105,
@@ -31815,13 +31853,15 @@
     },
     {
       "value": "beforeinput",
-      "count": 2,
+      "count": 4,
       "kinds": {
-        "string": 2
+        "string": 4
       },
       "locs": [
         105,
-        106
+        106,
+        109,
+        109
       ]
     },
     {
@@ -32555,9 +32595,9 @@
     },
     {
       "value": "span",
-      "count": 366,
+      "count": 367,
       "kinds": {
-        "string": 366
+        "string": 367
       },
       "locs": [
         106,
@@ -32917,9 +32957,9 @@
     },
     {
       "value": "option",
-      "count": 101,
+      "count": 103,
       "kinds": {
-        "string": 101
+        "string": 103
       },
       "locs": [
         106,
@@ -34126,9 +34166,9 @@
     },
     {
       "value": ",",
-      "count": 115,
+      "count": 116,
       "kinds": {
-        "string": 17,
+        "string": 18,
         "template": 98
       },
       "locs": [
@@ -34231,7 +34271,7 @@
       ]
     },
     {
-      "value": "0.8.1998",
+      "value": "0.8.2017",
       "count": 1,
       "kinds": {
         "string": 1
@@ -34596,9 +34636,9 @@
     },
     {
       "value": "engine",
-      "count": 35,
+      "count": 33,
       "kinds": {
-        "string": 35
+        "string": 33
       },
       "locs": [
         106,
@@ -34611,9 +34651,9 @@
     },
     {
       "value": "drone_bay",
-      "count": 17,
+      "count": 16,
       "kinds": {
-        "string": 17
+        "string": 16
       },
       "locs": [
         106,
@@ -34826,21 +34866,24 @@
     },
     {
       "value": "iron_mining_laser",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "template": 1
+        "template": 1,
+        "string": 1
       },
       "locs": [
+        106,
         106
       ]
     },
     {
       "value": "engine_t1_2",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        106,
         106
       ]
     },
@@ -35007,23 +35050,21 @@
     },
     {
       "value": "engine_t",
-      "count": 2,
+      "count": 1,
       "kinds": {
-        "template": 2
+        "template": 1
       },
       "locs": [
-        106,
         106
       ]
     },
     {
       "value": "_2",
-      "count": 2,
+      "count": 1,
       "kinds": {
-        "template": 2
+        "template": 1
       },
       "locs": [
-        106,
         106
       ]
     },
@@ -35039,12 +35080,11 @@
     },
     {
       "value": "wayfarer_bay_t",
-      "count": 2,
+      "count": 1,
       "kinds": {
-        "template": 2
+        "template": 1
       },
       "locs": [
-        106,
         106
       ]
     },
@@ -35138,28 +35178,25 @@
     },
     {
       "value": "cargo_expansion_t",
-      "count": 2,
+      "count": 1,
       "kinds": {
-        "template": 2
+        "template": 1
       },
       "locs": [
-        106,
         106
       ]
     },
     {
       "value": "cargo_expansion",
-      "count": 7,
+      "count": 4,
       "kinds": {
-        "string": 7
+        "string": 4
       },
       "locs": [
         106,
         106,
         106,
-        106,
-        106,
-        106
+        107
       ]
     },
     {
@@ -35287,11 +35324,12 @@
     },
     {
       "value": "dust_collector",
-      "count": 5,
+      "count": 6,
       "kinds": {
-        "string": 5
+        "string": 6
       },
       "locs": [
+        106,
         106,
         106,
         106,
@@ -35332,13 +35370,12 @@
     },
     {
       "value": "_t4",
-      "count": 3,
+      "count": 2,
       "kinds": {
         "template": 1,
-        "string": 2
+        "string": 1
       },
       "locs": [
-        106,
         106,
         106
       ]
@@ -36093,11 +36130,13 @@
     },
     {
       "value": "container",
-      "count": 3,
+      "count": 5,
       "kinds": {
-        "string": 3
+        "string": 5
       },
       "locs": [
+        106,
+        106,
         106,
         106,
         107
@@ -36195,16 +36234,6 @@
     },
     {
       "value": ")$",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        106
-      ]
-    },
-    {
-      "value": "Invalid Ore Purifier remainder",
       "count": 1,
       "kinds": {
         "string": 1
@@ -36713,9 +36742,9 @@
     },
     {
       "value": "fabricate",
-      "count": 23,
+      "count": 24,
       "kinds": {
-        "string": 23
+        "string": 24
       },
       "locs": [
         106,
@@ -36797,76 +36826,997 @@
       ]
     },
     {
-      "value": "steel_frame",
+      "value": "Invalid Ore Purifier remainder",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "iron_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "copper_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silicon_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "carbon_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silver_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "gold_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "uranium_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "tin_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "nickel_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "steel_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_steel_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "bronze_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "cupronickel_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "invar_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silicarb_bee",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "dust_collector_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "dust_collector_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "dust_collector_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_steel_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_titanium_steel_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_bronze_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_cupronickel_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_invar_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_silicarb_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "copper_mining_laser",
+      "count": 4,
+      "kinds": {
+        "string": 4
+      },
+      "locs": [
+        106,
+        106,
+        109,
+        109
+      ]
+    },
+    {
+      "value": "silicon_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "carbon_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silver_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "gold_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "uranium_mining_laser",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "iron_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "copper_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silicon_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "carbon_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silver_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "gold_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "uranium_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "tin_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "nickel_mining_laser_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "iron_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "copper_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silicon_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "carbon_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silver_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "gold_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "uranium_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "tin_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "nickel_mining_laser_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "cargo_expansion_t1",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "cargo_expansion_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "cargo_expansion_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "cargo_expansion_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "auxiliary_fuel_tank_t1",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "auxiliary_fuel_tank_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "auxiliary_fuel_tank_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "auxiliary_fuel_tank_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "engine_t2_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "engine_t3_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "drone_bay_t1_1",
       "count": 2,
       "kinds": {
         "string": 2
       },
       "locs": [
         106,
+        109
+      ]
+    },
+    {
+      "value": "drone_bay_t1_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         106
       ]
     },
     {
-      "value": "titanium_steel_frame",
-      "count": 3,
+      "value": "drone_bay_t2_1",
+      "count": 1,
       "kinds": {
-        "string": 3
+        "string": 1
       },
       "locs": [
-        106,
-        106,
         106
       ]
     },
     {
-      "value": "structural_frame",
-      "count": 5,
+      "value": "drone_bay_t2_2",
+      "count": 1,
       "kinds": {
-        "string": 5
+        "string": 1
       },
       "locs": [
-        106,
-        106,
-        106,
+        106
+      ]
+    },
+    {
+      "value": "drone_bay_t3_1",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "drone_bay_t3_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "hauling_drone_t1_capacity",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
         106,
         109
       ]
     },
     {
-      "value": "silver_plated_circuit_board",
-      "count": 3,
+      "value": "hauling_drone_t1_speed",
+      "count": 1,
       "kinds": {
-        "string": 3
+        "string": 1
       },
       "locs": [
-        106,
-        106,
         106
       ]
     },
     {
-      "value": "gold_plated_circuit_board",
-      "count": 5,
+      "value": "hauling_drone_t2_capacity",
+      "count": 1,
       "kinds": {
-        "string": 5
+        "string": 1
       },
       "locs": [
-        106,
-        106,
-        106,
-        106,
         106
       ]
     },
     {
-      "value": "circuit_board",
-      "count": 3,
+      "value": "hauling_drone_t2_speed",
+      "count": 1,
       "kinds": {
-        "string": 3
+        "string": 1
       },
       "locs": [
-        106,
+        106
+      ]
+    },
+    {
+      "value": "hauling_drone_t3_capacity",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "hauling_drone_t3_speed",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "wayfarer_bay_t1",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "wayfarer_bay_t2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "wayfarer_bay_t3",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "wayfarer_bay_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "engine_t4_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_steel_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_titanium_steel_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_bronze_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_cupronickel_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_invar_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "veyran_silicarb_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "iron_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "copper_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silicon_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "carbon_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "silver_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "gold_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "uranium_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "tin_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "nickel_mining_laser_t4",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "drone_bay_t4_1",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "drone_bay_t4_2",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "fueled_",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
         106,
         106
       ]
@@ -36895,12 +37845,11 @@
     },
     {
       "value": "silicarb_casing",
-      "count": 4,
+      "count": 3,
       "kinds": {
-        "string": 4
+        "string": 3
       },
       "locs": [
-        106,
         106,
         106,
         106
@@ -36918,12 +37867,11 @@
     },
     {
       "value": "precision_servo",
-      "count": 4,
+      "count": 3,
       "kinds": {
-        "string": 4
+        "string": 3
       },
       "locs": [
-        106,
         106,
         106,
         106
@@ -37020,7 +37968,7 @@
       ]
     },
     {
-      "value": "wiring_bundle",
+      "value": "structural_frame",
       "count": 4,
       "kinds": {
         "string": 4
@@ -37028,6 +37976,37 @@
       "locs": [
         106,
         106,
+        106,
+        109
+      ]
+    },
+    {
+      "value": "steel_frame",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "titanium_steel_frame",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "wiring_bundle",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
         106,
         106
       ]
@@ -37044,14 +38023,46 @@
       ]
     },
     {
-      "value": "heat_sink",
-      "count": 4,
+      "value": "circuit_board",
+      "count": 2,
       "kinds": {
-        "string": 4
+        "string": 2
+      },
+      "locs": [
+        106,
+        106
+      ]
+    },
+    {
+      "value": "silver_plated_circuit_board",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        106,
+        106
+      ]
+    },
+    {
+      "value": "gold_plated_circuit_board",
+      "count": 3,
+      "kinds": {
+        "string": 3
       },
       "locs": [
         106,
         106,
+        106
+      ]
+    },
+    {
+      "value": "heat_sink",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
         106,
         106
       ]
@@ -37268,32 +38279,6 @@
         106,
         106,
         109
-      ]
-    },
-    {
-      "value": "_laser_head",
-      "count": 8,
-      "kinds": {
-        "template": 3,
-        "string": 5
-      },
-      "locs": [
-        106,
-        106,
-        106,
-        106,
-        106,
-        107
-      ]
-    },
-    {
-      "value": "_t3",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        106
       ]
     },
     {
@@ -37554,6 +38539,22 @@
       },
       "locs": [
         106
+      ]
+    },
+    {
+      "value": "_laser_head",
+      "count": 6,
+      "kinds": {
+        "string": 5,
+        "template": 1
+      },
+      "locs": [
+        106,
+        106,
+        106,
+        107,
+        107,
+        107
       ]
     },
     {
@@ -39004,9 +40005,9 @@
     },
     {
       "value": "status",
-      "count": 412,
+      "count": 418,
       "kinds": {
-        "string": 412
+        "string": 418
       },
       "locs": [
         106,
@@ -39387,11 +40388,14 @@
     },
     {
       "value": "decimal",
-      "count": 1,
+      "count": 4,
       "kinds": {
-        "string": 1
+        "string": 4
       },
       "locs": [
+        106,
+        106,
+        106,
         106
       ]
     },
@@ -40014,6 +41018,114 @@
       ]
     },
     {
+      "value": " only accepts its specialized refined material and packaged ships.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "move",
+      "count": 16,
+      "kinds": {
+        "string": 16
+      },
+      "locs": [
+        106,
+        106,
+        106,
+        106,
+        106,
+        106
+      ]
+    },
+    {
+      "value": "Only unlocked, packaged containers can be transferred.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Use the container menu to move these goods.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Choose an available slot for ordinary items.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "origin",
+      "count": 6,
+      "kinds": {
+        "string": 6
+      },
+      "locs": [
+        106,
+        106,
+        107,
+        107,
+        107,
+        107
+      ]
+    },
+    {
+      "value": "destination",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "merge",
+      "count": 6,
+      "kinds": {
+        "string": 6
+      },
+      "locs": [
+        106,
+        106,
+        106,
+        106,
+        106,
+        106
+      ]
+    },
+    {
+      "value": "swap",
+      "count": 4,
+      "kinds": {
+        "string": 4
+      },
+      "locs": [
+        106,
+        106,
+        107,
+        107
+      ]
+    },
+    {
       "value": "Choose an available inventory.",
       "count": 1,
       "kinds": {
@@ -40055,6 +41167,16 @@
     },
     {
       "value": "Inventory changed. Select the items again.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Choose one stack and a storage slot.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -40191,21 +41313,6 @@
         107,
         107,
         107
-      ]
-    },
-    {
-      "value": "move",
-      "count": 15,
-      "kinds": {
-        "string": 15
-      },
-      "locs": [
-        106,
-        106,
-        106,
-        106,
-        106,
-        106
       ]
     },
     {
@@ -40920,64 +42027,6 @@
       ]
     },
     {
-      "value": " only accepts its specialized refined material and packaged ships.",
-      "count": 1,
-      "kinds": {
-        "template": 1
-      },
-      "locs": [
-        106
-      ]
-    },
-    {
-      "value": "Only unlocked, packaged containers can be transferred.",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        106
-      ]
-    },
-    {
-      "value": "Use the container menu to move these goods.",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        106
-      ]
-    },
-    {
-      "value": "merge",
-      "count": 6,
-      "kinds": {
-        "string": 6
-      },
-      "locs": [
-        106,
-        106,
-        106,
-        106,
-        106,
-        106
-      ]
-    },
-    {
-      "value": "swap",
-      "count": 4,
-      "kinds": {
-        "string": 4
-      },
-      "locs": [
-        106,
-        106,
-        107,
-        107
-      ]
-    },
-    {
       "value": "/api/station/unload",
       "count": 4,
       "kinds": {
@@ -40992,13 +42041,15 @@
     },
     {
       "value": "bulk-transfer",
-      "count": 3,
+      "count": 5,
       "kinds": {
-        "string": 3
+        "string": 5
       },
       "locs": [
         106,
         106,
+        107,
+        107,
         107
       ]
     },
@@ -41015,20 +42066,21 @@
     },
     {
       "value": "organize",
-      "count": 2,
+      "count": 3,
       "kinds": {
-        "string": 2
+        "string": 3
       },
       "locs": [
         106,
-        106
+        106,
+        107
       ]
     },
     {
       "value": "transfer",
-      "count": 6,
+      "count": 7,
       "kinds": {
-        "string": 6
+        "string": 7
       },
       "locs": [
         106,
@@ -41385,7 +42437,7 @@
       ]
     },
     {
-      "value": "./mobile-push-BKStIAyf.js",
+      "value": "./mobile-push-VOfUvzcy.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -56867,9 +57919,9 @@
     },
     {
       "value": "label",
-      "count": 106,
+      "count": 109,
       "kinds": {
-        "string": 106
+        "string": 109
       },
       "locs": [
         106,
@@ -57527,9 +58579,9 @@
     },
     {
       "value": "station-form",
-      "count": 27,
+      "count": 28,
       "kinds": {
-        "string": 27
+        "string": 28
       },
       "locs": [
         106,
@@ -58046,6 +59098,16 @@
       ]
     },
     {
+      "value": "Upgrade existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "Blueprint available",
       "count": 1,
       "kinds": {
@@ -58139,6 +59201,157 @@
       ]
     },
     {
+      "value": "shipyard-upgrade",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        106,
+        106
+      ]
+    },
+    {
+      "value": "You don't have an existing ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " available to upgrade.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Place a packaged ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " in station storage to upgrade it.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Dock an empty, inactive ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " here to upgrade it.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Source unavailable",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Upgrade an existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " to reuse materials and skip scrapping time. Scrap Handler increases the amount recovered.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " will be consumed when construction starts. Its name carries over. The selected blueprint determines the new model.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Additional returns",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "% chance to recover",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": ". Collect returns when construction finishes.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "ship-actions",
       "count": 20,
       "kinds": {
@@ -58150,6 +59363,17 @@
         106,
         107,
         107,
+        107
+      ]
+    },
+    {
+      "value": "Upgrade",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        106,
         107
       ]
     },
@@ -58176,6 +59400,28 @@
       ]
     },
     {
+      "value": "Return",
+      "count": 3,
+      "kinds": {
+        "string": 3
+      },
+      "locs": [
+        106,
+        106,
+        107
+      ]
+    },
+    {
+      "value": " m³ returned",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "project-material",
       "count": 4,
       "kinds": {
@@ -58185,6 +59431,31 @@
         106,
         106,
         106,
+        107
+      ]
+    },
+    {
+      "value": "upgrade-deduction",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "−",
+      "count": 6,
+      "kinds": {
+        "string": 6
+      },
+      "locs": [
+        106,
+        106,
+        106,
+        107,
+        107,
         107
       ]
     },
@@ -75568,20 +76839,6 @@
       ]
     },
     {
-      "value": "−",
-      "count": 5,
-      "kinds": {
-        "string": 5
-      },
-      "locs": [
-        106,
-        106,
-        107,
-        107,
-        107
-      ]
-    },
-    {
       "value": "HAPPY NEW YEAR 2027",
       "count": 1,
       "kinds": {
@@ -76285,6 +77542,16 @@
       ]
     },
     {
+      "value": "daily_streak",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "cosmetic_unlock",
       "count": 1,
       "kinds": {
@@ -76802,18 +78069,6 @@
       },
       "locs": [
         106
-      ]
-    },
-    {
-      "value": "copper_mining_laser",
-      "count": 3,
-      "kinds": {
-        "string": 3
-      },
-      "locs": [
-        106,
-        109,
-        109
       ]
     },
     {
@@ -79876,6 +81131,16 @@
       ]
     },
     {
+      "value": "(pointer: coarse)",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "autoSelectCraftingInput",
       "count": 1,
       "kinds": {
@@ -80004,6 +81269,16 @@
       },
       "locs": [
         106,
+        106
+      ]
+    },
+    {
+      "value": "stationJobKeypad",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         106
       ]
     },
@@ -81791,6 +83066,20 @@
       ]
     },
     {
+      "value": "numeric",
+      "count": 5,
+      "kinds": {
+        "string": 5
+      },
+      "locs": [
+        107,
+        107,
+        109,
+        109,
+        109
+      ]
+    },
+    {
       "value": "Recover ",
       "count": 2,
       "kinds": {
@@ -82978,6 +84267,16 @@
       "count": 1,
       "kinds": {
         "template": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "contents",
+      "count": 1,
+      "kinds": {
+        "string": 1
       },
       "locs": [
         107
@@ -86091,16 +87390,6 @@
       ]
     },
     {
-      "value": "Upgrade",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        107
-      ]
-    },
-    {
       "value": "You always keep your best roll. Each upgrade restores the full allowance.",
       "count": 1,
       "kinds": {
@@ -86830,19 +88119,6 @@
       ]
     },
     {
-      "value": "numeric",
-      "count": 4,
-      "kinds": {
-        "string": 4
-      },
-      "locs": [
-        107,
-        109,
-        109,
-        109
-      ]
-    },
-    {
       "value": "Each try takes ",
       "count": 1,
       "kinds": {
@@ -87479,12 +88755,11 @@
     },
     {
       "value": "market-table market-personal-table",
-      "count": 4,
+      "count": 3,
       "kinds": {
-        "string": 4
+        "string": 3
       },
       "locs": [
-        107,
         107,
         107,
         345
@@ -87558,6 +88833,16 @@
       "count": 1,
       "kinds": {
         "template": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "market-table market-personal-table market-deliveries-table",
+      "count": 1,
+      "kinds": {
+        "string": 1
       },
       "locs": [
         107
@@ -88749,19 +90034,6 @@
       ]
     },
     {
-      "value": "origin",
-      "count": 4,
-      "kinds": {
-        "string": 4
-      },
-      "locs": [
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
       "value": "-ore",
       "count": 2,
       "kinds": {
@@ -89655,7 +90927,37 @@
       ]
     },
     {
+      "value": "Search goods",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Item name or rarity",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
       "value": "shuttle-goods",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "No goods match your search.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -89852,11 +91154,12 @@
     },
     {
       "value": "delivery-drone-warning",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        107,
         107
       ]
     },
@@ -89977,6 +91280,16 @@
     },
     {
       "value": "shuttle-dialog",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Contributing this item will permanently remove its tuning.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -90559,16 +91872,6 @@
       ]
     },
     {
-      "value": "Return",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        107
-      ]
-    },
-    {
       "value": "Recovery: ",
       "count": 1,
       "kinds": {
@@ -90611,7 +91914,7 @@
       ]
     },
     {
-      "value": "Scrap a docked ship to recover its construction materials. Empty its cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
+      "value": "Scrap a docked ship or packaged container to recover its construction materials. Only empty ships are shown. Remove cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -90621,7 +91924,7 @@
       ]
     },
     {
-      "value": "Docked ship",
+      "value": "Docked ship or packaged container",
       "count": 1,
       "kinds": {
         "string": 1
@@ -90631,7 +91934,7 @@
       ]
     },
     {
-      "value": "No docked ships available",
+      "value": "No ships or packaged containers available",
       "count": 1,
       "kinds": {
         "string": 1
@@ -90671,6 +91974,17 @@
       ]
     },
     {
+      "value": "Scrap container",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        107,
+        107
+      ]
+    },
+    {
       "value": "Scrap ship",
       "count": 2,
       "kinds": {
@@ -90702,16 +92016,27 @@
       ]
     },
     {
-      "value": "Scrapping · ",
-      "count": 3,
+      "value": "Upgrade returns",
+      "count": 2,
       "kinds": {
-        "template": 1,
         "string": 2
       },
       "locs": [
         107,
+        345
+      ]
+    },
+    {
+      "value": "Scrapping",
+      "count": 4,
+      "kinds": {
+        "string": 4
+      },
+      "locs": [
         107,
-        107
+        107,
+        107,
+        345
       ]
     },
     {
@@ -90766,18 +92091,6 @@
       ]
     },
     {
-      "value": "Scrapping",
-      "count": 3,
-      "kinds": {
-        "string": 3
-      },
-      "locs": [
-        107,
-        107,
-        345
-      ]
-    },
-    {
       "value": "shipyard-columns",
       "count": 1,
       "kinds": {
@@ -90795,6 +92108,16 @@
       },
       "locs": [
         107,
+        107
+      ]
+    },
+    {
+      "value": "Scrapping · ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         107
       ]
     },
@@ -90842,6 +92165,36 @@
     },
     {
       "value": "SHUTTLE CONSTRUCTION PROJECT",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Upgrading ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": ". Requirements include the",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "% recovery. Construction consumes the original when work starts.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -91099,6 +92452,16 @@
       "count": 1,
       "kinds": {
         "template": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Some servers did not confirm delivery. Resending may show the message twice.",
+      "count": 1,
+      "kinds": {
+        "string": 1
       },
       "locs": [
         107
@@ -99558,7 +100921,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-Cs3DVQ5Z.js",
+      "value": "./canvas-line-chart-Cr6ZF8wL.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -100842,16 +102205,6 @@
       ]
     },
     {
-      "value": "drone_bay_t1_1",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        109
-      ]
-    },
-    {
       "value": "fitBay",
       "count": 1,
       "kinds": {
@@ -100893,16 +102246,6 @@
     },
     {
       "value": "Fabricate a hauling drone to move your ore.",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        109
-      ]
-    },
-    {
-      "value": "hauling_drone_t1_capacity",
       "count": 1,
       "kinds": {
         "string": 1
@@ -101575,6 +102918,36 @@
       },
       "locs": [
         109,
+        109
+      ]
+    },
+    {
+      "value": "insertLineBreak",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        109
+      ]
+    },
+    {
+      "value": "insertParagraph",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        109
+      ]
+    },
+    {
+      "value": "send",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
         109
       ]
     },
@@ -106448,7 +107821,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-DmXxJvWa.js",
+      "value": "./mobile-launch-BbqNzrmU.js",
       "count": 2,
       "kinds": {
         "string": 2

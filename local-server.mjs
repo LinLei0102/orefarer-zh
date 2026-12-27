@@ -21,11 +21,16 @@ async function proxyHttp(req,res){
   headers.origin=UPSTREAM; headers.referer=UPSTREAM+'/'; headers.host=new URL(UPSTREAM).host;
   let body; if(!['GET','HEAD'].includes(req.method)) body=await readBody(req);
   try {
-    // Transient connection failures to the public upstream should not abort read-only page data.
+    // Transient upstream failures (including 503 from pilot assignment) should not leave players stuck on "Connecting".
+    const idempotent=['GET','HEAD'].includes(req.method);
     let upstream;
     for(let attempt=1;;attempt++){
-      try{ upstream=await fetch(u,{method:req.method,headers,body,redirect:'manual'}); break; }
-      catch(err){ if(attempt>=3||!['GET','HEAD'].includes(req.method)) throw err; await new Promise(r=>setTimeout(r,300*attempt)); }
+      try{
+        upstream=await fetch(u,{method:req.method,headers,body,redirect:'manual'});
+        if(idempotent&&upstream.status===503&&attempt<4){await new Promise(r=>setTimeout(r,350*attempt));continue;}
+        break;
+      }
+      catch(err){ if(attempt>=3||!idempotent) throw err; await new Promise(r=>setTimeout(r,300*attempt)); }
     }
     let buf=Buffer.from(await upstream.arrayBuffer()); const ct=upstream.headers.get('content-type')||'';
     if(langFrom(req)==='zh' && req.method==='GET' && ct.includes('json') && /^\/api\/(lore|news)(\/|$)/.test(u.pathname)){
@@ -42,7 +47,7 @@ async function proxyHttp(req,res){
   }
 }
 
-function serveStatic(req,res,pathname){if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405);res.end('Method Not Allowed');return;}if(pathname==='/__zh/orefarer-zh.js'){try{const buf=fs.readFileSync(path.join(ROOT,'dist/orefarer-zh.js'));res.writeHead(200,{'content-type':'application/javascript; charset=utf-8','content-length':buf.length,'cache-control':'no-store'});res.end(buf);}catch{sendJson(res,404,{error:'Runtime not built'});}return;}let rel;try{rel=decodeURIComponent(pathname);}catch{rel=pathname;}if(rel==='/'||rel==='')rel='/index.html';const abs=path.resolve(SITE,'.'+rel);if(!abs.startsWith(SITE+path.sep)&&abs!==SITE){res.writeHead(403);res.end('Forbidden');return;}let st;try{st=fs.statSync(abs);}catch{st=null;}if(!st||!st.isFile()){sendJson(res,404,{error:'Not found in local mirror'});return;}let buf=fs.readFileSync(abs);let ct=MIME[path.extname(abs).toLowerCase()]||'application/octet-stream';if(rel==='/index.html'||rel==='/'){buf=Buffer.from(injectRuntime(buf.toString('utf8')));ct=MIME['.html'];}else if(/\.(js)$/.test(rel)&&buf.includes('https://api.orefarer.space')){buf=Buffer.from(buf.toString('utf8').replaceAll('const uv="https://api.orefarer.space"','const uv=location.origin'));}res.writeHead(200,{'content-type':ct,'content-length':buf.length,'cache-control':'no-store'});res.end(req.method==='HEAD'?undefined:buf);}
+function serveStatic(req,res,pathname){if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405);res.end('Method Not Allowed');return;}if(pathname==='/__zh/orefarer-zh.js'){try{const buf=fs.readFileSync(path.join(ROOT,'dist/orefarer-zh.js'));res.writeHead(200,{'content-type':'application/javascript; charset=utf-8','content-length':buf.length,'cache-control':'no-store'});res.end(buf);}catch{sendJson(res,404,{error:'Runtime not built'});}return;}let rel;try{rel=decodeURIComponent(pathname);}catch{rel=pathname;}if(rel==='/'||rel==='')rel='/index.html';const abs=path.resolve(SITE,'.'+rel);if(!abs.startsWith(SITE+path.sep)&&abs!==SITE){res.writeHead(403);res.end('Forbidden');return;}let st;try{st=fs.statSync(abs);}catch{st=null;}if(!st||!st.isFile()){sendJson(res,404,{error:'Not found in local mirror'});return;}let buf=fs.readFileSync(abs);let ct=MIME[path.extname(abs).toLowerCase()]||'application/octet-stream';if(rel==='/index.html'||rel==='/'){buf=Buffer.from(injectRuntime(buf.toString('utf8')));ct=MIME['.html'];}else if(/\.(js)$/.test(rel)&&buf.includes('https://api.orefarer.space')){buf=Buffer.from(buf.toString('utf8').replace(/\bconst ([A-Za-z_$][\w$]*)="https:\/\/api\.orefarer\.space"/g,'const $1=location.origin'));}res.writeHead(200,{'content-type':ct,'content-length':buf.length,'cache-control':'no-store'});res.end(req.method==='HEAD'?undefined:buf);}
 const server=http.createServer(async(req,res)=>{const u=new URL(req.url,'http://localhost');if(u.pathname.startsWith('/api/')){await proxyHttp(req,res);return;}serveStatic(req,res,u.pathname);});
 const wss=new WebSocketServer({noServer:true});
 const WS_UPSTREAM=(()=>{try{const assets=fs.readdirSync(path.join(SITE,'assets')).filter(x=>/^index-.*\.js$/.test(x));if(assets.some(x=>fs.readFileSync(path.join(SITE,'assets',x),'utf8').includes('https://api.orefarer.space')))return 'wss://api.orefarer.space/ws';}catch{}return UPSTREAM.replace(/^http/,'ws')+'/ws';})();

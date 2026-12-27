@@ -1,0 +1,134 @@
+[
+  {
+    "input": "v0.10.1",
+    "expected": "v0.10.1"
+  },
+  {
+    "input": "Use numeric keypad for station jobs",
+    "expected": "空间站作业使用数字键盘"
+  },
+  {
+    "input": "Daily task streak bonus",
+    "expected": "每日任务连胜奖励"
+  },
+  {
+    "input": "You earned 12 bonus Silver Coins for completing all daily tasks 5 days in a row.",
+    "expected": "连续 5 天完成全部每日任务，额外获得 12 银币。"
+  },
+  {
+    "input": "Upgrade returns",
+    "expected": "升级返还"
+  },
+  {
+    "input": "Additional returns",
+    "expected": "额外返还"
+  },
+  {
+    "input": "Search goods",
+    "expected": "搜索货物"
+  },
+  {
+    "input": "No goods match your search.",
+    "expected": "没有符合搜索条件的货物。"
+  },
+  {
+    "input": "Item name or rarity",
+    "expected": "物品名称或稀有度"
+  },
+  {
+    "input": "Choose an available slot for ordinary items.",
+    "expected": "为普通物品选择一个可用槽位。"
+  },
+  {
+    "input": "Choose one stack and a storage slot.",
+    "expected": "选择一组货物和一个存储槽位。"
+  },
+  {
+    "input": "Contributing this item will permanently remove its tuning.",
+    "expected": "交付该物品将永久移除其调校。"
+  },
+  {
+    "input": "Scrap container",
+    "expected": "拆解容器"
+  },
+  {
+    "input": "Scrap a docked ship or packaged container to recover its construction materials. Only empty ships are shown. Remove cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
+    "expected": "拆解停泊的飞船或打包后的容器以回收其建造材料。列表中仅显示空载飞船。请先卸下货物、燃料、可拆卸装备及搭载的飞行器，并切换当前驾驶的飞船后再拆解。"
+  },
+  {
+    "input": "Docked ship or packaged container",
+    "expected": "停泊的飞船或打包后的容器"
+  },
+  {
+    "input": "No ships or packaged containers available",
+    "expected": "没有可用的飞船或打包后的容器"
+  },
+  {
+    "input": "Source unavailable",
+    "expected": "来源不可用"
+  },
+  {
+    "input": "Upgrade existing ship",
+    "expected": "升级现有飞船"
+  },
+  {
+    "input": "Upgrade existing container",
+    "expected": "升级现有容器"
+  },
+  {
+    "input": "Build ships and infrastructure, scrap ships and packaged containers, and create blueprints.",
+    "expected": "建造飞船与基础设施、拆解飞船和打包后的容器，并制作蓝图。"
+  },
+  {
+    "input": "+1 percentage point of material recovery per rank when scrapping or upgrading ships and containers, from 30% up to 75%. This is also the chance to recover the original blueprint.",
+    "expected": "拆解或升级飞船与容器时，每级提高 1 个百分点的材料回收率，从 30% 最高至 75%。该比例同时也是找回原蓝图的概率。"
+  },
+  {
+    "input": " to reuse materials and skip scrapping time. Scrap Handler increases the amount recovered.",
+    "expected": " 可复用材料并跳过拆解耗时。废料处理员会提高可回收的材料量。"
+  },
+  {
+    "input": " will be consumed when construction starts. Its name carries over. The selected blueprint determines the new model.",
+    "expected": " 将在开工时被消耗。其自定义名称会保留；所选蓝图决定新型号。"
+  },
+  {
+    "input": "% chance to recover",
+    "expected": "% 概率回收"
+  },
+  {
+    "input": ". Collect returns when construction finishes.",
+    "expected": "。建造完成后请领取返还材料。"
+  },
+  {
+    "input": "Upgrading ",
+    "expected": "正在升级 "
+  },
+  {
+    "input": ". Requirements include the",
+    "expected": "。要求包含"
+  },
+  {
+    "input": "% recovery. Construction consumes the original when work starts.",
+    "expected": "% 回收率。开工时将消耗原物品。"
+  },
+  {
+    "input": "Iron, 12.5 m³ returned",
+    "expected": "铁，已返还 12.5 m³"
+  },
+  {
+    "input": "You don't have an existing Delver I available to upgrade.",
+    "expected": "你没有可供升级的现有掘进者 I。"
+  },
+  {
+    "input": "Place a packaged Storage Unit I in station storage to upgrade it.",
+    "expected": "将打包后的存储单元 I 放入空间站仓库即可升级。"
+  },
+  {
+    "input": "Dock an empty, inactive Delver I here to upgrade it.",
+    "expected": "将一艘空载且停泊中的掘进者 I 停靠在此处即可升级。"
+  },
+  {
+    "input": "0.10.1 Patch Notes",
+    "expected": "0.10.1 补丁说明"
+  }
+]

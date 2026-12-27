@@ -1,0 +1,10 @@
+{
+  "article": {
+    "id": "release-0-10-1",
+    "title": "0.10.1 Patch Notes",
+    "publishedAt": 1798315375000,
+    "showToPlayers": true,
+    "previewHtml": "<h1>0.10.1 Patch Notes</h1>\n<p>This patch release adds ship and container upgrades, makes Cargo Expansions cheaper to build and fixes a few issues from 0.10.</p>",
+    "html": "<h1>0.10.1 Patch Notes</h1>\n<p>This patch release adds ship and container upgrades, makes Cargo Expansions cheaper to build and fixes a few issues from 0.10.</p>\n<h2>Ship and container upgrades</h2>\n<p>You can now put your old ship, shuttle or packaged storage container towards the next tier. Choose <strong>Upgrade existing ship</strong> or <strong>Upgrade existing container</strong> when starting a build in the same family.</p>\n<p>You still need the new blueprint. Scrap Handler determines how much material you recover from the old model. Matching materials count towards the build, and you keep the custom name. Collect any leftovers under <strong>Upgrade returns</strong>.</p>\n<h2>Mining, cargo and drones</h2>\n<ul><li>Dust Collectors no longer unlock new contract materials on pickup. Refining the ore you collect still counts towards the 100 m³ unlock threshold.</li><li>T1 Cargo Expansions now need just 3 Structural Frames and 2 Hull Panels. T2 no longer needs Steel Frames and takes 12 hours to fabricate.</li><li>T4 Drone Bay 1 now holds seven drones.</li><li>You can search for goods when loading a shuttle. Cargo lists and delivery notices now show package names and variants.</li><li>Boomerangs can deliver tuned engines and lasers to personal fabrication projects. Using them in a build removes their tuning.</li></ul>\n<h2>Mobile</h2>\n<ul><li>Press Return to send a chat message.</li><li>Enable <strong>Use numeric keypad for station jobs</strong> in General settings to enter amounts with the number pad.</li></ul>"
+  }
+}

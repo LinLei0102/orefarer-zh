@@ -224,6 +224,7 @@
     "notifications": "Notifications",
     "showGrid": "Show grid",
     "showStars": "Show stars",
+    "stationJobKeypad": "Use numeric keypad for station jobs",
     "showMarketVolumeBars": "Show market volume bars",
     "showTalentReminders": "Show talent point reminders",
     "talentReminderHint": "Your name will still highlight when you earn new talent points.",
@@ -638,7 +639,7 @@
     "noCancel": "Porter is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Porter Docked",
     "arrival": {
-      "$fn": "(e,t,n,s,r=\"Porter\",l=`(${t}, ${n})`,c=\"\")=>Pe`${r} docked at ${e} ${l}${c?` and unloaded ${c}`:\"\"}.${s?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
+      "$fn": "(e,t,n,s,r=\"Porter\",l=`(${t}, ${n})`,c=\"\")=>qe`${r} docked at ${e} ${l}${c?` and unloaded ${c}`:\"\"}.${s?\" Cargo remains aboard; use Unload after making room.\":\"\"}`"
     },
     "marker": {
       "$fn": "(e,t,n=\"Porter\")=>`${e}${t?` - ${t}`:\"\"} · ${n}`"
@@ -666,14 +667,14 @@
     "noCancel": "Boomerang is reusable and cannot be repacked as a disposable drone.",
     "arrived": "Boomerang Docked",
     "arrival": {
-      "$fn": "(e,t,n,s,r=\"Boomerang\",l=`(${t}, ${n})`)=>Pe`${r} docked at ${e} ${l}.${s?\" Cargo remains aboard; use Unload.\":\"\"}`"
+      "$fn": "(e,t,n,s,r=\"Boomerang\",l=`(${t}, ${n})`)=>qe`${r} docked at ${e} ${l}.${s?\" Cargo remains aboard; use Unload.\":\"\"}`"
     },
     "returning": "Boomerang Returning",
     "delivered": {
-      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>Pe`${u} delivered ${s} m³ ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>qe`${u} delivered ${s} m³ ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
     },
     "deliveredItems": {
-      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>Pe`${u} delivered ${s} × ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
+      "$fn": "(e,t,n,s,r,l,c,u=\"Boomerang\",f=`(${t}, ${n})`)=>qe`${u} delivered ${s} × ${r} to ${e} ${f}, earning ${l} credits and ${c} standing, and is returning to its departure station.`"
     },
     "marker": {
       "$fn": "(e,t,n=\"Boomerang\")=>`${e}${t?` - ${t}`:\"\"} · ${n}`"
@@ -735,7 +736,7 @@
     "needFuel": "Station storage needs enough Fuel for this top-up.",
     "arrived": "Delivery Drone Arrived",
     "arrivedAt": {
-      "$fn": "(e,t,n,s=`(${t}, ${n})`)=>Pe`Delivery drone arrived at ${e} ${s}.`"
+      "$fn": "(e,t,n,s=`(${t}, ${n})`)=>qe`Delivery drone arrived at ${e} ${s}.`"
     },
     "delivered": {
       "$fn": "(e,t,n)=>` Unloaded ${e}${t} ${n} into your storage.`"
@@ -1180,7 +1181,7 @@
         "$fn": "e=>`Supports the ${e===\"Veyra\"?\"Veyran\":\"Directorate\"} network.`"
       },
       "surveyDescription": {
-        "$fn": "e=>`${$t(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
+        "$fn": "e=>`${qt(e)} has selected a new section of space for inspection. Deliver the survey supplies here. On completion, every contributor receives survey results within ten distance. Your curiosity has been approved in advance.`"
       },
       "addsGenericRefiningAtNormalStationSpeed": "Transforms this Storage Outpost into a Refining Outpost.",
       "addsFiveSharedPrintingLanes": "Adds five shared printing lanes.",
@@ -1486,7 +1487,7 @@
         "$fn": "e=>`View ${e} details`"
       },
       "join": {
-        "$fn": "e=>`Join ${Gc(e)}?`"
+        "$fn": "e=>`Join ${Vc(e)}?`"
       },
       "creating": "Creating account…",
       "confirm": "Confirm",
@@ -1608,7 +1609,7 @@
       "dismiss": {
         "$fn": "e=>`Dismiss ${e}`"
       },
-      "releaseVersion": "v0.10.0",
+      "releaseVersion": "v0.10.1",
       "findShip": "FIND SHIP",
       "highlightAsteroidsByRawMaterial": "Highlight asteroids by raw material",
       "allMaterials": "All materials",
@@ -1726,7 +1727,7 @@
         "printer": "Print goods. Unlocks a new tier every 10 levels.",
         "fabricator": "Fabricate components. Unlocks a new tier every 10 levels.",
         "builder": "Supply construction projects. Future game content will tie into this skill.",
-        "ship_constructor": "Build ships and infrastructure, scrap ships, and create blueprints.",
+        "ship_constructor": "Build ships and infrastructure, scrap ships and packaged containers, and create blueprints.",
         "trader": "Trade goods. Future game content will tie into this skill.",
         "drone_operator": "Operate drones. Unlocks a new tier and adds one active drone slot every 10 levels.",
         "captain": "Pilot ships. Unlocks a new tier every 10 levels.",
@@ -2393,7 +2394,7 @@
       },
       "scrapHandler": {
         "name": "Scrap Handler",
-        "description": "+1 percentage point of ship scrapping recovery per rank, from 30% up to 75%. The recovery percentage is also the chance to recover its blueprint."
+        "description": "+1 percentage point of material recovery per rank when scrapping or upgrading ships and containers, from 30% up to 75%. This is also the chance to recover the original blueprint."
       },
       "walletCapacity": {
         "name": "Wallet Capacity",
@@ -2549,22 +2550,25 @@
       "invalidNotificationCategory": "Invalid notification category."
     },
     "notificationCopy": {
+      "dailyStreak": {
+        "$fn": "(e,t)=>({title:\"Daily task streak bonus\",message:`You earned ${t} bonus Silver Coins for completing all daily tasks ${e} days in a row.`})"
+      },
       "commissionOpened": {
-        "$fn": "(e,t,n,s)=>Pe`${$t(e)} has opened a manufacturing commission at ${t} ${n}. Pilots fulfilling production requests will receive a ${s}% bonus.`"
+        "$fn": "(e,t,n,s)=>qe`${qt(e)} has opened a manufacturing commission at ${t} ${n}. Pilots fulfilling production requests will receive a ${s}% bonus.`"
       },
       "commissionCompleted": {
-        "$fn": "(e,t,n)=>Pe`${$t(e)}’s manufacturing commission at ${t} ${n} has concluded. Production orders already queued will still receive their full rewards.`"
+        "$fn": "(e,t,n)=>qe`${qt(e)}’s manufacturing commission at ${t} ${n} has concluded. Production orders already queued will still receive their full rewards.`"
       },
       "directorateProjectClosed": "Directorate Project Closed",
       "projectClosures": [
         {
-          "$fn": "e=>Pe`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
+          "$fn": "e=>qe`The Directorate has chosen not to pursue ${e}. Previous enthusiasm has been reclassified as a clerical error.`"
         },
         {
-          "$fn": "e=>Pe`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
+          "$fn": "e=>qe`By order of the Directorate, ${e} will not be pursued. Your resources have served the valuable purpose of informing this decision.`"
         },
         {
-          "$fn": "e=>Pe`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
+          "$fn": "e=>qe`The Directorate has withdrawn approval for ${e}. Please redirect your unquestioning dedication to an approved objective.`"
         }
       ],
       "buildAFullStation": "Build a full station",
@@ -2588,94 +2592,94 @@
       "stationFuelResupply": "Fuel Resupply",
       "projectOrders": [
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
+          "$fn": "(e,t)=>qe`${qt(t)} has ordered you to contribute to a new project: ${e}. Your enthusiasm has been assumed.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
+          "$fn": "(e,t)=>qe`${qt(t)} requires your contribution: ${e}. Personal plans have been deemed less important.`"
         },
         {
-          "$fn": "(e,t)=>Pe`By order of ${Gc(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
+          "$fn": "(e,t)=>qe`By order of ${Vc(t)}, report with resources: ${e}. This is your opportunity to demonstrate compliance.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
+          "$fn": "(e,t)=>qe`${qt(t)} has found a purpose for your surplus resources: ${e}. You are welcome.`"
         },
         {
-          "$fn": "(e,t)=>Pe`Your next contribution has been selected by ${Gc(t)}: ${e}. The burden of choice has been removed.`"
+          "$fn": "(e,t)=>qe`Your next contribution has been selected by ${Vc(t)}: ${e}. The burden of choice has been removed.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
+          "$fn": "(e,t)=>qe`${qt(t)} calls upon your tireless dedication: ${e}. Any reports of tiredness will be filed accordingly.`"
         },
         {
-          "$fn": "(e,t)=>Pe`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
+          "$fn": "(e,t)=>qe`A new ${t} project requires your resources: ${e}. Gratitude will be issued in the approved quantity.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
+          "$fn": "(e,t)=>qe`${qt(t)} has approved another opportunity to serve: ${e}. Please keep your relief orderly.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
+          "$fn": "(e,t)=>qe`${qt(t)} has opened ${e}. Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
+          "$fn": "(e,t)=>qe`${qt(t)} needs supplies for ${e}. Set a course, check your fuel, and help us get it done.`"
         },
         {
-          "$fn": "(e,t)=>Pe`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
+          "$fn": "(e,t)=>qe`A new ${t} project is ready: ${e}. If you’ve been looking for a useful side quest, this one pays.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
+          "$fn": "(e,t)=>qe`${qt(t)} requests deliveries for ${e}. No ancient prophecy is involved. We checked with Planning.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
+          "$fn": "(e,t)=>qe`${qt(t)} has approved ${e}. The briefing was thorough, the supply list is ready, and the final instruction was refreshingly short: ‘Make it so.’`"
         }
       ],
       "projectCompletions": [
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
+          "$fn": "(e,t)=>qe`${qt(t)} confirms completion: ${e}. The prescribed outcome has been achieved.`"
         },
         {
-          "$fn": "(e,t)=>Pe`By authority of ${Gc(t)}, ${e} is complete. Your collective compliance has been recorded.`"
+          "$fn": "(e,t)=>qe`By authority of ${Vc(t)}, ${e} is complete. Your collective compliance has been recorded.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
+          "$fn": "(e,t)=>qe`${qt(t)} declares ${e} complete. Resources have been converted into progress, as instructed.`"
         },
         {
-          "$fn": "(e,t)=>Pe`Completion certified: ${e}. ${$t(t)} acknowledges this satisfactory execution of its plans.`"
+          "$fn": "(e,t)=>qe`Completion certified: ${e}. ${qt(t)} acknowledges this satisfactory execution of its plans.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
+          "$fn": "(e,t)=>qe`${qt(t)} confirms that ${e} is complete. Thanks to everyone who made a delivery. You may now resume your regularly scheduled adventures.`"
         },
         {
-          "$fn": "(e,t)=>Pe`Mission accomplished for ${Gc(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
+          "$fn": "(e,t)=>qe`Mission accomplished for ${Vc(t)}: ${e} is complete. All cargo accounted for, all paperwork mostly accounted for. Thank you for your help.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
+          "$fn": "(e,t)=>qe`${qt(t)} has finished work on ${e}. It took several pilots and a lot of cargo space. Fortunately, nobody had to reverse the polarity.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
+          "$fn": "(e,t)=>qe`${qt(t)} reports the final delivery for ${e} has arrived. Thank you for helping out. The odds turned out to be quite reasonable.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
+          "$fn": "(e,t)=>qe`${qt(t)} is pleased to report that ${e} is complete. No planet-sized weapons were required.`"
         },
         {
-          "$fn": "(e,t)=>Pe`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
+          "$fn": "(e,t)=>qe`${t} project complete: ${e}. Thank you for your contributions. We’d offer everyone a medal, but that would require another materials requisition.`"
         },
         {
-          "$fn": "(e,t)=>Pe`Thanks to your deliveries, ${e} is complete. ${$t(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
+          "$fn": "(e,t)=>qe`Thanks to your deliveries, ${e} is complete. ${qt(t)} has updated its records from ‘a bold plan’ to ‘a thing that actually exists.’`"
         },
         {
-          "$fn": "(e,t)=>Pe`${$t(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
+          "$fn": "(e,t)=>qe`${qt(t)} confirms completion of ${e}. Thank you to all contributors, including anyone who took the scenic route through an asteroid field.`"
         }
       ],
       "directorateProject": "Directorate project",
       "at": {
-        "$fn": "(e,t,n,s=`(${t}, ${n})`)=>Pe`${e} at ${s}`"
+        "$fn": "(e,t,n,s=`(${t}, ${n})`)=>qe`${e} at ${s}`"
       },
       "contributor": "contributor",
       "contributors": "contributors",
       "commendsLeadingContributors": {
-        "$fn": "(e,t,n)=>` ${$t(e)} commends its leading ${t}: ${n}. Their service sets the required standard.`"
+        "$fn": "(e,t,n)=>` ${qt(e)} commends its leading ${t}: ${n}. Their service sets the required standard.`"
       },
       "surveyResultsWithinTenUnitsHaveBeen": {
-        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${$t(e)} approves of your curiosity now that it has been authorized.`"
+        "$fn": "e=>` Survey results within ten distance have been issued to every contributor. ${qt(e)} approves of your curiosity now that it has been authorized.`"
       },
       "skillLevelUp": "Skill Level Up",
       "congratulationsYourSkillReachedLevel": {
@@ -2685,7 +2689,7 @@
       "shipConstruction": "Ship construction",
       "stationJobComplete": "Station Job Complete",
       "completeReadyToCollectAt": {
-        "$fn": "(e,t,n,s,r,l,c,u=`(${l}, ${c})`)=>Pe`${e} complete: ${t}${n} ${s} ready to collect at ${r} ${u}.`"
+        "$fn": "(e,t,n,s,r,l,c,u=`(${l}, ${c})`)=>qe`${e} complete: ${t}${n} ${s} ready to collect at ${r} ${u}.`"
       },
       "marketTradeCompleted": "Market Trade Completed",
       "bought": "Bought",
@@ -2694,7 +2698,7 @@
         "$fn": "(e,t)=>`${e} (${t}% quality)`"
       },
       "atCAt": {
-        "$fn": "(e,t,n,s,r,l,c,u,f=`(${c}, ${u})`)=>Pe`${e} ${t}${n} ${s} at ${r}c/${l} at ${f}.`"
+        "$fn": "(e,t,n,s,r,l,c,u,f=`(${c}, ${u})`)=>qe`${e} ${t}${n} ${s} at ${r}c/${l} at ${f}.`"
       },
       "projectComplete": {
         "$fn": "e=>`${e} Project Complete`"

@@ -1,5 +1,5 @@
 {
-  "count": 6094,
+  "count": 6129,
   "strings": [
     {
       "value": "\nError generating stack: ",
@@ -609,6 +609,16 @@
       ]
     },
     {
+      "value": " available to upgrade.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": " before queuing. Delivery and payment are automatic.",
       "count": 1,
       "kinds": {
@@ -630,6 +640,16 @@
     },
     {
       "value": " bonus Silver Coins",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": " bonus Silver Coins for completing all daily tasks ",
       "count": 1,
       "kinds": {
         "template": 1
@@ -1181,6 +1201,16 @@
       ]
     },
     {
+      "value": " days in a row.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
       "value": " Deliver the listed inputs to start the timer.",
       "count": 1,
       "kinds": {
@@ -1696,6 +1726,16 @@
       ]
     },
     {
+      "value": " here to upgrade it.",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": " here.",
       "count": 1,
       "kinds": {
@@ -1760,6 +1800,16 @@
       "count": 1,
       "kinds": {
         "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": " in station storage to upgrade it.",
+      "count": 1,
+      "kinds": {
+        "template": 1
       },
       "locs": [
         106
@@ -2474,6 +2524,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": " m³ returned",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -3912,6 +3972,16 @@
       ]
     },
     {
+      "value": " to reuse materials and skip scrapping time. Scrap Handler increases the amount recovered.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": " to split stacks",
       "count": 1,
       "kinds": {
@@ -4107,6 +4177,16 @@
       },
       "locs": [
         107
+      ]
+    },
+    {
+      "value": " will be consumed when construction starts. Its name carries over. The selected blueprint determines the new model.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -4559,6 +4639,16 @@
       ]
     },
     {
+      "value": ". Collect returns when construction finishes.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": ". Contributions are welcome. You don’t need to be the chosen one; available cargo space will do.",
       "count": 1,
       "kinds": {
@@ -4759,6 +4849,16 @@
       ]
     },
     {
+      "value": ". Requirements include the",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
       "value": ". Requires a T",
       "count": 1,
       "kinds": {
@@ -4899,7 +4999,7 @@
       ]
     },
     {
-      "value": "./canvas-line-chart-Cs3DVQ5Z.js",
+      "value": "./canvas-line-chart-Cr6ZF8wL.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -4909,7 +5009,7 @@
       ]
     },
     {
-      "value": "./mobile-launch-DmXxJvWa.js",
+      "value": "./mobile-launch-BbqNzrmU.js",
       "count": 2,
       "kinds": {
         "string": 2
@@ -4920,7 +5020,7 @@
       ]
     },
     {
-      "value": "./mobile-push-BKStIAyf.js",
+      "value": "./mobile-push-VOfUvzcy.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -5579,6 +5679,16 @@
       ]
     },
     {
+      "value": "(pointer: coarse)",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "(pointer: coarse) and (max-width: 400px), (pointer: coarse) and (orientation: landscape) and (max-height: 400px)",
       "count": 1,
       "kinds": {
@@ -5863,7 +5973,7 @@
       ]
     },
     {
-      "value": "/assets/canvas-line-chart-Cs3DVQ5Z.js",
+      "value": "/assets/canvas-line-chart-Cr6ZF8wL.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -5883,7 +5993,7 @@
       ]
     },
     {
-      "value": "/assets/mobile-launch-DmXxJvWa.js",
+      "value": "/assets/mobile-launch-BbqNzrmU.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -5893,7 +6003,7 @@
       ]
     },
     {
-      "value": "/assets/mobile-push-BKStIAyf.js",
+      "value": "/assets/mobile-push-VOfUvzcy.js",
       "count": 1,
       "kinds": {
         "string": 1
@@ -9071,6 +9181,16 @@
       ]
     },
     {
+      "value": "% chance to recover",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "% charge",
       "count": 2,
       "kinds": {
@@ -9190,6 +9310,16 @@
       "count": 1,
       "kinds": {
         "template": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "% recovery. Construction consumes the original when work starts.",
+      "count": 1,
+      "kinds": {
+        "string": 1
       },
       "locs": [
         107
@@ -9318,7 +9448,7 @@
       ]
     },
     {
-      "value": "+1 percentage point of ship scrapping recovery per rank, from 30% up to 75%. The recovery percentage is also the chance to recover its blueprint.",
+      "value": "+1 percentage point of material recovery per rank when scrapping or upgrading ships and containers, from 30% up to 75%. This is also the chance to recover the original blueprint.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -10951,6 +11081,16 @@
     },
     {
       "value": "Addis Ababa",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Additional returns",
       "count": 1,
       "kinds": {
         "string": 1
@@ -15583,7 +15723,7 @@
       ]
     },
     {
-      "value": "Build ships and infrastructure, scrap ships, and create blueprints.",
+      "value": "Build ships and infrastructure, scrap ships and packaged containers, and create blueprints.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -18439,6 +18579,16 @@
       ]
     },
     {
+      "value": "Choose an available slot for ordinary items.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "Choose an empty cargo slot.",
       "count": 1,
       "kinds": {
@@ -18746,6 +18896,16 @@
       },
       "locs": [
         98
+      ]
+    },
+    {
+      "value": "Choose one stack and a storage slot.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -20604,6 +20764,16 @@
       ]
     },
     {
+      "value": "Contributing this item will permanently remove its tuning.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
       "value": "CONTRIBUTORS · ",
       "count": 1,
       "kinds": {
@@ -21478,6 +21648,16 @@
     },
     {
       "value": "Daily task complete",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "Daily task streak bonus",
       "count": 1,
       "kinds": {
         "string": 1
@@ -23324,6 +23504,16 @@
       ]
     },
     {
+      "value": "Dock an empty, inactive ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "Dock at ",
       "count": 1,
       "kinds": {
@@ -23460,7 +23650,7 @@
       ]
     },
     {
-      "value": "Docked ship",
+      "value": "Docked ship or packaged container",
       "count": 1,
       "kinds": {
         "string": 1
@@ -24851,9 +25041,9 @@
     },
     {
       "value": "Enter",
-      "count": 18,
+      "count": 19,
       "kinds": {
-        "string": 18
+        "string": 19
       },
       "locs": [
         98,
@@ -25626,6 +25816,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -30750,6 +30950,16 @@
       ]
     },
     {
+      "value": "Item name or rarity",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
       "value": "Item, station or coordinates",
       "count": 1,
       "kinds": {
@@ -35236,15 +35446,24 @@
     },
     {
       "value": "market-table market-personal-table",
-      "count": 4,
+      "count": 3,
       "kinds": {
-        "string": 4
+        "string": 3
       },
       "locs": [
         107,
         107,
-        107,
         345
+      ]
+    },
+    {
+      "value": "market-table market-personal-table market-deliveries-table",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
       ]
     },
     {
@@ -38153,16 +38372,6 @@
       ]
     },
     {
-      "value": "No docked ships available",
-      "count": 1,
-      "kinds": {
-        "string": 1
-      },
-      "locs": [
-        107
-      ]
-    },
-    {
       "value": "No Drone Bay equipped.",
       "count": 1,
       "kinds": {
@@ -38224,6 +38433,16 @@
     },
     {
       "value": "No fuel required",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "No goods match your search.",
       "count": 1,
       "kinds": {
         "string": 1
@@ -38602,6 +38821,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "No ships or packaged containers available",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
       ]
     },
     {
@@ -42013,6 +42242,16 @@
       ]
     },
     {
+      "value": "Place a packaged ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
       "value": "Plan ranks with + or −. Apply spends the points. Earn 1 TP per level.",
       "count": 1,
       "kinds": {
@@ -43553,9 +43792,9 @@
     },
     {
       "value": "Project",
-      "count": 10,
+      "count": 11,
       "kinds": {
-        "string": 10
+        "string": 11
       },
       "locs": [
         2,
@@ -46589,11 +46828,13 @@
     },
     {
       "value": "Return",
-      "count": 1,
+      "count": 3,
       "kinds": {
-        "string": 1
+        "string": 3
       },
       "locs": [
+        106,
+        106,
         107
       ]
     },
@@ -47956,12 +48197,23 @@
       ]
     },
     {
-      "value": "Scrap a docked ship to recover its construction materials. Empty its cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
+      "value": "Scrap a docked ship or packaged container to recover its construction materials. Only empty ships are shown. Remove cargo, fuel, removable equipment and carried craft first. Switch ships before scrapping your current ship.",
       "count": 1,
       "kinds": {
         "string": 1
       },
       "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Scrap container",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        107,
         107
       ]
     },
@@ -47988,11 +48240,12 @@
     },
     {
       "value": "Scrapping",
-      "count": 3,
+      "count": 4,
       "kinds": {
-        "string": 3
+        "string": 4
       },
       "locs": [
+        107,
         107,
         107,
         345
@@ -48000,14 +48253,11 @@
     },
     {
       "value": "Scrapping · ",
-      "count": 3,
+      "count": 1,
       "kinds": {
-        "template": 1,
-        "string": 2
+        "string": 1
       },
       "locs": [
-        107,
-        107,
         107
       ]
     },
@@ -48074,6 +48324,16 @@
     },
     {
       "value": "Search equipment by name",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
+      "value": "Search goods",
       "count": 1,
       "kinds": {
         "string": 1
@@ -51343,6 +51603,16 @@
       ]
     },
     {
+      "value": "Some servers did not confirm delivery. Resending may show the message twice.",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
+      ]
+    },
+    {
       "value": "Songjiang",
       "count": 1,
       "kinds": {
@@ -51451,6 +51721,16 @@
       },
       "locs": [
         107
+      ]
+    },
+    {
+      "value": "Source unavailable",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -57767,11 +58047,12 @@
     },
     {
       "value": "Upgrade",
-      "count": 1,
+      "count": 2,
       "kinds": {
-        "string": 1
+        "string": 2
       },
       "locs": [
+        106,
         107
       ]
     },
@@ -57783,6 +58064,26 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Upgrade an existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "Upgrade existing ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        106
       ]
     },
     {
@@ -57846,6 +58147,17 @@
       ]
     },
     {
+      "value": "Upgrade returns",
+      "count": 2,
+      "kinds": {
+        "string": 2
+      },
+      "locs": [
+        107,
+        345
+      ]
+    },
+    {
       "value": "Upgrades this outpost to a full station.",
       "count": 1,
       "kinds": {
@@ -57853,6 +58165,16 @@
       },
       "locs": [
         2
+      ]
+    },
+    {
+      "value": "Upgrading ",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        107
       ]
     },
     {
@@ -57993,6 +58315,16 @@
       },
       "locs": [
         107
+      ]
+    },
+    {
+      "value": "Use numeric keypad for station jobs",
+      "count": 1,
+      "kinds": {
+        "string": 1
+      },
+      "locs": [
+        2
       ]
     },
     {
@@ -58389,9 +58721,9 @@
     },
     {
       "value": "Veyra",
-      "count": 31,
+      "count": 57,
       "kinds": {
-        "string": 31
+        "string": 57
       },
       "locs": [
         2,
@@ -60798,6 +61130,26 @@
     },
     {
       "value": "You don't have ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        2
+      ]
+    },
+    {
+      "value": "You don't have an existing ",
+      "count": 1,
+      "kinds": {
+        "template": 1
+      },
+      "locs": [
+        106
+      ]
+    },
+    {
+      "value": "You earned ",
       "count": 1,
       "kinds": {
         "template": 1

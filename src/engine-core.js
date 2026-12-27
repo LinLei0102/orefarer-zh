@@ -456,6 +456,25 @@ function installOrefarerZH(env) {
         var manualLine = parent.closest('p.status');
         if (manualLine && /(?:Legacy manuals are used first|将优先使用旧版手册|Collect to consume the manual|收取后将消耗手册)/.test(manualLine.textContent || '')) desired = trimmedOrig === 'Printer' ? '打印师' : '制造师';
         else desired = translateRaw(rec.orig);
+      } else if (parent && parent.closest && parent.closest('.shipyard-upgrade')) {
+        // v0.10.1 upgrade checkbox renders ["Upgrade existing ", "ship"|"container"] as sibling text nodes.
+        if (trimmedOrig === 'Upgrade existing') desired = '升级现有';
+        else if (trimmedOrig === 'ship') desired = '飞船';
+        else if (trimmedOrig === 'container') desired = '容器';
+        else desired = translateRaw(rec.orig);
+      } else if ((trimmedOrig === 'Existing' || trimmedOrig === 'ship' || trimmedOrig === 'container') &&
+                 parent && parent.nodeName === 'LABEL' && parent.querySelector('select')) {
+        // Source picker label: ["Existing ", "ship"|"container", <select>].
+        if (trimmedOrig === 'Existing') desired = '现有';
+        else desired = trimmedOrig === 'ship' ? '飞船' : '容器';
+      } else if ((trimmedOrig === 'Upgrade an existing' || trimmedOrig === 'ship' || trimmedOrig === 'container') &&
+                 parent && parent.nodeName === 'P' && /Upgrade an existing|升级现有/.test(parent.textContent || '')) {
+        // Upgrade hint paragraph: ["Upgrade an existing ", "ship"|"container", " to reuse materials ..."].
+        if (trimmedOrig === 'Upgrade an existing') desired = '升级现有';
+        else desired = trimmedOrig === 'ship' ? '飞船' : '容器';
+      } else if (trimmedOrig === ' ' && parent && parent.nodeName === 'P' && /% chance to recover|% 概率回收/.test(parent.textContent || '')) {
+        // Blueprint recovery hint inserts a standalone space between percent and blueprint name.
+        desired = '';
       } else {
         desired = translateRaw(rec.orig);
       }
